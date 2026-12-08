@@ -1,7 +1,8 @@
 # Contamination audit of MasakhaNEWS (paper 2)
 
 *Already Seen: Most of an African News Benchmark Is in Common Pretraining Corpora, and Larger Models
-Remember It.* Draft: [`paper/main.pdf`](paper/main.pdf).
+Remember It.* Preprint: [doi:10.5281/zenodo.24305615](https://doi.org/10.5281/zenodo.24305615)
+([`paper/main.pdf`](paper/main.pdf)).
 
 ## Findings
 

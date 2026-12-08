@@ -8,6 +8,12 @@ and adapts it to a low-resource language. The book trains on English with GPT-2'
 stage is rebuilt around Oromo: the data, a tokenizer that understands the hudhaa (`'`), and a model
 sized for the amount of Oromo text that actually exists.
 
+**Papers** (preprints on Zenodo, AfricArXiv community):
+1. H. Feyera. *Building an Afaan Oromoo Language Model from Scratch: Data, Tokenization, Pretraining and
+   Adaptation on a Laptop.* 2026. [doi:10.5281/zenodo.24161619](https://doi.org/10.5281/zenodo.24161619)
+2. H. Feyera. *Already Seen: Most of an African News Benchmark Is in Common Pretraining Corpora, and
+   Larger Models Remember It.* 2026. [doi:10.5281/zenodo.24305615](https://doi.org/10.5281/zenodo.24305615)
+
 **The paper's model is `oromo-gpt-23m-v2`:** 23M parameters, trained in 77 minutes on a laptop on
 12.76M words (public AfriBERTa and Wikipedia text plus 19 Telegram news channels), with every
 evaluation headline and article filtered out of the training text.
@@ -440,8 +446,9 @@ training runs at 90–290 tokens/s. That's why our own continued pretraining use
 ## Paper
 
 [`paper/`](paper) holds the paper: 8 pages in ACL style. Rebuild the PDF and the upload
-archive with `sh paper/build.sh` (needs `brew install tectonic`). The preprint is published through
-Zenodo's AfricArXiv community ([`paper/ZENODO_SUBMISSION.md`](paper/ZENODO_SUBMISSION.md));
+archive with `sh paper/build.sh` (needs `brew install tectonic`). The preprint is published on Zenodo
+in the AfricArXiv community: [doi:10.5281/zenodo.24161619](https://doi.org/10.5281/zenodo.24161619)
+([`paper/ZENODO_SUBMISSION.md`](paper/ZENODO_SUBMISSION.md) has the upload steps);
 [`paper/ARXIV_SUBMISSION.md`](paper/ARXIV_SUBMISSION.md) has the arXiv steps for later.
 
 ## Paper 2: contamination audit
@@ -449,7 +456,8 @@ Zenodo's AfricArXiv community ([`paper/ZENODO_SUBMISSION.md`](paper/ZENODO_SUBMI
 [`audit/`](audit) audits the MasakhaNEWS benchmark against the pretraining corpora African language
 models use (AfriBERTa, WURA, FineWeb-2): 77% of its test articles in 14 languages are in at least one
 corpus's training data, and memorization of them grows with model size. Code, release files and the
-paper draft are in that folder; see [`audit/README.md`](audit/README.md).
+paper are in that folder; see [`audit/README.md`](audit/README.md). Preprint:
+[doi:10.5281/zenodo.24305615](https://doi.org/10.5281/zenodo.24305615).
 
 ## Project layout
 
@@ -545,3 +553,23 @@ classification experiments about 30 minutes. Both also run on CUDA, or slowly on
   - MasakhaNEWS (AFL-3.0), by Adelani et al., *MasakhaNEWS: News Topic Classification for African
     Languages* (2023).
 - This repository is licensed under Apache-2.0.
+
+## Citation
+
+```bibtex
+@misc{feyera2026oromo,
+  title     = {Building an {Afaan Oromoo} Language Model from Scratch: Data, Tokenization, Pretraining and Adaptation on a Laptop},
+  author    = {Feyera, Habtamu},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24161619}
+}
+
+@misc{feyera2026alreadyseen,
+  title     = {Already Seen: Most of an {A}frican News Benchmark Is in Common Pretraining Corpora, and Larger Models Remember It},
+  author    = {Feyera, Habtamu},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24305615}
+}
+```
