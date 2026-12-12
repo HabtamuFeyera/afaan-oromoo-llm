@@ -1,0 +1,793 @@
+{"i": 0, "headline_found": [], "share_13gram": 0.0102, "share_13gram_by_file": {"eval": 0.0, "train": 0.0102}, "url_found": [], "url": "https://www.bbc.com/yoruba/51132395"}
+{"i": 1, "headline_found": ["eval", "train"], "share_13gram": 0.5703, "share_13gram_by_file": {"eval": 0.1671, "train": 0.4032}, "url_found": [], "url": "https://www.bbc.com/yoruba/43935426"}
+{"i": 2, "headline_found": ["train"], "share_13gram": 0.5082, "share_13gram_by_file": {"eval": 0.0492, "train": 0.459}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-47911538"}
+{"i": 3, "headline_found": ["train"], "share_13gram": 0.6279, "share_13gram_by_file": {"eval": 0.0, "train": 0.6279}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51047877"}
+{"i": 4, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-45077407"}
+{"i": 5, "headline_found": ["eval", "train"], "share_13gram": 0.487, "share_13gram_by_file": {"eval": 0.0281, "train": 0.4589}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53076933"}
+{"i": 6, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45478753"}
+{"i": 7, "headline_found": ["train"], "share_13gram": 0.6441, "share_13gram_by_file": {"eval": 0.0, "train": 0.6441}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51066330"}
+{"i": 8, "headline_found": ["train"], "share_13gram": 0.6883, "share_13gram_by_file": {"eval": 0.0487, "train": 0.6396}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47840626"}
+{"i": 9, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/57225135"}
+{"i": 10, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-56356732"}
+{"i": 11, "headline_found": ["train"], "share_13gram": 0.5955, "share_13gram_by_file": {"eval": 0.0393, "train": 0.5955}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51951608"}
+{"i": 12, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43369676"}
+{"i": 13, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-55777631"}
+{"i": 14, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56547269"}
+{"i": 15, "headline_found": ["eval", "train"], "share_13gram": 0.5559, "share_13gram_by_file": {"eval": 0.0339, "train": 0.522}, "url_found": [], "url": "https://www.bbc.com/yoruba/50011091"}
+{"i": 16, "headline_found": ["eval", "train"], "share_13gram": 0.494, "share_13gram_by_file": {"eval": 0.0, "train": 0.494}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-44611252"}
+{"i": 17, "headline_found": ["train"], "share_13gram": 0.5787, "share_13gram_by_file": {"eval": 0.1468, "train": 0.5021}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54217202"}
+{"i": 18, "headline_found": ["train"], "share_13gram": 0.5749, "share_13gram_by_file": {"eval": 0.0659, "train": 0.509}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51595687"}
+{"i": 19, "headline_found": ["train"], "share_13gram": 0.6475, "share_13gram_by_file": {"eval": 0.0, "train": 0.6475}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45389667"}
+{"i": 20, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51687171"}
+{"i": 21, "headline_found": ["train"], "share_13gram": 0.6269, "share_13gram_by_file": {"eval": 0.0, "train": 0.6269}, "url_found": [], "url": "https://www.bbc.com/yoruba/46589121"}
+{"i": 22, "headline_found": [], "share_13gram": 0.6667, "share_13gram_by_file": {"eval": 0.0, "train": 0.6667}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53476830"}
+{"i": 23, "headline_found": ["eval"], "share_13gram": 0.5596, "share_13gram_by_file": {"eval": 0.0092, "train": 0.5596}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47695691"}
+{"i": 24, "headline_found": ["train"], "share_13gram": 0.4928, "share_13gram_by_file": {"eval": 0.0468, "train": 0.4676}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47590713"}
+{"i": 25, "headline_found": ["train"], "share_13gram": 0.6486, "share_13gram_by_file": {"eval": 0.0642, "train": 0.5845}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49618865"}
+{"i": 26, "headline_found": ["train"], "share_13gram": 0.5609, "share_13gram_by_file": {"eval": 0.0978, "train": 0.4685}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-53108796"}
+{"i": 27, "headline_found": ["train"], "share_13gram": 0.5137, "share_13gram_by_file": {"eval": 0.1148, "train": 0.3989}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-51094682"}
+{"i": 28, "headline_found": ["train"], "share_13gram": 0.6431, "share_13gram_by_file": {"eval": 0.052, "train": 0.5911}, "url_found": [], "url": "https://www.bbc.com/yoruba/44530845"}
+{"i": 29, "headline_found": ["eval", "train"], "share_13gram": 0.4831, "share_13gram_by_file": {"eval": 0.0112, "train": 0.4831}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48471200"}
+{"i": 30, "headline_found": ["train"], "share_13gram": 0.6608, "share_13gram_by_file": {"eval": 0.0253, "train": 0.6355}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47607891"}
+{"i": 31, "headline_found": ["eval", "train"], "share_13gram": 0.5896, "share_13gram_by_file": {"eval": 0.0436, "train": 0.5484}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54367396"}
+{"i": 32, "headline_found": ["train"], "share_13gram": 0.5528, "share_13gram_by_file": {"eval": 0.0373, "train": 0.5528}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55315877"}
+{"i": 33, "headline_found": [], "share_13gram": 0.1034, "share_13gram_by_file": {"eval": 0.0474, "train": 0.1034}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-50058109"}
+{"i": 34, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51424989"}
+{"i": 35, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/43986364"}
+{"i": 36, "headline_found": [], "share_13gram": 0.0041, "share_13gram_by_file": {"eval": 0.0041, "train": 0.0041}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47250255"}
+{"i": 37, "headline_found": [], "share_13gram": 0.0329, "share_13gram_by_file": {"eval": 0.0329, "train": 0.0329}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-56470682"}
+{"i": 38, "headline_found": [], "share_13gram": 0.0429, "share_13gram_by_file": {"eval": 0.0, "train": 0.0429}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55436757"}
+{"i": 39, "headline_found": ["eval", "train"], "share_13gram": 0.5489, "share_13gram_by_file": {"eval": 0.0, "train": 0.5489}, "url_found": [], "url": "https://www.bbc.com/yoruba/42905309"}
+{"i": 40, "headline_found": ["train"], "share_13gram": 0.5939, "share_13gram_by_file": {"eval": 0.0164, "train": 0.5776}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43496949"}
+{"i": 41, "headline_found": ["train"], "share_13gram": 0.6731, "share_13gram_by_file": {"eval": 0.1154, "train": 0.5577}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-48954133"}
+{"i": 42, "headline_found": ["train"], "share_13gram": 0.6855, "share_13gram_by_file": {"eval": 0.0, "train": 0.6855}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47400530"}
+{"i": 43, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-51582946"}
+{"i": 44, "headline_found": ["train"], "share_13gram": 0.6196, "share_13gram_by_file": {"eval": 0.0086, "train": 0.6196}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50959441"}
+{"i": 45, "headline_found": ["eval", "train"], "share_13gram": 0.4749, "share_13gram_by_file": {"eval": 0.0559, "train": 0.419}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47743773"}
+{"i": 46, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/55513784"}
+{"i": 47, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56345752"}
+{"i": 48, "headline_found": [], "share_13gram": 0.0133, "share_13gram_by_file": {"eval": 0.0, "train": 0.0133}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55522688"}
+{"i": 49, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50198265"}
+{"i": 50, "headline_found": ["eval", "train"], "share_13gram": 0.4331, "share_13gram_by_file": {"eval": 0.126, "train": 0.3268}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55113379"}
+{"i": 51, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57201870"}
+{"i": 52, "headline_found": ["train"], "share_13gram": 0.5191, "share_13gram_by_file": {"eval": 0.0021, "train": 0.5191}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-48953574"}
+{"i": 53, "headline_found": ["train"], "share_13gram": 0.6271, "share_13gram_by_file": {"eval": 0.0, "train": 0.6271}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-47059539"}
+{"i": 54, "headline_found": ["train"], "share_13gram": 0.6486, "share_13gram_by_file": {"eval": 0.0, "train": 0.6486}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49068225"}
+{"i": 55, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57111382"}
+{"i": 56, "headline_found": ["train"], "share_13gram": 0.5584, "share_13gram_by_file": {"eval": 0.1613, "train": 0.4116}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45110042"}
+{"i": 57, "headline_found": [], "share_13gram": 0.0101, "share_13gram_by_file": {"eval": 0.0, "train": 0.0101}, "url_found": [], "url": "https://www.bbc.com/yoruba/51297919"}
+{"i": 58, "headline_found": ["train"], "share_13gram": 0.5575, "share_13gram_by_file": {"eval": 0.0665, "train": 0.5013}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53533107"}
+{"i": 59, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57210375"}
+{"i": 60, "headline_found": ["eval", "train"], "share_13gram": 0.6975, "share_13gram_by_file": {"eval": 0.1653, "train": 0.535}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-50591220"}
+{"i": 61, "headline_found": ["train"], "share_13gram": 0.5152, "share_13gram_by_file": {"eval": 0.0884, "train": 0.4475}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-51830260"}
+{"i": 62, "headline_found": ["train"], "share_13gram": 0.4812, "share_13gram_by_file": {"eval": 0.0088, "train": 0.4724}, "url_found": [], "url": "https://www.bbc.com/yoruba/44585865"}
+{"i": 63, "headline_found": [], "share_13gram": 0.0201, "share_13gram_by_file": {"eval": 0.0201, "train": 0.0201}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-56260095"}
+{"i": 64, "headline_found": ["train"], "share_13gram": 0.5444, "share_13gram_by_file": {"eval": 0.0807, "train": 0.4688}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53217364"}
+{"i": 65, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55572360"}
+{"i": 66, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56006916"}
+{"i": 67, "headline_found": ["train"], "share_13gram": 0.6022, "share_13gram_by_file": {"eval": 0.0, "train": 0.6022}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47295232"}
+{"i": 68, "headline_found": ["train"], "share_13gram": 0.5609, "share_13gram_by_file": {"eval": 0.0223, "train": 0.5386}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43151260"}
+{"i": 69, "headline_found": ["train"], "share_13gram": 0.5714, "share_13gram_by_file": {"eval": 0.0774, "train": 0.494}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46795786"}
+{"i": 70, "headline_found": ["train"], "share_13gram": 0.5505, "share_13gram_by_file": {"eval": 0.0, "train": 0.5505}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50615098"}
+{"i": 71, "headline_found": ["train"], "share_13gram": 0.6824, "share_13gram_by_file": {"eval": 0.0, "train": 0.6824}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49886224"}
+{"i": 72, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55704379"}
+{"i": 73, "headline_found": ["train"], "share_13gram": 0.6364, "share_13gram_by_file": {"eval": 0.1606, "train": 0.5}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-55183212"}
+{"i": 74, "headline_found": ["train"], "share_13gram": 0.6211, "share_13gram_by_file": {"eval": 0.0, "train": 0.6211}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47060459"}
+{"i": 75, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56470673"}
+{"i": 76, "headline_found": ["train"], "share_13gram": 0.6812, "share_13gram_by_file": {"eval": 0.0848, "train": 0.6101}, "url_found": [], "url": "https://www.bbc.com/yoruba/53986201"}
+{"i": 77, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-46589013"}
+{"i": 78, "headline_found": [], "share_13gram": 0.0022, "share_13gram_by_file": {"eval": 0.0011, "train": 0.0022}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-55781607"}
+{"i": 79, "headline_found": [], "share_13gram": 0.0039, "share_13gram_by_file": {"eval": 0.0, "train": 0.0039}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56626819"}
+{"i": 80, "headline_found": ["train"], "share_13gram": 0.5823, "share_13gram_by_file": {"eval": 0.038, "train": 0.5823}, "url_found": [], "url": "https://www.bbc.com/yoruba/43997462"}
+{"i": 81, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-43708947"}
+{"i": 82, "headline_found": ["train"], "share_13gram": 0.6052, "share_13gram_by_file": {"eval": 0.0536, "train": 0.5516}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-42977287"}
+{"i": 83, "headline_found": ["train"], "share_13gram": 0.5443, "share_13gram_by_file": {"eval": 0.0, "train": 0.5443}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49354869"}
+{"i": 84, "headline_found": ["train"], "share_13gram": 0.6306, "share_13gram_by_file": {"eval": 0.0554, "train": 0.5752}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-44776388"}
+{"i": 85, "headline_found": ["eval", "train"], "share_13gram": 0.5571, "share_13gram_by_file": {"eval": 0.1393, "train": 0.4214}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48552639"}
+{"i": 86, "headline_found": ["train"], "share_13gram": 0.5526, "share_13gram_by_file": {"eval": 0.0132, "train": 0.5526}, "url_found": [], "url": "https://www.bbc.com/yoruba/54795243"}
+{"i": 87, "headline_found": [], "share_13gram": 0.431, "share_13gram_by_file": {"eval": 0.0, "train": 0.431}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45937314"}
+{"i": 88, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44100915"}
+{"i": 89, "headline_found": ["train"], "share_13gram": 0.5431, "share_13gram_by_file": {"eval": 0.0297, "train": 0.5227}, "url_found": [], "url": "https://www.bbc.com/yoruba/53094168"}
+{"i": 90, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43137779"}
+{"i": 91, "headline_found": ["train"], "share_13gram": 0.6875, "share_13gram_by_file": {"eval": 0.0, "train": 0.6875}, "url_found": [], "url": "https://www.bbc.com/yoruba/42914411"}
+{"i": 92, "headline_found": ["train"], "share_13gram": 0.585, "share_13gram_by_file": {"eval": 0.0576, "train": 0.5504}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48786545"}
+{"i": 93, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-51373210"}
+{"i": 94, "headline_found": ["train"], "share_13gram": 0.6683, "share_13gram_by_file": {"eval": 0.0713, "train": 0.6136}, "url_found": [], "url": "https://www.bbc.com/yoruba/51440649"}
+{"i": 95, "headline_found": ["train"], "share_13gram": 0.5788, "share_13gram_by_file": {"eval": 0.0, "train": 0.5788}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43084713"}
+{"i": 96, "headline_found": ["eval", "train"], "share_13gram": 0.5444, "share_13gram_by_file": {"eval": 0.0, "train": 0.5444}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-50784072"}
+{"i": 97, "headline_found": ["train"], "share_13gram": 0.6074, "share_13gram_by_file": {"eval": 0.0092, "train": 0.6074}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49560995"}
+{"i": 98, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56146756"}
+{"i": 99, "headline_found": ["train"], "share_13gram": 0.5192, "share_13gram_by_file": {"eval": 0.0639, "train": 0.4552}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-53831388"}
+{"i": 100, "headline_found": ["train"], "share_13gram": 0.5142, "share_13gram_by_file": {"eval": 0.0063, "train": 0.5079}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48358763"}
+{"i": 101, "headline_found": [], "share_13gram": 0.0601, "share_13gram_by_file": {"eval": 0.038, "train": 0.0601}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51105677"}
+{"i": 102, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-55601404"}
+{"i": 103, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56980519"}
+{"i": 104, "headline_found": [], "share_13gram": 0.0033, "share_13gram_by_file": {"eval": 0.0033, "train": 0.0033}, "url_found": [], "url": "https://www.bbc.com/yoruba/47263393"}
+{"i": 105, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47216164"}
+{"i": 106, "headline_found": ["train"], "share_13gram": 0.4167, "share_13gram_by_file": {"eval": 0.0, "train": 0.4167}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-46791656"}
+{"i": 107, "headline_found": [], "share_13gram": 0.0106, "share_13gram_by_file": {"eval": 0.0106, "train": 0.0106}, "url_found": [], "url": "https://www.bbc.com/yoruba/57022579"}
+{"i": 108, "headline_found": ["train"], "share_13gram": 0.6426, "share_13gram_by_file": {"eval": 0.0034, "train": 0.6426}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48516507"}
+{"i": 109, "headline_found": ["train"], "share_13gram": 0.6267, "share_13gram_by_file": {"eval": 0.0, "train": 0.6267}, "url_found": [], "url": "https://www.bbc.com/yoruba/43055420"}
+{"i": 110, "headline_found": [], "share_13gram": 0.0084, "share_13gram_by_file": {"eval": 0.0, "train": 0.0084}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57297672"}
+{"i": 111, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46936545"}
+{"i": 112, "headline_found": ["train"], "share_13gram": 0.682, "share_13gram_by_file": {"eval": 0.0335, "train": 0.6667}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-52989898"}
+{"i": 113, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56901651"}
+{"i": 114, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/49724567"}
+{"i": 115, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56168035"}
+{"i": 116, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/44352492"}
+{"i": 117, "headline_found": [], "share_13gram": 0.0221, "share_13gram_by_file": {"eval": 0.0129, "train": 0.0203}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51670233"}
+{"i": 118, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51709847"}
+{"i": 119, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/46696436"}
+{"i": 120, "headline_found": [], "share_13gram": 0.5776, "share_13gram_by_file": {"eval": 0.146, "train": 0.4503}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46142625"}
+{"i": 121, "headline_found": [], "share_13gram": 0.031, "share_13gram_by_file": {"eval": 0.0, "train": 0.031}, "url_found": [], "url": "https://www.bbc.com/yoruba/44335628"}
+{"i": 122, "headline_found": ["train"], "share_13gram": 0.5172, "share_13gram_by_file": {"eval": 0.0911, "train": 0.436}, "url_found": [], "url": "https://www.bbc.com/yoruba/53494135"}
+{"i": 123, "headline_found": ["train"], "share_13gram": 0.634, "share_13gram_by_file": {"eval": 0.067, "train": 0.5899}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54351671"}
+{"i": 124, "headline_found": ["eval", "train"], "share_13gram": 0.5443, "share_13gram_by_file": {"eval": 0.0579, "train": 0.4882}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-44694443"}
+{"i": 125, "headline_found": [], "share_13gram": 0.0157, "share_13gram_by_file": {"eval": 0.0, "train": 0.0157}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47222529"}
+{"i": 126, "headline_found": ["train"], "share_13gram": 0.5083, "share_13gram_by_file": {"eval": 0.0256, "train": 0.4827}, "url_found": [], "url": "https://www.bbc.com/yoruba/54746085"}
+{"i": 127, "headline_found": ["eval", "train"], "share_13gram": 0.5714, "share_13gram_by_file": {"eval": 0.115, "train": 0.4564}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50746114"}
+{"i": 128, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/43192512"}
+{"i": 129, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56961297"}
+{"i": 130, "headline_found": ["train"], "share_13gram": 0.5534, "share_13gram_by_file": {"eval": 0.0052, "train": 0.5521}, "url_found": [], "url": "https://www.bbc.com/yoruba/46410442"}
+{"i": 131, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-43871416"}
+{"i": 132, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43184279"}
+{"i": 133, "headline_found": [], "share_13gram": 0.0127, "share_13gram_by_file": {"eval": 0.0127, "train": 0.0127}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55505083"}
+{"i": 134, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43283461"}
+{"i": 135, "headline_found": ["eval", "train"], "share_13gram": 0.5449, "share_13gram_by_file": {"eval": 0.0929, "train": 0.483}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46919309"}
+{"i": 136, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-52799025"}
+{"i": 137, "headline_found": ["train"], "share_13gram": 0.5468, "share_13gram_by_file": {"eval": 0.0, "train": 0.5468}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46782849"}
+{"i": 138, "headline_found": [], "share_13gram": 0.0355, "share_13gram_by_file": {"eval": 0.0355, "train": 0.0237}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55019448"}
+{"i": 139, "headline_found": ["train"], "share_13gram": 0.5607, "share_13gram_by_file": {"eval": 0.0, "train": 0.5607}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44011986"}
+{"i": 140, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49685338"}
+{"i": 141, "headline_found": ["train"], "share_13gram": 0.6874, "share_13gram_by_file": {"eval": 0.0358, "train": 0.6516}, "url_found": [], "url": "https://www.bbc.com/yoruba/54933496"}
+{"i": 142, "headline_found": ["train"], "share_13gram": 0.5606, "share_13gram_by_file": {"eval": 0.0, "train": 0.5606}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50760143"}
+{"i": 143, "headline_found": ["train"], "share_13gram": 0.6132, "share_13gram_by_file": {"eval": 0.25, "train": 0.4104}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49140057"}
+{"i": 144, "headline_found": ["train"], "share_13gram": 0.4393, "share_13gram_by_file": {"eval": 0.052, "train": 0.3873}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47201506"}
+{"i": 145, "headline_found": ["eval", "train"], "share_13gram": 0.5735, "share_13gram_by_file": {"eval": 0.0241, "train": 0.5566}, "url_found": [], "url": "https://www.bbc.com/yoruba/50154704"}
+{"i": 146, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56344113"}
+{"i": 147, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-43512356"}
+{"i": 148, "headline_found": ["train"], "share_13gram": 0.0788, "share_13gram_by_file": {"eval": 0.0697, "train": 0.0788}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54224417"}
+{"i": 149, "headline_found": ["train"], "share_13gram": 0.7133, "share_13gram_by_file": {"eval": 0.0824, "train": 0.6308}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49618869"}
+{"i": 150, "headline_found": [], "share_13gram": 0.0056, "share_13gram_by_file": {"eval": 0.0, "train": 0.0056}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45715854"}
+{"i": 151, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/53814015"}
+{"i": 152, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43055035"}
+{"i": 153, "headline_found": ["train"], "share_13gram": 0.5794, "share_13gram_by_file": {"eval": 0.068, "train": 0.5794}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50527775"}
+{"i": 154, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47375621"}
+{"i": 155, "headline_found": ["eval", "train"], "share_13gram": 0.6971, "share_13gram_by_file": {"eval": 0.0941, "train": 0.6029}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47044173"}
+{"i": 156, "headline_found": ["train"], "share_13gram": 0.4903, "share_13gram_by_file": {"eval": 0.0502, "train": 0.4402}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-48722559"}
+{"i": 157, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51772064"}
+{"i": 158, "headline_found": ["train"], "share_13gram": 0.4797, "share_13gram_by_file": {"eval": 0.0, "train": 0.4797}, "url_found": [], "url": "https://www.bbc.com/yoruba/54770925"}
+{"i": 159, "headline_found": ["train"], "share_13gram": 0.6746, "share_13gram_by_file": {"eval": 0.0266, "train": 0.6538}, "url_found": [], "url": "https://www.bbc.com/yoruba/49218524"}
+{"i": 160, "headline_found": ["train"], "share_13gram": 0.5125, "share_13gram_by_file": {"eval": 0.1207, "train": 0.4357}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47433782"}
+{"i": 161, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56742471"}
+{"i": 162, "headline_found": ["train"], "share_13gram": 0.5668, "share_13gram_by_file": {"eval": 0.0283, "train": 0.5425}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50078486"}
+{"i": 163, "headline_found": ["train"], "share_13gram": 0.506, "share_13gram_by_file": {"eval": 0.1012, "train": 0.4169}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-55097795"}
+{"i": 164, "headline_found": ["train"], "share_13gram": 0.7356, "share_13gram_by_file": {"eval": 0.1932, "train": 0.5424}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51798230"}
+{"i": 165, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44949060"}
+{"i": 166, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55522689"}
+{"i": 167, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43538399"}
+{"i": 168, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43172119"}
+{"i": 169, "headline_found": [], "share_13gram": 0.0277, "share_13gram_by_file": {"eval": 0.0277, "train": 0.0277}, "url_found": [], "url": "https://www.bbc.com/yoruba/55629286"}
+{"i": 170, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57182326"}
+{"i": 171, "headline_found": ["train"], "share_13gram": 0.5084, "share_13gram_by_file": {"eval": 0.0422, "train": 0.4831}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54688246"}
+{"i": 172, "headline_found": ["train"], "share_13gram": 0.5573, "share_13gram_by_file": {"eval": 0.0, "train": 0.5573}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43109570"}
+{"i": 173, "headline_found": ["train"], "share_13gram": 0.6091, "share_13gram_by_file": {"eval": 0.0033, "train": 0.6091}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49028859"}
+{"i": 174, "headline_found": ["train"], "share_13gram": 0.7537, "share_13gram_by_file": {"eval": 0.0, "train": 0.7537}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46691406"}
+{"i": 175, "headline_found": ["train"], "share_13gram": 0.6078, "share_13gram_by_file": {"eval": 0.0, "train": 0.6078}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53056454"}
+{"i": 176, "headline_found": ["eval", "train"], "share_13gram": 0.5556, "share_13gram_by_file": {"eval": 0.0385, "train": 0.5171}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44328511"}
+{"i": 177, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/45787123"}
+{"i": 178, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-56630559"}
+{"i": 179, "headline_found": ["train"], "share_13gram": 0.6903, "share_13gram_by_file": {"eval": 0.0088, "train": 0.6903}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48476708"}
+{"i": 180, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46857233"}
+{"i": 181, "headline_found": [], "share_13gram": 0.0159, "share_13gram_by_file": {"eval": 0.0, "train": 0.0159}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46504196"}
+{"i": 182, "headline_found": ["train"], "share_13gram": 0.7035, "share_13gram_by_file": {"eval": 0.0, "train": 0.7035}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-42999981"}
+{"i": 183, "headline_found": [], "share_13gram": 0.5039, "share_13gram_by_file": {"eval": 0.0262, "train": 0.4777}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-52074883"}
+{"i": 184, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57340507"}
+{"i": 185, "headline_found": ["eval", "train"], "share_13gram": 0.5928, "share_13gram_by_file": {"eval": 0.1572, "train": 0.4356}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43617893"}
+{"i": 186, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/55030861"}
+{"i": 187, "headline_found": [], "share_13gram": 0.0333, "share_13gram_by_file": {"eval": 0.0, "train": 0.0333}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46313594"}
+{"i": 188, "headline_found": ["eval", "train"], "share_13gram": 0.6685, "share_13gram_by_file": {"eval": 0.0815, "train": 0.6124}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53035513"}
+{"i": 189, "headline_found": ["eval", "train"], "share_13gram": 0.4984, "share_13gram_by_file": {"eval": 0.1205, "train": 0.3779}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55321562"}
+{"i": 190, "headline_found": [], "share_13gram": 0.0267, "share_13gram_by_file": {"eval": 0.0115, "train": 0.0267}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-55707893"}
+{"i": 191, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56827149"}
+{"i": 192, "headline_found": ["eval", "train"], "share_13gram": 0.4184, "share_13gram_by_file": {"eval": 0.0173, "train": 0.4012}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-48407733"}
+{"i": 193, "headline_found": ["train"], "share_13gram": 0.5338, "share_13gram_by_file": {"eval": 0.093, "train": 0.4895}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53957014"}
+{"i": 194, "headline_found": [], "share_13gram": 0.4826, "share_13gram_by_file": {"eval": 0.0995, "train": 0.3831}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49472143"}
+{"i": 195, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-45314327"}
+{"i": 196, "headline_found": ["train"], "share_13gram": 0.5211, "share_13gram_by_file": {"eval": 0.0, "train": 0.5211}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46629641"}
+{"i": 197, "headline_found": ["train"], "share_13gram": 0.6017, "share_13gram_by_file": {"eval": 0.1245, "train": 0.5394}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54024080"}
+{"i": 198, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56646077"}
+{"i": 199, "headline_found": ["train"], "share_13gram": 0.6364, "share_13gram_by_file": {"eval": 0.0, "train": 0.6364}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49712227"}
+{"i": 200, "headline_found": ["train"], "share_13gram": 0.6807, "share_13gram_by_file": {"eval": 0.0665, "train": 0.6142}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53224904"}
+{"i": 201, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/57062039"}
+{"i": 202, "headline_found": ["train"], "share_13gram": 0.7181, "share_13gram_by_file": {"eval": 0.0822, "train": 0.6637}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-53789519"}
+{"i": 203, "headline_found": ["train"], "share_13gram": 0.6557, "share_13gram_by_file": {"eval": 0.1762, "train": 0.5041}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47465680"}
+{"i": 204, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/51575556"}
+{"i": 205, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-43017483"}
+{"i": 206, "headline_found": ["train"], "share_13gram": 0.5263, "share_13gram_by_file": {"eval": 0.0, "train": 0.5263}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49080527"}
+{"i": 207, "headline_found": ["train"], "share_13gram": 0.5845, "share_13gram_by_file": {"eval": 0.0387, "train": 0.5458}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-52383033"}
+{"i": 208, "headline_found": ["eval", "train"], "share_13gram": 0.5035, "share_13gram_by_file": {"eval": 0.0893, "train": 0.4142}, "url_found": [], "url": "https://www.bbc.com/yoruba/54773902"}
+{"i": 209, "headline_found": ["train"], "share_13gram": 0.5422, "share_13gram_by_file": {"eval": 0.2048, "train": 0.3373}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48942451"}
+{"i": 210, "headline_found": ["train"], "share_13gram": 0.5775, "share_13gram_by_file": {"eval": 0.1444, "train": 0.4332}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43304792"}
+{"i": 211, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/42956599"}
+{"i": 212, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-56118445"}
+{"i": 213, "headline_found": ["eval", "train"], "share_13gram": 0.7447, "share_13gram_by_file": {"eval": 0.0, "train": 0.7447}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47565542"}
+{"i": 214, "headline_found": ["train"], "share_13gram": 0.5294, "share_13gram_by_file": {"eval": 0.0, "train": 0.5294}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-48918557"}
+{"i": 215, "headline_found": [], "share_13gram": 0.0069, "share_13gram_by_file": {"eval": 0.0, "train": 0.0069}, "url_found": [], "url": "https://www.bbc.com/yoruba/51260409"}
+{"i": 216, "headline_found": ["train"], "share_13gram": 0.5737, "share_13gram_by_file": {"eval": 0.0502, "train": 0.5235}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49232190"}
+{"i": 217, "headline_found": ["train"], "share_13gram": 0.1256, "share_13gram_by_file": {"eval": 0.1256, "train": 0.0653}, "url_found": [], "url": "https://www.bbc.com/yoruba/55159279"}
+{"i": 218, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/42876426"}
+{"i": 219, "headline_found": ["train"], "share_13gram": 0.5752, "share_13gram_by_file": {"eval": 0.0962, "train": 0.486}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48477198"}
+{"i": 220, "headline_found": ["train"], "share_13gram": 0.5183, "share_13gram_by_file": {"eval": 0.0209, "train": 0.4974}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44087599"}
+{"i": 221, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43872970"}
+{"i": 222, "headline_found": ["train"], "share_13gram": 0.4894, "share_13gram_by_file": {"eval": 0.0709, "train": 0.4184}, "url_found": [], "url": "https://www.bbc.com/yoruba/53328432"}
+{"i": 223, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46657871"}
+{"i": 224, "headline_found": ["eval", "train"], "share_13gram": 0.6585, "share_13gram_by_file": {"eval": 0.0671, "train": 0.5915}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49329514"}
+{"i": 225, "headline_found": ["train"], "share_13gram": 0.6554, "share_13gram_by_file": {"eval": 0.1436, "train": 0.5117}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-52180602"}
+{"i": 226, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/44344319"}
+{"i": 227, "headline_found": [], "share_13gram": 0.0265, "share_13gram_by_file": {"eval": 0.0177, "train": 0.0221}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-55672492"}
+{"i": 228, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43674230"}
+{"i": 229, "headline_found": ["eval", "train"], "share_13gram": 0.5472, "share_13gram_by_file": {"eval": 0.0629, "train": 0.4843}, "url_found": [], "url": "https://www.bbc.com/yoruba/49788784"}
+{"i": 230, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47015404"}
+{"i": 231, "headline_found": ["eval", "train"], "share_13gram": 0.6862, "share_13gram_by_file": {"eval": 0.0923, "train": 0.5938}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48463820"}
+{"i": 232, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56008931"}
+{"i": 233, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50302000"}
+{"i": 234, "headline_found": ["train"], "share_13gram": 0.6605, "share_13gram_by_file": {"eval": 0.0, "train": 0.6605}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54103127"}
+{"i": 235, "headline_found": ["train"], "share_13gram": 0.5486, "share_13gram_by_file": {"eval": 0.0195, "train": 0.5331}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47722827"}
+{"i": 236, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/50364688"}
+{"i": 237, "headline_found": ["train"], "share_13gram": 0.6217, "share_13gram_by_file": {"eval": 0.0565, "train": 0.5696}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53665360"}
+{"i": 238, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/57284350"}
+{"i": 239, "headline_found": ["train"], "share_13gram": 0.5117, "share_13gram_by_file": {"eval": 0.0, "train": 0.5117}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49889160"}
+{"i": 240, "headline_found": ["train"], "share_13gram": 0.6684, "share_13gram_by_file": {"eval": 0.0, "train": 0.6684}, "url_found": [], "url": "https://www.bbc.com/yoruba/54745115"}
+{"i": 241, "headline_found": [], "share_13gram": 0.014, "share_13gram_by_file": {"eval": 0.0, "train": 0.014}, "url_found": [], "url": "https://www.bbc.com/yoruba/46589012"}
+{"i": 242, "headline_found": ["eval", "train"], "share_13gram": 0.5164, "share_13gram_by_file": {"eval": 0.0, "train": 0.5164}, "url_found": [], "url": "https://www.bbc.com/yoruba/49621149"}
+{"i": 243, "headline_found": ["train"], "share_13gram": 0.4721, "share_13gram_by_file": {"eval": 0.0203, "train": 0.4518}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43490725"}
+{"i": 244, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57104205"}
+{"i": 245, "headline_found": ["train"], "share_13gram": 0.4747, "share_13gram_by_file": {"eval": 0.1705, "train": 0.3318}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-47327846"}
+{"i": 246, "headline_found": ["eval", "train"], "share_13gram": 0.5422, "share_13gram_by_file": {"eval": 0.0661, "train": 0.4761}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-53054797"}
+{"i": 247, "headline_found": ["train"], "share_13gram": 0.5639, "share_13gram_by_file": {"eval": 0.0066, "train": 0.5639}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49013633"}
+{"i": 248, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43167947"}
+{"i": 249, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56769705"}
+{"i": 250, "headline_found": ["train"], "share_13gram": 0.6083, "share_13gram_by_file": {"eval": 0.148, "train": 0.5036}, "url_found": [], "url": "https://www.bbc.com/yoruba/49750783"}
+{"i": 251, "headline_found": ["train"], "share_13gram": 0.5447, "share_13gram_by_file": {"eval": 0.0, "train": 0.5447}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49289064"}
+{"i": 252, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-51702059"}
+{"i": 253, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46518186"}
+{"i": 254, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50948511"}
+{"i": 255, "headline_found": ["eval", "train"], "share_13gram": 0.3972, "share_13gram_by_file": {"eval": 0.0638, "train": 0.3333}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-47598487"}
+{"i": 256, "headline_found": ["train"], "share_13gram": 0.5464, "share_13gram_by_file": {"eval": 0.0361, "train": 0.5223}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53922525"}
+{"i": 257, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57287233"}
+{"i": 258, "headline_found": ["train"], "share_13gram": 0.6464, "share_13gram_by_file": {"eval": 0.1623, "train": 0.4841}, "url_found": [], "url": "https://www.bbc.com/yoruba/53032564"}
+{"i": 259, "headline_found": ["train"], "share_13gram": 0.3754, "share_13gram_by_file": {"eval": 0.0831, "train": 0.3181}, "url_found": [], "url": "https://www.bbc.com/yoruba/50922747"}
+{"i": 260, "headline_found": ["train"], "share_13gram": 0.4308, "share_13gram_by_file": {"eval": 0.0923, "train": 0.3385}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-48789407"}
+{"i": 261, "headline_found": ["train"], "share_13gram": 0.566, "share_13gram_by_file": {"eval": 0.0, "train": 0.566}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-48427302"}
+{"i": 262, "headline_found": ["eval", "train"], "share_13gram": 0.5651, "share_13gram_by_file": {"eval": 0.172, "train": 0.3931}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49288862"}
+{"i": 263, "headline_found": ["train"], "share_13gram": 0.701, "share_13gram_by_file": {"eval": 0.0, "train": 0.701}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49470426"}
+{"i": 264, "headline_found": [], "share_13gram": 0.087, "share_13gram_by_file": {"eval": 0.0242, "train": 0.087}, "url_found": [], "url": "https://www.bbc.com/yoruba/51346187"}
+{"i": 265, "headline_found": ["eval", "train"], "share_13gram": 0.6343, "share_13gram_by_file": {"eval": 0.0889, "train": 0.5455}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48292748"}
+{"i": 266, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/51375460"}
+{"i": 267, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/47449393"}
+{"i": 268, "headline_found": ["train"], "share_13gram": 0.4931, "share_13gram_by_file": {"eval": 0.0, "train": 0.4931}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47811381"}
+{"i": 269, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/49676453"}
+{"i": 270, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56221173"}
+{"i": 271, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43194281"}
+{"i": 272, "headline_found": ["train"], "share_13gram": 0.5524, "share_13gram_by_file": {"eval": 0.0, "train": 0.5524}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49021284"}
+{"i": 273, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44695738"}
+{"i": 274, "headline_found": ["eval", "train"], "share_13gram": 0.6337, "share_13gram_by_file": {"eval": 0.0719, "train": 0.5618}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43326845"}
+{"i": 275, "headline_found": ["train"], "share_13gram": 0.4986, "share_13gram_by_file": {"eval": 0.0, "train": 0.4986}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50042256"}
+{"i": 276, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56467014"}
+{"i": 277, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45558216"}
+{"i": 278, "headline_found": ["train"], "share_13gram": 0.6418, "share_13gram_by_file": {"eval": 0.0, "train": 0.6418}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43095459"}
+{"i": 279, "headline_found": ["train"], "share_13gram": 0.5517, "share_13gram_by_file": {"eval": 0.1149, "train": 0.4368}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-47767164"}
+{"i": 280, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54198274"}
+{"i": 281, "headline_found": ["train"], "share_13gram": 0.6238, "share_13gram_by_file": {"eval": 0.0, "train": 0.6238}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44023291"}
+{"i": 282, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55688856"}
+{"i": 283, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50312971"}
+{"i": 284, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56586880"}
+{"i": 285, "headline_found": [], "share_13gram": 0.0732, "share_13gram_by_file": {"eval": 0.0244, "train": 0.0732}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54355179"}
+{"i": 286, "headline_found": ["train"], "share_13gram": 0.5307, "share_13gram_by_file": {"eval": 0.0175, "train": 0.5307}, "url_found": [], "url": "https://www.bbc.com/yoruba/51202726"}
+{"i": 287, "headline_found": ["eval", "train"], "share_13gram": 0.6789, "share_13gram_by_file": {"eval": 0.204, "train": 0.495}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51690527"}
+{"i": 288, "headline_found": [], "share_13gram": 0.0156, "share_13gram_by_file": {"eval": 0.0156, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/51217946"}
+{"i": 289, "headline_found": ["train"], "share_13gram": 0.4951, "share_13gram_by_file": {"eval": 0.1105, "train": 0.3846}, "url_found": [], "url": "https://www.bbc.com/yoruba/55472287"}
+{"i": 290, "headline_found": ["train"], "share_13gram": 0.0071, "share_13gram_by_file": {"eval": 0.0071, "train": 0.0071}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55383383"}
+{"i": 291, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57291440"}
+{"i": 292, "headline_found": [], "share_13gram": 0.0095, "share_13gram_by_file": {"eval": 0.0, "train": 0.0095}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46949782"}
+{"i": 293, "headline_found": ["train"], "share_13gram": 0.5573, "share_13gram_by_file": {"eval": 0.1186, "train": 0.4901}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-50422295"}
+{"i": 294, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55505582"}
+{"i": 295, "headline_found": [], "share_13gram": 0.0091, "share_13gram_by_file": {"eval": 0.0, "train": 0.0091}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-44674793"}
+{"i": 296, "headline_found": ["eval", "train"], "share_13gram": 0.4908, "share_13gram_by_file": {"eval": 0.0385, "train": 0.4597}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43105960"}
+{"i": 297, "headline_found": ["train"], "share_13gram": 0.5686, "share_13gram_by_file": {"eval": 0.0191, "train": 0.5528}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53209899"}
+{"i": 298, "headline_found": [], "share_13gram": 0.0017, "share_13gram_by_file": {"eval": 0.0, "train": 0.0017}, "url_found": [], "url": "https://www.bbc.com/yoruba/50761863"}
+{"i": 299, "headline_found": ["train"], "share_13gram": 0.5156, "share_13gram_by_file": {"eval": 0.0, "train": 0.5156}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-49460043"}
+{"i": 300, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55937833"}
+{"i": 301, "headline_found": ["train"], "share_13gram": 0.5929, "share_13gram_by_file": {"eval": 0.0, "train": 0.5929}, "url_found": [], "url": "https://www.bbc.com/yoruba/43780176"}
+{"i": 302, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56852890"}
+{"i": 303, "headline_found": ["train"], "share_13gram": 0.4884, "share_13gram_by_file": {"eval": 0.1124, "train": 0.376}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-46374751"}
+{"i": 304, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43369680"}
+{"i": 305, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/50015663"}
+{"i": 306, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-44263734"}
+{"i": 307, "headline_found": ["train"], "share_13gram": 0.5983, "share_13gram_by_file": {"eval": 0.0876, "train": 0.5107}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49124836"}
+{"i": 308, "headline_found": [], "share_13gram": 0.0111, "share_13gram_by_file": {"eval": 0.0, "train": 0.0111}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51513335"}
+{"i": 309, "headline_found": ["train"], "share_13gram": 0.5866, "share_13gram_by_file": {"eval": 0.0323, "train": 0.5543}, "url_found": [], "url": "https://www.bbc.com/yoruba/51625556"}
+{"i": 310, "headline_found": [], "share_13gram": 0.0033, "share_13gram_by_file": {"eval": 0.0, "train": 0.0033}, "url_found": [], "url": "https://www.bbc.com/yoruba/44734912"}
+{"i": 311, "headline_found": [], "share_13gram": 0.0206, "share_13gram_by_file": {"eval": 0.0, "train": 0.0206}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51528893"}
+{"i": 312, "headline_found": ["train"], "share_13gram": 0.0452, "share_13gram_by_file": {"eval": 0.0226, "train": 0.0452}, "url_found": [], "url": "https://www.bbc.com/yoruba/55445311"}
+{"i": 313, "headline_found": ["train"], "share_13gram": 0.6066, "share_13gram_by_file": {"eval": 0.0, "train": 0.6066}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-51198878"}
+{"i": 314, "headline_found": ["eval", "train"], "share_13gram": 0.5854, "share_13gram_by_file": {"eval": 0.1707, "train": 0.4146}, "url_found": [], "url": "https://www.bbc.com/yoruba/55255821"}
+{"i": 315, "headline_found": ["train"], "share_13gram": 0.661, "share_13gram_by_file": {"eval": 0.0, "train": 0.661}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-46095908"}
+{"i": 316, "headline_found": ["train"], "share_13gram": 0.5688, "share_13gram_by_file": {"eval": 0.0, "train": 0.5688}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47590712"}
+{"i": 317, "headline_found": ["train"], "share_13gram": 0.5689, "share_13gram_by_file": {"eval": 0.1234, "train": 0.4563}, "url_found": [], "url": "https://www.bbc.com/yoruba/54093867"}
+{"i": 318, "headline_found": ["train"], "share_13gram": 0.5859, "share_13gram_by_file": {"eval": 0.1055, "train": 0.4902}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47432180"}
+{"i": 319, "headline_found": ["train"], "share_13gram": 0.6068, "share_13gram_by_file": {"eval": 0.0, "train": 0.6068}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49289060"}
+{"i": 320, "headline_found": ["train"], "share_13gram": 0.5167, "share_13gram_by_file": {"eval": 0.0622, "train": 0.4545}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-48211055"}
+{"i": 321, "headline_found": ["train"], "share_13gram": 0.3439, "share_13gram_by_file": {"eval": 0.0608, "train": 0.2937}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-48343890"}
+{"i": 322, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47222397"}
+{"i": 323, "headline_found": [], "share_13gram": 0.0224, "share_13gram_by_file": {"eval": 0.0, "train": 0.0224}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-52195560"}
+{"i": 324, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56310819"}
+{"i": 325, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57003878"}
+{"i": 326, "headline_found": ["train"], "share_13gram": 0.6129, "share_13gram_by_file": {"eval": 0.1326, "train": 0.4803}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49195810"}
+{"i": 327, "headline_found": ["train"], "share_13gram": 0.526, "share_13gram_by_file": {"eval": 0.0, "train": 0.526}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48864889"}
+{"i": 328, "headline_found": ["eval", "train"], "share_13gram": 0.4589, "share_13gram_by_file": {"eval": 0.0582, "train": 0.4007}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47383960"}
+{"i": 329, "headline_found": ["train"], "share_13gram": 0.4673, "share_13gram_by_file": {"eval": 0.0374, "train": 0.4374}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50513918"}
+{"i": 330, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/55930375"}
+{"i": 331, "headline_found": ["eval", "train"], "share_13gram": 0.4348, "share_13gram_by_file": {"eval": 0.0773, "train": 0.3575}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47073675"}
+{"i": 332, "headline_found": ["train"], "share_13gram": 0.4303, "share_13gram_by_file": {"eval": 0.0122, "train": 0.4181}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-45912510"}
+{"i": 333, "headline_found": ["train"], "share_13gram": 0.5487, "share_13gram_by_file": {"eval": 0.0466, "train": 0.5021}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-52148061"}
+{"i": 334, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49886227"}
+{"i": 335, "headline_found": ["train"], "share_13gram": 0.4978, "share_13gram_by_file": {"eval": 0.0371, "train": 0.4606}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-55360238"}
+{"i": 336, "headline_found": ["train"], "share_13gram": 0.5008, "share_13gram_by_file": {"eval": 0.0807, "train": 0.4384}, "url_found": [], "url": "https://www.bbc.com/yoruba/54943080"}
+{"i": 337, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56884291"}
+{"i": 338, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49969349"}
+{"i": 339, "headline_found": ["train"], "share_13gram": 0.611, "share_13gram_by_file": {"eval": 0.0948, "train": 0.5162}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-43890370"}
+{"i": 340, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57150213"}
+{"i": 341, "headline_found": ["train"], "share_13gram": 0.4899, "share_13gram_by_file": {"eval": 0.0372, "train": 0.4527}, "url_found": [], "url": "https://www.bbc.com/yoruba/50954232"}
+{"i": 342, "headline_found": ["train"], "share_13gram": 0.6599, "share_13gram_by_file": {"eval": 0.2007, "train": 0.4592}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50031792"}
+{"i": 343, "headline_found": ["train"], "share_13gram": 0.5226, "share_13gram_by_file": {"eval": 0.0, "train": 0.5226}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-45544855"}
+{"i": 344, "headline_found": ["train"], "share_13gram": 0.5938, "share_13gram_by_file": {"eval": 0.0703, "train": 0.5234}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47600857"}
+{"i": 345, "headline_found": [], "share_13gram": 0.0168, "share_13gram_by_file": {"eval": 0.0, "train": 0.0168}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47621769"}
+{"i": 346, "headline_found": ["train"], "share_13gram": 0.6179, "share_13gram_by_file": {"eval": 0.0579, "train": 0.5731}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53620897"}
+{"i": 347, "headline_found": ["train"], "share_13gram": 0.6304, "share_13gram_by_file": {"eval": 0.0815, "train": 0.5489}, "url_found": [], "url": "https://www.bbc.com/yoruba/53395917"}
+{"i": 348, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56708480"}
+{"i": 349, "headline_found": ["train"], "share_13gram": 0.447, "share_13gram_by_file": {"eval": 0.0, "train": 0.447}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-47869842"}
+{"i": 350, "headline_found": ["train"], "share_13gram": 0.513, "share_13gram_by_file": {"eval": 0.0504, "train": 0.48}, "url_found": [], "url": "https://www.bbc.com/yoruba/48048430"}
+{"i": 351, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46251735"}
+{"i": 352, "headline_found": ["train"], "share_13gram": 0.4727, "share_13gram_by_file": {"eval": 0.0765, "train": 0.3962}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-54716199"}
+{"i": 353, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56427361"}
+{"i": 354, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49737712"}
+{"i": 355, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-51464864"}
+{"i": 356, "headline_found": ["eval"], "share_13gram": 0.6614, "share_13gram_by_file": {"eval": 0.209, "train": 0.4524}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47601462"}
+{"i": 357, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50385275"}
+{"i": 358, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51044377"}
+{"i": 359, "headline_found": ["train"], "share_13gram": 0.5817, "share_13gram_by_file": {"eval": 0.0246, "train": 0.5817}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54329903"}
+{"i": 360, "headline_found": ["train"], "share_13gram": 0.5271, "share_13gram_by_file": {"eval": 0.0458, "train": 0.4879}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53296639"}
+{"i": 361, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/57310469"}
+{"i": 362, "headline_found": ["train"], "share_13gram": 0.4737, "share_13gram_by_file": {"eval": 0.1754, "train": 0.2982}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47980365"}
+{"i": 363, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-43333708"}
+{"i": 364, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56094407"}
+{"i": 365, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55643179"}
+{"i": 366, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44585864"}
+{"i": 367, "headline_found": ["train"], "share_13gram": 0.6567, "share_13gram_by_file": {"eval": 0.1888, "train": 0.4678}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49274481"}
+{"i": 368, "headline_found": ["train"], "share_13gram": 0.5952, "share_13gram_by_file": {"eval": 0.0804, "train": 0.5268}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46775903"}
+{"i": 369, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56059614"}
+{"i": 370, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-44316425"}
+{"i": 371, "headline_found": ["train"], "share_13gram": 0.6349, "share_13gram_by_file": {"eval": 0.0062, "train": 0.6349}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46767773"}
+{"i": 372, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44165349"}
+{"i": 373, "headline_found": ["eval", "train"], "share_13gram": 0.3281, "share_13gram_by_file": {"eval": 0.0032, "train": 0.3249}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49446355"}
+{"i": 374, "headline_found": [], "share_13gram": 0.0031, "share_13gram_by_file": {"eval": 0.0031, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-50045501"}
+{"i": 375, "headline_found": ["train"], "share_13gram": 0.65, "share_13gram_by_file": {"eval": 0.1275, "train": 0.5225}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48508713"}
+{"i": 376, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50654816"}
+{"i": 377, "headline_found": ["train"], "share_13gram": 0.6301, "share_13gram_by_file": {"eval": 0.0, "train": 0.6301}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43787175"}
+{"i": 378, "headline_found": ["train"], "share_13gram": 0.5198, "share_13gram_by_file": {"eval": 0.0038, "train": 0.516}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43167944"}
+{"i": 379, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-44428877"}
+{"i": 380, "headline_found": ["train"], "share_13gram": 0.6111, "share_13gram_by_file": {"eval": 0.0, "train": 0.6111}, "url_found": [], "url": "https://www.bbc.com/yoruba/48946885"}
+{"i": 381, "headline_found": ["eval", "train"], "share_13gram": 0.4713, "share_13gram_by_file": {"eval": 0.0, "train": 0.4713}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-47113374"}
+{"i": 382, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-44106421"}
+{"i": 383, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55792488"}
+{"i": 384, "headline_found": ["train"], "share_13gram": 0.6518, "share_13gram_by_file": {"eval": 0.0497, "train": 0.6123}, "url_found": [], "url": "https://www.bbc.com/yoruba/55654239"}
+{"i": 385, "headline_found": ["train"], "share_13gram": 0.4762, "share_13gram_by_file": {"eval": 0.1088, "train": 0.3673}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-49926919"}
+{"i": 386, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56983915"}
+{"i": 387, "headline_found": [], "share_13gram": 0.0176, "share_13gram_by_file": {"eval": 0.0176, "train": 0.0176}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55408898"}
+{"i": 388, "headline_found": ["train"], "share_13gram": 0.6314, "share_13gram_by_file": {"eval": 0.0, "train": 0.6314}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49544800"}
+{"i": 389, "headline_found": ["train"], "share_13gram": 0.6047, "share_13gram_by_file": {"eval": 0.0128, "train": 0.592}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-45466158"}
+{"i": 390, "headline_found": ["train"], "share_13gram": 0.5498, "share_13gram_by_file": {"eval": 0.0, "train": 0.5498}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49480000"}
+{"i": 391, "headline_found": ["train"], "share_13gram": 0.6182, "share_13gram_by_file": {"eval": 0.0318, "train": 0.6045}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-47702986"}
+{"i": 392, "headline_found": ["train"], "share_13gram": 0.5625, "share_13gram_by_file": {"eval": 0.0074, "train": 0.5551}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-48574330"}
+{"i": 393, "headline_found": [], "share_13gram": 0.0066, "share_13gram_by_file": {"eval": 0.0066, "train": 0.0066}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56906012"}
+{"i": 394, "headline_found": ["eval", "train"], "share_13gram": 0.568, "share_13gram_by_file": {"eval": 0.0363, "train": 0.537}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48837429"}
+{"i": 395, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56411341"}
+{"i": 396, "headline_found": [], "share_13gram": 0.0042, "share_13gram_by_file": {"eval": 0.0, "train": 0.0042}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46969533"}
+{"i": 397, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53908414"}
+{"i": 398, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44695736"}
+{"i": 399, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57049098"}
+{"i": 400, "headline_found": ["eval", "train"], "share_13gram": 0.5196, "share_13gram_by_file": {"eval": 0.0, "train": 0.5196}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45080747"}
+{"i": 401, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/51733190"}
+{"i": 402, "headline_found": ["train"], "share_13gram": 0.5283, "share_13gram_by_file": {"eval": 0.1057, "train": 0.4226}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49335592"}
+{"i": 403, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46956253"}
+{"i": 404, "headline_found": ["train"], "share_13gram": 0.477, "share_13gram_by_file": {"eval": 0.0, "train": 0.477}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-44281538"}
+{"i": 405, "headline_found": ["train"], "share_13gram": 0.3844, "share_13gram_by_file": {"eval": 0.0244, "train": 0.3659}, "url_found": [], "url": "https://www.bbc.com/yoruba/49944376"}
+{"i": 406, "headline_found": ["train"], "share_13gram": 0.5862, "share_13gram_by_file": {"eval": 0.0207, "train": 0.5862}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48606777"}
+{"i": 407, "headline_found": ["train"], "share_13gram": 0.5498, "share_13gram_by_file": {"eval": 0.0687, "train": 0.5086}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54321741"}
+{"i": 408, "headline_found": ["train"], "share_13gram": 0.5965, "share_13gram_by_file": {"eval": 0.0307, "train": 0.5965}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55614510"}
+{"i": 409, "headline_found": ["train"], "share_13gram": 0.6047, "share_13gram_by_file": {"eval": 0.1163, "train": 0.4884}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46340935"}
+{"i": 410, "headline_found": ["eval", "train"], "share_13gram": 0.5204, "share_13gram_by_file": {"eval": 0.0179, "train": 0.5204}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51957241"}
+{"i": 411, "headline_found": ["eval", "train"], "share_13gram": 0.5636, "share_13gram_by_file": {"eval": 0.0702, "train": 0.5044}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-54707308"}
+{"i": 412, "headline_found": ["train"], "share_13gram": 0.0128, "share_13gram_by_file": {"eval": 0.0128, "train": 0.0128}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54997679"}
+{"i": 413, "headline_found": ["train"], "share_13gram": 0.5148, "share_13gram_by_file": {"eval": 0.0, "train": 0.5148}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47892694"}
+{"i": 414, "headline_found": ["eval", "train"], "share_13gram": 0.6667, "share_13gram_by_file": {"eval": 0.2431, "train": 0.4236}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45906615"}
+{"i": 415, "headline_found": ["train"], "share_13gram": 0.5249, "share_13gram_by_file": {"eval": 0.0166, "train": 0.5097}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45830415"}
+{"i": 416, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/44021310"}
+{"i": 417, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-55711262"}
+{"i": 418, "headline_found": ["train"], "share_13gram": 0.6711, "share_13gram_by_file": {"eval": 0.0044, "train": 0.6711}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47866941"}
+{"i": 419, "headline_found": ["train"], "share_13gram": 0.4211, "share_13gram_by_file": {"eval": 0.0, "train": 0.4211}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48180996"}
+{"i": 420, "headline_found": ["eval", "train"], "share_13gram": 0.6286, "share_13gram_by_file": {"eval": 0.1786, "train": 0.45}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49046365"}
+{"i": 421, "headline_found": [], "share_13gram": 0.115, "share_13gram_by_file": {"eval": 0.0258, "train": 0.115}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51353829"}
+{"i": 422, "headline_found": ["train"], "share_13gram": 0.5765, "share_13gram_by_file": {"eval": 0.0798, "train": 0.4967}, "url_found": [], "url": "https://www.bbc.com/yoruba/53126366"}
+{"i": 423, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-52105796"}
+{"i": 424, "headline_found": ["train"], "share_13gram": 0.6593, "share_13gram_by_file": {"eval": 0.0637, "train": 0.6029}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48865099"}
+{"i": 425, "headline_found": ["train"], "share_13gram": 0.3978, "share_13gram_by_file": {"eval": 0.0445, "train": 0.3616}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46703397"}
+{"i": 426, "headline_found": [], "share_13gram": 0.0161, "share_13gram_by_file": {"eval": 0.0, "train": 0.0161}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50883697"}
+{"i": 427, "headline_found": [], "share_13gram": 0.5426, "share_13gram_by_file": {"eval": 0.0475, "train": 0.5213}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-55183216"}
+{"i": 428, "headline_found": ["train"], "share_13gram": 0.5668, "share_13gram_by_file": {"eval": 0.1083, "train": 0.5668}, "url_found": [], "url": "https://www.bbc.com/yoruba/55183362"}
+{"i": 429, "headline_found": ["train"], "share_13gram": 0.5683, "share_13gram_by_file": {"eval": 0.0, "train": 0.5683}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49786169"}
+{"i": 430, "headline_found": ["train"], "share_13gram": 0.4962, "share_13gram_by_file": {"eval": 0.0038, "train": 0.4962}, "url_found": [], "url": "https://www.bbc.com/yoruba/48823541"}
+{"i": 431, "headline_found": ["train"], "share_13gram": 0.0385, "share_13gram_by_file": {"eval": 0.0346, "train": 0.0115}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47493186"}
+{"i": 432, "headline_found": ["train"], "share_13gram": 0.5538, "share_13gram_by_file": {"eval": 0.0885, "train": 0.4885}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54611180"}
+{"i": 433, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/43207757"}
+{"i": 434, "headline_found": ["eval", "train"], "share_13gram": 0.589, "share_13gram_by_file": {"eval": 0.0, "train": 0.589}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54611178"}
+{"i": 435, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46716813"}
+{"i": 436, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43617355"}
+{"i": 437, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56150989"}
+{"i": 438, "headline_found": [], "share_13gram": 0.0113, "share_13gram_by_file": {"eval": 0.0097, "train": 0.0113}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55951659"}
+{"i": 439, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56520653"}
+{"i": 440, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57019381"}
+{"i": 441, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/54957876"}
+{"i": 442, "headline_found": ["eval", "train"], "share_13gram": 0.6571, "share_13gram_by_file": {"eval": 0.0, "train": 0.6571}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46629643"}
+{"i": 443, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44244675"}
+{"i": 444, "headline_found": ["eval", "train"], "share_13gram": 0.6338, "share_13gram_by_file": {"eval": 0.1479, "train": 0.4953}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53455453"}
+{"i": 445, "headline_found": ["train"], "share_13gram": 0.5336, "share_13gram_by_file": {"eval": 0.0098, "train": 0.5336}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47921823"}
+{"i": 446, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55851694"}
+{"i": 447, "headline_found": ["eval", "train"], "share_13gram": 0.5052, "share_13gram_by_file": {"eval": 0.0747, "train": 0.4378}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-46271919"}
+{"i": 448, "headline_found": ["train"], "share_13gram": 0.0253, "share_13gram_by_file": {"eval": 0.0253, "train": 0.0253}, "url_found": [], "url": "https://www.bbc.com/yoruba/55055814"}
+{"i": 449, "headline_found": ["train"], "share_13gram": 0.7003, "share_13gram_by_file": {"eval": 0.0772, "train": 0.6231}, "url_found": [], "url": "https://www.bbc.com/yoruba/42828826"}
+{"i": 450, "headline_found": [], "share_13gram": 0.0108, "share_13gram_by_file": {"eval": 0.0, "train": 0.0108}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44891124"}
+{"i": 451, "headline_found": ["eval", "train"], "share_13gram": 0.5238, "share_13gram_by_file": {"eval": 0.0, "train": 0.5238}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50520194"}
+{"i": 452, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56800171"}
+{"i": 453, "headline_found": ["train"], "share_13gram": 0.6289, "share_13gram_by_file": {"eval": 0.0567, "train": 0.5825}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50513189"}
+{"i": 454, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56206646"}
+{"i": 455, "headline_found": ["train"], "share_13gram": 0.6101, "share_13gram_by_file": {"eval": 0.0126, "train": 0.6101}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51471099"}
+{"i": 456, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-51508169"}
+{"i": 457, "headline_found": [], "share_13gram": 0.0296, "share_13gram_by_file": {"eval": 0.0296, "train": 0.0296}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-54034645"}
+{"i": 458, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/49947022"}
+{"i": 459, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-45193843"}
+{"i": 460, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-44949015"}
+{"i": 461, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56658702"}
+{"i": 462, "headline_found": ["eval", "train"], "share_13gram": 0.4825, "share_13gram_by_file": {"eval": 0.0123, "train": 0.4825}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50357405"}
+{"i": 463, "headline_found": [], "share_13gram": 0.037, "share_13gram_by_file": {"eval": 0.037, "train": 0.037}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54173389"}
+{"i": 464, "headline_found": ["train"], "share_13gram": 0.4967, "share_13gram_by_file": {"eval": 0.0, "train": 0.4967}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-43304966"}
+{"i": 465, "headline_found": [], "share_13gram": 0.0054, "share_13gram_by_file": {"eval": 0.0, "train": 0.0054}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43081992"}
+{"i": 466, "headline_found": ["train"], "share_13gram": 0.7109, "share_13gram_by_file": {"eval": 0.0, "train": 0.7109}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47567933"}
+{"i": 467, "headline_found": ["train"], "share_13gram": 0.5659, "share_13gram_by_file": {"eval": 0.0, "train": 0.5659}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50017941"}
+{"i": 468, "headline_found": [], "share_13gram": 0.0383, "share_13gram_by_file": {"eval": 0.0085, "train": 0.0383}, "url_found": [], "url": "https://www.bbc.com/yoruba/50980344"}
+{"i": 469, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56976930"}
+{"i": 470, "headline_found": [], "share_13gram": 0.0031, "share_13gram_by_file": {"eval": 0.0, "train": 0.0031}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56839919"}
+{"i": 471, "headline_found": ["train"], "share_13gram": 0.6237, "share_13gram_by_file": {"eval": 0.1777, "train": 0.446}, "url_found": [], "url": "https://www.bbc.com/yoruba/47030822"}
+{"i": 472, "headline_found": ["train"], "share_13gram": 0.7447, "share_13gram_by_file": {"eval": 0.0, "train": 0.7447}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48137292"}
+{"i": 473, "headline_found": ["train"], "share_13gram": 0.5518, "share_13gram_by_file": {"eval": 0.0095, "train": 0.5518}, "url_found": [], "url": "https://www.bbc.com/yoruba/54597317"}
+{"i": 474, "headline_found": ["train"], "share_13gram": 0.5202, "share_13gram_by_file": {"eval": 0.0645, "train": 0.461}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54620311"}
+{"i": 475, "headline_found": ["train"], "share_13gram": 0.523, "share_13gram_by_file": {"eval": 0.0822, "train": 0.4507}, "url_found": [], "url": "https://www.bbc.com/yoruba/50072912"}
+{"i": 476, "headline_found": ["train"], "share_13gram": 0.5862, "share_13gram_by_file": {"eval": 0.133, "train": 0.4631}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-49994468"}
+{"i": 477, "headline_found": [], "share_13gram": 0.029, "share_13gram_by_file": {"eval": 0.0, "train": 0.029}, "url_found": [], "url": "https://www.bbc.com/yoruba/50122394"}
+{"i": 478, "headline_found": ["train"], "share_13gram": 0.561, "share_13gram_by_file": {"eval": 0.0, "train": 0.561}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51033751"}
+{"i": 479, "headline_found": ["train"], "share_13gram": 0.6405, "share_13gram_by_file": {"eval": 0.0, "train": 0.6405}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43558276"}
+{"i": 480, "headline_found": [], "share_13gram": 0.0063, "share_13gram_by_file": {"eval": 0.0063, "train": 0.0063}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55937829"}
+{"i": 481, "headline_found": ["eval", "train"], "share_13gram": 0.5292, "share_13gram_by_file": {"eval": 0.0174, "train": 0.5118}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46406352"}
+{"i": 482, "headline_found": ["eval", "train"], "share_13gram": 0.6588, "share_13gram_by_file": {"eval": 0.2227, "train": 0.436}, "url_found": [], "url": "https://www.bbc.com/yoruba/47438745"}
+{"i": 483, "headline_found": [], "share_13gram": 0.0039, "share_13gram_by_file": {"eval": 0.0039, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43144682"}
+{"i": 484, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/44202932"}
+{"i": 485, "headline_found": [], "share_13gram": 0.0102, "share_13gram_by_file": {"eval": 0.0, "train": 0.0102}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47487257"}
+{"i": 486, "headline_found": ["train"], "share_13gram": 0.3636, "share_13gram_by_file": {"eval": 0.0, "train": 0.3636}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47817422"}
+{"i": 487, "headline_found": ["train"], "share_13gram": 0.5231, "share_13gram_by_file": {"eval": 0.0, "train": 0.5231}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47927965"}
+{"i": 488, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/55601403"}
+{"i": 489, "headline_found": [], "share_13gram": 0.0681, "share_13gram_by_file": {"eval": 0.0323, "train": 0.0681}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51094680"}
+{"i": 490, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49631079"}
+{"i": 491, "headline_found": ["train"], "share_13gram": 0.4498, "share_13gram_by_file": {"eval": 0.0502, "train": 0.4163}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-54306993"}
+{"i": 492, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56561374"}
+{"i": 493, "headline_found": [], "share_13gram": 0.0254, "share_13gram_by_file": {"eval": 0.0254, "train": 0.0254}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56279875"}
+{"i": 494, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55851686"}
+{"i": 495, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55879367"}
+{"i": 496, "headline_found": ["eval", "train"], "share_13gram": 0.6054, "share_13gram_by_file": {"eval": 0.0782, "train": 0.5408}, "url_found": [], "url": "https://www.bbc.com/yoruba/53626951"}
+{"i": 497, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/49830555"}
+{"i": 498, "headline_found": ["train"], "share_13gram": 0.5154, "share_13gram_by_file": {"eval": 0.0926, "train": 0.4228}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-53790560"}
+{"i": 499, "headline_found": [], "share_13gram": 0.0135, "share_13gram_by_file": {"eval": 0.0, "train": 0.0135}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49627705"}
+{"i": 500, "headline_found": ["train"], "share_13gram": 0.3368, "share_13gram_by_file": {"eval": 0.0517, "train": 0.2913}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53813895"}
+{"i": 501, "headline_found": [], "share_13gram": 0.0139, "share_13gram_by_file": {"eval": 0.0139, "train": 0.0056}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53232348"}
+{"i": 502, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57075230"}
+{"i": 503, "headline_found": ["train"], "share_13gram": 0.5336, "share_13gram_by_file": {"eval": 0.0, "train": 0.5336}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46010764"}
+{"i": 504, "headline_found": ["train"], "share_13gram": 0.6068, "share_13gram_by_file": {"eval": 0.0342, "train": 0.6068}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54367397"}
+{"i": 505, "headline_found": ["train"], "share_13gram": 0.5223, "share_13gram_by_file": {"eval": 0.0223, "train": 0.5}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49875297"}
+{"i": 506, "headline_found": [], "share_13gram": 0.036, "share_13gram_by_file": {"eval": 0.0111, "train": 0.036}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50004891"}
+{"i": 507, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43017998"}
+{"i": 508, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50086633"}
+{"i": 509, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-50803105"}
+{"i": 510, "headline_found": ["train"], "share_13gram": 0.57, "share_13gram_by_file": {"eval": 0.0586, "train": 0.5114}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54061859"}
+{"i": 511, "headline_found": [], "share_13gram": 0.0045, "share_13gram_by_file": {"eval": 0.0, "train": 0.0045}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-54933499"}
+{"i": 512, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49593533"}
+{"i": 513, "headline_found": ["eval", "train"], "share_13gram": 0.4961, "share_13gram_by_file": {"eval": 0.1969, "train": 0.2992}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47767167"}
+{"i": 514, "headline_found": [], "share_13gram": 0.0219, "share_13gram_by_file": {"eval": 0.0, "train": 0.0219}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50017519"}
+{"i": 515, "headline_found": ["train"], "share_13gram": 0.6842, "share_13gram_by_file": {"eval": 0.1579, "train": 0.5263}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46199376"}
+{"i": 516, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55505583"}
+{"i": 517, "headline_found": ["eval", "train"], "share_13gram": 0.6653, "share_13gram_by_file": {"eval": 0.0, "train": 0.6653}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47109209"}
+{"i": 518, "headline_found": ["train"], "share_13gram": 0.6618, "share_13gram_by_file": {"eval": 0.0, "train": 0.6618}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-47639106"}
+{"i": 519, "headline_found": ["train"], "share_13gram": 0.5244, "share_13gram_by_file": {"eval": 0.0762, "train": 0.4756}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53486727"}
+{"i": 520, "headline_found": ["train"], "share_13gram": 0.5434, "share_13gram_by_file": {"eval": 0.0, "train": 0.5434}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48110666"}
+{"i": 521, "headline_found": [], "share_13gram": 0.0026, "share_13gram_by_file": {"eval": 0.0, "train": 0.0026}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56547182"}
+{"i": 522, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/42985309"}
+{"i": 523, "headline_found": ["eval", "train"], "share_13gram": 0.67, "share_13gram_by_file": {"eval": 0.1534, "train": 0.5514}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-53732730"}
+{"i": 524, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45026851"}
+{"i": 525, "headline_found": [], "share_13gram": 0.0132, "share_13gram_by_file": {"eval": 0.0, "train": 0.0132}, "url_found": [], "url": "https://www.bbc.com/yoruba/56534321"}
+{"i": 526, "headline_found": ["train"], "share_13gram": 0.7286, "share_13gram_by_file": {"eval": 0.0, "train": 0.7286}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46416855"}
+{"i": 527, "headline_found": ["train"], "share_13gram": 0.5858, "share_13gram_by_file": {"eval": 0.0291, "train": 0.5858}, "url_found": [], "url": "https://www.bbc.com/yoruba/53440887"}
+{"i": 528, "headline_found": ["train"], "share_13gram": 0.4128, "share_13gram_by_file": {"eval": 0.0275, "train": 0.4006}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-55098175"}
+{"i": 529, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46888532"}
+{"i": 530, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/46678714"}
+{"i": 531, "headline_found": [], "share_13gram": 0.0168, "share_13gram_by_file": {"eval": 0.0, "train": 0.0168}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51582950"}
+{"i": 532, "headline_found": ["train"], "share_13gram": 0.5087, "share_13gram_by_file": {"eval": 0.0, "train": 0.5087}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-49923989"}
+{"i": 533, "headline_found": ["train"], "share_13gram": 0.5009, "share_13gram_by_file": {"eval": 0.0887, "train": 0.4209}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-53289543"}
+{"i": 534, "headline_found": [], "share_13gram": 0.2194, "share_13gram_by_file": {"eval": 0.0102, "train": 0.2194}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51063049"}
+{"i": 535, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56574631"}
+{"i": 536, "headline_found": ["train"], "share_13gram": 0.6137, "share_13gram_by_file": {"eval": 0.0327, "train": 0.5811}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47295231"}
+{"i": 537, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50031680"}
+{"i": 538, "headline_found": [], "share_13gram": 0.0096, "share_13gram_by_file": {"eval": 0.0072, "train": 0.0096}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-50931688"}
+{"i": 539, "headline_found": ["train"], "share_13gram": 0.5221, "share_13gram_by_file": {"eval": 0.0, "train": 0.5221}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53011386"}
+{"i": 540, "headline_found": [], "share_13gram": 0.0351, "share_13gram_by_file": {"eval": 0.0159, "train": 0.0351}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54382731"}
+{"i": 541, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57231251"}
+{"i": 542, "headline_found": ["train"], "share_13gram": 0.6219, "share_13gram_by_file": {"eval": 0.0729, "train": 0.549}, "url_found": [], "url": "https://www.bbc.com/yoruba/44844648"}
+{"i": 543, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50388835"}
+{"i": 544, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44927287"}
+{"i": 545, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51519978"}
+{"i": 546, "headline_found": ["eval", "train"], "share_13gram": 0.5922, "share_13gram_by_file": {"eval": 0.0, "train": 0.5922}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-45042521"}
+{"i": 547, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/45280035"}
+{"i": 548, "headline_found": [], "share_13gram": 0.0583, "share_13gram_by_file": {"eval": 0.0583, "train": 0.0583}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55422136"}
+{"i": 549, "headline_found": ["train"], "share_13gram": 0.5584, "share_13gram_by_file": {"eval": 0.0069, "train": 0.5584}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48429732"}
+{"i": 550, "headline_found": ["train"], "share_13gram": 0.4506, "share_13gram_by_file": {"eval": 0.0, "train": 0.4506}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53200663"}
+{"i": 551, "headline_found": ["train"], "share_13gram": 0.6173, "share_13gram_by_file": {"eval": 0.1019, "train": 0.5788}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47635038"}
+{"i": 552, "headline_found": ["eval", "train"], "share_13gram": 0.5521, "share_13gram_by_file": {"eval": 0.0577, "train": 0.5144}, "url_found": [], "url": "https://www.bbc.com/yoruba/54971088"}
+{"i": 553, "headline_found": [], "share_13gram": 0.0157, "share_13gram_by_file": {"eval": 0.0157, "train": 0.0157}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-50052095"}
+{"i": 554, "headline_found": ["train"], "share_13gram": 0.6532, "share_13gram_by_file": {"eval": 0.0, "train": 0.6532}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50863178"}
+{"i": 555, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55508270"}
+{"i": 556, "headline_found": ["eval", "train"], "share_13gram": 0.641, "share_13gram_by_file": {"eval": 0.1068, "train": 0.5342}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46806233"}
+{"i": 557, "headline_found": ["train"], "share_13gram": 0.6064, "share_13gram_by_file": {"eval": 0.0373, "train": 0.5822}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-52799023"}
+{"i": 558, "headline_found": ["train"], "share_13gram": 0.5526, "share_13gram_by_file": {"eval": 0.0467, "train": 0.5058}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46148957"}
+{"i": 559, "headline_found": ["train"], "share_13gram": 0.5939, "share_13gram_by_file": {"eval": 0.0, "train": 0.5939}, "url_found": [], "url": "https://www.bbc.com/yoruba/50773899"}
+{"i": 560, "headline_found": [], "share_13gram": 0.3596, "share_13gram_by_file": {"eval": 0.0, "train": 0.3596}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-55074564"}
+{"i": 561, "headline_found": ["train"], "share_13gram": 0.5384, "share_13gram_by_file": {"eval": 0.0512, "train": 0.4872}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43214356"}
+{"i": 562, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57283668"}
+{"i": 563, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49815057"}
+{"i": 564, "headline_found": ["train"], "share_13gram": 0.6567, "share_13gram_by_file": {"eval": 0.0448, "train": 0.6567}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48300789"}
+{"i": 565, "headline_found": [], "share_13gram": 0.0643, "share_13gram_by_file": {"eval": 0.0345, "train": 0.0643}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56998653"}
+{"i": 566, "headline_found": ["train"], "share_13gram": 0.6947, "share_13gram_by_file": {"eval": 0.0, "train": 0.6947}, "url_found": [], "url": "https://www.bbc.com/yoruba/43048512"}
+{"i": 567, "headline_found": ["train"], "share_13gram": 0.5506, "share_13gram_by_file": {"eval": 0.0387, "train": 0.5181}, "url_found": [], "url": "https://www.bbc.com/yoruba/43036559"}
+{"i": 568, "headline_found": ["train"], "share_13gram": 0.5588, "share_13gram_by_file": {"eval": 0.125, "train": 0.4632}, "url_found": [], "url": "https://www.bbc.com/yoruba/50120933"}
+{"i": 569, "headline_found": ["eval", "train"], "share_13gram": 0.6456, "share_13gram_by_file": {"eval": 0.1772, "train": 0.4684}, "url_found": [], "url": "https://www.bbc.com/yoruba/43773307"}
+{"i": 570, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43616163"}
+{"i": 571, "headline_found": ["train"], "share_13gram": 0.5238, "share_13gram_by_file": {"eval": 0.119, "train": 0.4048}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48947954"}
+{"i": 572, "headline_found": ["train"], "share_13gram": 0.6567, "share_13gram_by_file": {"eval": 0.0, "train": 0.6567}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44126079"}
+{"i": 573, "headline_found": [], "share_13gram": 0.0234, "share_13gram_by_file": {"eval": 0.0, "train": 0.0234}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50452640"}
+{"i": 574, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57295403"}
+{"i": 575, "headline_found": ["train"], "share_13gram": 0.7314, "share_13gram_by_file": {"eval": 0.1089, "train": 0.6225}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-51785773"}
+{"i": 576, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-51152553"}
+{"i": 577, "headline_found": ["train"], "share_13gram": 0.6441, "share_13gram_by_file": {"eval": 0.0, "train": 0.6441}, "url_found": [], "url": "https://www.bbc.com/yoruba/52551455"}
+{"i": 578, "headline_found": ["train"], "share_13gram": 0.5066, "share_13gram_by_file": {"eval": 0.0, "train": 0.5066}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-47302205"}
+{"i": 579, "headline_found": ["train"], "share_13gram": 0.7056, "share_13gram_by_file": {"eval": 0.0, "train": 0.7056}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-48186416"}
+{"i": 580, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56615461"}
+{"i": 581, "headline_found": ["train"], "share_13gram": 0.5765, "share_13gram_by_file": {"eval": 0.1824, "train": 0.3941}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-51605952"}
+{"i": 582, "headline_found": ["train"], "share_13gram": 0.4426, "share_13gram_by_file": {"eval": 0.1311, "train": 0.3115}, "url_found": [], "url": "https://www.bbc.com/yoruba/47134928"}
+{"i": 583, "headline_found": ["train"], "share_13gram": 0.7156, "share_13gram_by_file": {"eval": 0.0, "train": 0.7156}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49246710"}
+{"i": 584, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-55914942"}
+{"i": 585, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56281924"}
+{"i": 586, "headline_found": ["train"], "share_13gram": 0.6464, "share_13gram_by_file": {"eval": 0.0363, "train": 0.6101}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51887644"}
+{"i": 587, "headline_found": [], "share_13gram": 0.061, "share_13gram_by_file": {"eval": 0.039, "train": 0.061}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51556080"}
+{"i": 588, "headline_found": ["train"], "share_13gram": 0.4718, "share_13gram_by_file": {"eval": 0.0323, "train": 0.4637}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54652676"}
+{"i": 589, "headline_found": [], "share_13gram": 0.0032, "share_13gram_by_file": {"eval": 0.0, "train": 0.0032}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50819743"}
+{"i": 590, "headline_found": [], "share_13gram": 0.0352, "share_13gram_by_file": {"eval": 0.0229, "train": 0.0352}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55421138"}
+{"i": 591, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56220949"}
+{"i": 592, "headline_found": ["train"], "share_13gram": 0.659, "share_13gram_by_file": {"eval": 0.0, "train": 0.659}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51410512"}
+{"i": 593, "headline_found": ["train"], "share_13gram": 0.5648, "share_13gram_by_file": {"eval": 0.0, "train": 0.5648}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43200648"}
+{"i": 594, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/44249367"}
+{"i": 595, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/49659213"}
+{"i": 596, "headline_found": ["train"], "share_13gram": 0.6789, "share_13gram_by_file": {"eval": 0.0669, "train": 0.6187}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50569228"}
+{"i": 597, "headline_found": ["eval", "train"], "share_13gram": 0.6325, "share_13gram_by_file": {"eval": 0.0, "train": 0.6325}, "url_found": [], "url": "https://www.bbc.com/yoruba/44862669"}
+{"i": 598, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55516719"}
+{"i": 599, "headline_found": ["train"], "share_13gram": 0.5723, "share_13gram_by_file": {"eval": 0.1635, "train": 0.4088}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50217404"}
+{"i": 600, "headline_found": ["train"], "share_13gram": 0.5549, "share_13gram_by_file": {"eval": 0.0347, "train": 0.5202}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48763993"}
+{"i": 601, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-57067561"}
+{"i": 602, "headline_found": ["train"], "share_13gram": 0.7368, "share_13gram_by_file": {"eval": 0.0, "train": 0.7368}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-47751697"}
+{"i": 603, "headline_found": [], "share_13gram": 0.5556, "share_13gram_by_file": {"eval": 0.0844, "train": 0.4897}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54281973"}
+{"i": 604, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43711419"}
+{"i": 605, "headline_found": ["train"], "share_13gram": 0.0055, "share_13gram_by_file": {"eval": 0.0, "train": 0.0055}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-52059677"}
+{"i": 606, "headline_found": ["train"], "share_13gram": 0.6521, "share_13gram_by_file": {"eval": 0.0327, "train": 0.6207}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46429922"}
+{"i": 607, "headline_found": ["train"], "share_13gram": 0.448, "share_13gram_by_file": {"eval": 0.0911, "train": 0.368}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-55270408"}
+{"i": 608, "headline_found": ["train"], "share_13gram": 0.4811, "share_13gram_by_file": {"eval": 0.0815, "train": 0.3996}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-53868064"}
+{"i": 609, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-43986164"}
+{"i": 610, "headline_found": ["train"], "share_13gram": 0.7005, "share_13gram_by_file": {"eval": 0.0615, "train": 0.6484}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51867712"}
+{"i": 611, "headline_found": ["train"], "share_13gram": 0.7625, "share_13gram_by_file": {"eval": 0.0, "train": 0.7625}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-43464277"}
+{"i": 612, "headline_found": ["train"], "share_13gram": 0.6051, "share_13gram_by_file": {"eval": 0.0603, "train": 0.5612}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50583750"}
+{"i": 613, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/50676255"}
+{"i": 614, "headline_found": [], "share_13gram": 0.5193, "share_13gram_by_file": {"eval": 0.0, "train": 0.5193}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-46296779"}
+{"i": 615, "headline_found": ["train"], "share_13gram": 0.5878, "share_13gram_by_file": {"eval": 0.0, "train": 0.5878}, "url_found": [], "url": "https://www.bbc.com/yoruba/50792791"}
+{"i": 616, "headline_found": ["train"], "share_13gram": 0.7599, "share_13gram_by_file": {"eval": 0.0, "train": 0.7599}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48162546"}
+{"i": 617, "headline_found": [], "share_13gram": 0.012, "share_13gram_by_file": {"eval": 0.012, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43674234"}
+{"i": 618, "headline_found": [], "share_13gram": 0.0381, "share_13gram_by_file": {"eval": 0.0, "train": 0.0381}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55026446"}
+{"i": 619, "headline_found": ["eval", "train"], "share_13gram": 0.5522, "share_13gram_by_file": {"eval": 0.0448, "train": 0.5522}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55217605"}
+{"i": 620, "headline_found": ["train"], "share_13gram": 0.6204, "share_13gram_by_file": {"eval": 0.0, "train": 0.6204}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53957015"}
+{"i": 621, "headline_found": ["train"], "share_13gram": 0.6188, "share_13gram_by_file": {"eval": 0.0, "train": 0.6188}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45037889"}
+{"i": 622, "headline_found": [], "share_13gram": 0.0078, "share_13gram_by_file": {"eval": 0.0078, "train": 0.0078}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55976363"}
+{"i": 623, "headline_found": ["eval", "train"], "share_13gram": 0.7094, "share_13gram_by_file": {"eval": 0.0784, "train": 0.631}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48568997"}
+{"i": 624, "headline_found": ["train"], "share_13gram": 0.5349, "share_13gram_by_file": {"eval": 0.0581, "train": 0.4884}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-55696740"}
+{"i": 625, "headline_found": [], "share_13gram": 0.4465, "share_13gram_by_file": {"eval": 0.007, "train": 0.4465}, "url_found": [], "url": "https://www.bbc.com/yoruba/53386489"}
+{"i": 626, "headline_found": ["train"], "share_13gram": 0.5036, "share_13gram_by_file": {"eval": 0.0109, "train": 0.5036}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44851719"}
+{"i": 627, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45650232"}
+{"i": 628, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/44352491"}
+{"i": 629, "headline_found": ["eval", "train"], "share_13gram": 0.606, "share_13gram_by_file": {"eval": 0.0627, "train": 0.5701}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54306996"}
+{"i": 630, "headline_found": ["train"], "share_13gram": 0.4397, "share_13gram_by_file": {"eval": 0.0, "train": 0.4397}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49055254"}
+{"i": 631, "headline_found": ["train"], "share_13gram": 0.6314, "share_13gram_by_file": {"eval": 0.041, "train": 0.5904}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50066747"}
+{"i": 632, "headline_found": ["train"], "share_13gram": 0.6247, "share_13gram_by_file": {"eval": 0.0697, "train": 0.5663}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53337258"}
+{"i": 633, "headline_found": ["train"], "share_13gram": 0.564, "share_13gram_by_file": {"eval": 0.0455, "train": 0.5185}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50231174"}
+{"i": 634, "headline_found": ["train"], "share_13gram": 0.4837, "share_13gram_by_file": {"eval": 0.0569, "train": 0.439}, "url_found": [], "url": "https://www.bbc.com/yoruba/45736671"}
+{"i": 635, "headline_found": ["eval", "train"], "share_13gram": 0.2822, "share_13gram_by_file": {"eval": 0.089, "train": 0.1933}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-43028458"}
+{"i": 636, "headline_found": ["train"], "share_13gram": 0.6748, "share_13gram_by_file": {"eval": 0.0, "train": 0.6748}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50574158"}
+{"i": 637, "headline_found": ["train"], "share_13gram": 0.5677, "share_13gram_by_file": {"eval": 0.1736, "train": 0.3941}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-52959060"}
+{"i": 638, "headline_found": [], "share_13gram": 0.0283, "share_13gram_by_file": {"eval": 0.0261, "train": 0.0283}, "url_found": [], "url": "https://www.bbc.com/yoruba/56392470"}
+{"i": 639, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-49905146"}
+{"i": 640, "headline_found": ["eval"], "share_13gram": 0.6722, "share_13gram_by_file": {"eval": 0.0333, "train": 0.6486}, "url_found": [], "url": "https://www.bbc.com/yoruba/44106424"}
+{"i": 641, "headline_found": ["train"], "share_13gram": 0.5531, "share_13gram_by_file": {"eval": 0.0748, "train": 0.4882}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48406786"}
+{"i": 642, "headline_found": ["eval", "train"], "share_13gram": 0.4775, "share_13gram_by_file": {"eval": 0.0562, "train": 0.427}, "url_found": [], "url": "https://www.bbc.com/yoruba/49644817"}
+{"i": 643, "headline_found": ["train"], "share_13gram": 0.6212, "share_13gram_by_file": {"eval": 0.1059, "train": 0.5152}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51485224"}
+{"i": 644, "headline_found": ["train"], "share_13gram": 0.0236, "share_13gram_by_file": {"eval": 0.0069, "train": 0.0236}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54837416"}
+{"i": 645, "headline_found": ["eval", "train"], "share_13gram": 0.5348, "share_13gram_by_file": {"eval": 0.0628, "train": 0.472}, "url_found": [], "url": "https://www.bbc.com/yoruba/52226604"}
+{"i": 646, "headline_found": [], "share_13gram": 0.0078, "share_13gram_by_file": {"eval": 0.0, "train": 0.0078}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50332839"}
+{"i": 647, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51410589"}
+{"i": 648, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-56926396"}
+{"i": 649, "headline_found": ["train"], "share_13gram": 0.6, "share_13gram_by_file": {"eval": 0.0, "train": 0.6}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49627704"}
+{"i": 650, "headline_found": [], "share_13gram": 0.0179, "share_13gram_by_file": {"eval": 0.0078, "train": 0.0179}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54447373"}
+{"i": 651, "headline_found": ["train"], "share_13gram": 0.4853, "share_13gram_by_file": {"eval": 0.0485, "train": 0.4368}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46798842"}
+{"i": 652, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43467598"}
+{"i": 653, "headline_found": ["train"], "share_13gram": 0.5213, "share_13gram_by_file": {"eval": 0.1475, "train": 0.3738}, "url_found": [], "url": "https://www.bbc.com/yoruba/50634432"}
+{"i": 654, "headline_found": ["eval", "train"], "share_13gram": 0.6376, "share_13gram_by_file": {"eval": 0.1812, "train": 0.4765}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-51788498"}
+{"i": 655, "headline_found": ["train"], "share_13gram": 0.5766, "share_13gram_by_file": {"eval": 0.1802, "train": 0.4126}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-42977123"}
+{"i": 656, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-44320850"}
+{"i": 657, "headline_found": [], "share_13gram": 0.0362, "share_13gram_by_file": {"eval": 0.0128, "train": 0.0362}, "url_found": [], "url": "https://www.bbc.com/yoruba/55628816"}
+{"i": 658, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/44213749"}
+{"i": 659, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55920598"}
+{"i": 660, "headline_found": ["train"], "share_13gram": 0.5993, "share_13gram_by_file": {"eval": 0.1751, "train": 0.4242}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-50640233"}
+{"i": 661, "headline_found": [], "share_13gram": 0.0693, "share_13gram_by_file": {"eval": 0.0495, "train": 0.0693}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51247634"}
+{"i": 662, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/44052081"}
+{"i": 663, "headline_found": ["train"], "share_13gram": 0.7103, "share_13gram_by_file": {"eval": 0.0, "train": 0.7103}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43326852"}
+{"i": 664, "headline_found": ["train"], "share_13gram": 0.493, "share_13gram_by_file": {"eval": 0.0751, "train": 0.4178}, "url_found": [], "url": "https://www.bbc.com/yoruba/54762734"}
+{"i": 665, "headline_found": ["train"], "share_13gram": 0.5359, "share_13gram_by_file": {"eval": 0.1646, "train": 0.3713}, "url_found": [], "url": "https://www.bbc.com/yoruba/48116840"}
+{"i": 666, "headline_found": ["train"], "share_13gram": 0.4834, "share_13gram_by_file": {"eval": 0.019, "train": 0.4739}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48826635"}
+{"i": 667, "headline_found": ["train"], "share_13gram": 0.5584, "share_13gram_by_file": {"eval": 0.0584, "train": 0.5}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48602292"}
+{"i": 668, "headline_found": ["train"], "share_13gram": 0.7358, "share_13gram_by_file": {"eval": 0.0, "train": 0.7358}, "url_found": [], "url": "https://www.bbc.com/yoruba/43082222"}
+{"i": 669, "headline_found": [], "share_13gram": 0.0182, "share_13gram_by_file": {"eval": 0.0, "train": 0.0182}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49877831"}
+{"i": 670, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56114932"}
+{"i": 671, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56973609"}
+{"i": 672, "headline_found": ["train"], "share_13gram": 0.5761, "share_13gram_by_file": {"eval": 0.0453, "train": 0.5309}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-43247086"}
+{"i": 673, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/51448098"}
+{"i": 674, "headline_found": [], "share_13gram": 0.0223, "share_13gram_by_file": {"eval": 0.0223, "train": 0.0223}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50896220"}
+{"i": 675, "headline_found": ["eval", "train"], "share_13gram": 0.6129, "share_13gram_by_file": {"eval": 0.1344, "train": 0.4785}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49492897"}
+{"i": 676, "headline_found": [], "share_13gram": 0.0137, "share_13gram_by_file": {"eval": 0.0039, "train": 0.0137}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54869499"}
+{"i": 677, "headline_found": ["train"], "share_13gram": 0.4444, "share_13gram_by_file": {"eval": 0.0234, "train": 0.4211}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-52218356"}
+{"i": 678, "headline_found": [], "share_13gram": 0.0411, "share_13gram_by_file": {"eval": 0.0228, "train": 0.0411}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-55464111"}
+{"i": 679, "headline_found": ["eval", "train"], "share_13gram": 0.64, "share_13gram_by_file": {"eval": 0.0367, "train": 0.6033}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51440219"}
+{"i": 680, "headline_found": ["train"], "share_13gram": 0.6441, "share_13gram_by_file": {"eval": 0.0, "train": 0.6441}, "url_found": [], "url": "https://www.bbc.com/yoruba/43006026"}
+{"i": 681, "headline_found": ["train"], "share_13gram": 0.6073, "share_13gram_by_file": {"eval": 0.1457, "train": 0.4615}, "url_found": [], "url": "https://www.bbc.com/yoruba/46930454"}
+{"i": 682, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-43776774"}
+{"i": 683, "headline_found": ["train"], "share_13gram": 0.5955, "share_13gram_by_file": {"eval": 0.0899, "train": 0.5056}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-43123722"}
+{"i": 684, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-46654503"}
+{"i": 685, "headline_found": [], "share_13gram": 0.0176, "share_13gram_by_file": {"eval": 0.0, "train": 0.0176}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46416856"}
+{"i": 686, "headline_found": ["train"], "share_13gram": 0.567, "share_13gram_by_file": {"eval": 0.0, "train": 0.567}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48402102"}
+{"i": 687, "headline_found": ["eval", "train"], "share_13gram": 0.6606, "share_13gram_by_file": {"eval": 0.0, "train": 0.6606}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49692253"}
+{"i": 688, "headline_found": ["eval", "train"], "share_13gram": 0.6073, "share_13gram_by_file": {"eval": 0.1418, "train": 0.4655}, "url_found": [], "url": "https://www.bbc.com/yoruba/42850734"}
+{"i": 689, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-43109575"}
+{"i": 690, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56105847"}
+{"i": 691, "headline_found": ["eval", "train"], "share_13gram": 0.5753, "share_13gram_by_file": {"eval": 0.0819, "train": 0.4934}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45385608"}
+{"i": 692, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-43631248"}
+{"i": 693, "headline_found": ["train"], "share_13gram": 0.5767, "share_13gram_by_file": {"eval": 0.1156, "train": 0.4667}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-53498486"}
+{"i": 694, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-45079067"}
+{"i": 695, "headline_found": ["train"], "share_13gram": 0.5238, "share_13gram_by_file": {"eval": 0.219, "train": 0.3048}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51702149"}
+{"i": 696, "headline_found": ["eval", "train"], "share_13gram": 0.7098, "share_13gram_by_file": {"eval": 0.342, "train": 0.3679}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47703184"}
+{"i": 697, "headline_found": ["eval", "train"], "share_13gram": 0.6698, "share_13gram_by_file": {"eval": 0.0991, "train": 0.5708}, "url_found": [], "url": "https://www.bbc.com/yoruba/42908287"}
+{"i": 698, "headline_found": [], "share_13gram": 0.0039, "share_13gram_by_file": {"eval": 0.0, "train": 0.0039}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45016135"}
+{"i": 699, "headline_found": ["train"], "share_13gram": 0.5203, "share_13gram_by_file": {"eval": 0.1064, "train": 0.4178}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53035514"}
+{"i": 700, "headline_found": ["train"], "share_13gram": 0.6495, "share_13gram_by_file": {"eval": 0.0309, "train": 0.6495}, "url_found": [], "url": "https://www.bbc.com/yoruba/46622693"}
+{"i": 701, "headline_found": ["eval", "train"], "share_13gram": 0.5706, "share_13gram_by_file": {"eval": 0.0791, "train": 0.4915}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49462333"}
+{"i": 702, "headline_found": ["train"], "share_13gram": 0.609, "share_13gram_by_file": {"eval": 0.0761, "train": 0.5329}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-51276706"}
+{"i": 703, "headline_found": ["train"], "share_13gram": 0.5548, "share_13gram_by_file": {"eval": 0.0, "train": 0.5548}, "url_found": [], "url": "https://www.bbc.com/yoruba/50486016"}
+{"i": 704, "headline_found": ["train"], "share_13gram": 0.0156, "share_13gram_by_file": {"eval": 0.0, "train": 0.0156}, "url_found": [], "url": "https://www.bbc.com/yoruba/51447855"}
+{"i": 705, "headline_found": ["train"], "share_13gram": 0.6648, "share_13gram_by_file": {"eval": 0.0115, "train": 0.6648}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50535273"}
+{"i": 706, "headline_found": ["train"], "share_13gram": 0.4567, "share_13gram_by_file": {"eval": 0.0846, "train": 0.378}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48385170"}
+{"i": 707, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/44996548"}
+{"i": 708, "headline_found": ["train"], "share_13gram": 0.4636, "share_13gram_by_file": {"eval": 0.0273, "train": 0.4364}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-45306747"}
+{"i": 709, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55972129"}
+{"i": 710, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51505375"}
+{"i": 711, "headline_found": ["train"], "share_13gram": 0.5929, "share_13gram_by_file": {"eval": 0.2168, "train": 0.3761}, "url_found": [], "url": "https://www.bbc.com/yoruba/43625579"}
+{"i": 712, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47373275"}
+{"i": 713, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-56561377"}
+{"i": 714, "headline_found": [], "share_13gram": 0.0112, "share_13gram_by_file": {"eval": 0.0098, "train": 0.0014}, "url_found": [], "url": "https://www.bbc.com/yoruba/awon-iroyin-miran-51218484"}
+{"i": 715, "headline_found": [], "share_13gram": 0.0151, "share_13gram_by_file": {"eval": 0.0043, "train": 0.0151}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50757083"}
+{"i": 716, "headline_found": [], "share_13gram": 0.2417, "share_13gram_by_file": {"eval": 0.0, "train": 0.2417}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43817678"}
+{"i": 717, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/54948981"}
+{"i": 718, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/51464866"}
+{"i": 719, "headline_found": ["train"], "share_13gram": 0.4518, "share_13gram_by_file": {"eval": 0.1019, "train": 0.3499}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48620045"}
+{"i": 720, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50015662"}
+{"i": 721, "headline_found": [], "share_13gram": 0.011, "share_13gram_by_file": {"eval": 0.011, "train": 0.011}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54001502"}
+{"i": 722, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56672244"}
+{"i": 723, "headline_found": ["train"], "share_13gram": 0.4796, "share_13gram_by_file": {"eval": 0.0619, "train": 0.4177}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53251767"}
+{"i": 724, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44074263"}
+{"i": 725, "headline_found": ["train"], "share_13gram": 0.5263, "share_13gram_by_file": {"eval": 0.0, "train": 0.5263}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45781759"}
+{"i": 726, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57312935"}
+{"i": 727, "headline_found": ["train"], "share_13gram": 0.56, "share_13gram_by_file": {"eval": 0.0889, "train": 0.4785}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51424682"}
+{"i": 728, "headline_found": ["train"], "share_13gram": 0.5645, "share_13gram_by_file": {"eval": 0.086, "train": 0.5215}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48578871"}
+{"i": 729, "headline_found": ["train"], "share_13gram": 0.5573, "share_13gram_by_file": {"eval": 0.009, "train": 0.5573}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-52753745"}
+{"i": 730, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/57237361"}
+{"i": 731, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-57047437"}
+{"i": 732, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49699502"}
+{"i": 733, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55505082"}
+{"i": 734, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/44366322"}
+{"i": 735, "headline_found": ["train"], "share_13gram": 0.3626, "share_13gram_by_file": {"eval": 0.038, "train": 0.3246}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45109764"}
+{"i": 736, "headline_found": ["eval", "train"], "share_13gram": 0.6364, "share_13gram_by_file": {"eval": 0.0779, "train": 0.5758}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-47044642"}
+{"i": 737, "headline_found": [], "share_13gram": 0.0155, "share_13gram_by_file": {"eval": 0.0, "train": 0.0155}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50883763"}
+{"i": 738, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56603383"}
+{"i": 739, "headline_found": ["train"], "share_13gram": 0.6368, "share_13gram_by_file": {"eval": 0.0179, "train": 0.6368}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49137279"}
+{"i": 740, "headline_found": ["train"], "share_13gram": 0.5648, "share_13gram_by_file": {"eval": 0.0311, "train": 0.5337}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49527469"}
+{"i": 741, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49724883"}
+{"i": 742, "headline_found": [], "share_13gram": 0.0469, "share_13gram_by_file": {"eval": 0.0282, "train": 0.0469}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46672032"}
+{"i": 743, "headline_found": ["eval", "train"], "share_13gram": 0.6267, "share_13gram_by_file": {"eval": 0.0, "train": 0.6267}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53803477"}
+{"i": 744, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-56425948"}
+{"i": 745, "headline_found": ["eval", "train"], "share_13gram": 0.5704, "share_13gram_by_file": {"eval": 0.0, "train": 0.5704}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45507107"}
+{"i": 746, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/49900489"}
+{"i": 747, "headline_found": ["train"], "share_13gram": 0.6703, "share_13gram_by_file": {"eval": 0.0, "train": 0.6703}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43715690"}
+{"i": 748, "headline_found": [], "share_13gram": 0.0108, "share_13gram_by_file": {"eval": 0.0108, "train": 0.0108}, "url_found": [], "url": "https://www.bbc.com/yoruba/54994684"}
+{"i": 749, "headline_found": [], "share_13gram": 0.2977, "share_13gram_by_file": {"eval": 0.1442, "train": 0.2977}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51159898"}
+{"i": 750, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-55961021"}
+{"i": 751, "headline_found": ["eval", "train"], "share_13gram": 0.6042, "share_13gram_by_file": {"eval": 0.0, "train": 0.6042}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50569817"}
+{"i": 752, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-46450917"}
+{"i": 753, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51360064"}
+{"i": 754, "headline_found": ["train"], "share_13gram": 0.4813, "share_13gram_by_file": {"eval": 0.0794, "train": 0.4019}, "url_found": [], "url": "https://www.bbc.com/yoruba/agbaye-43364148"}
+{"i": 755, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56067236"}
+{"i": 756, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51124558"}
+{"i": 757, "headline_found": ["eval", "train"], "share_13gram": 0.5105, "share_13gram_by_file": {"eval": 0.0175, "train": 0.5105}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48879779"}
+{"i": 758, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55837754"}
+{"i": 759, "headline_found": [], "share_13gram": 0.0131, "share_13gram_by_file": {"eval": 0.0131, "train": 0.0131}, "url_found": [], "url": "https://www.bbc.com/yoruba/51569185"}
+{"i": 760, "headline_found": ["train"], "share_13gram": 0.6339, "share_13gram_by_file": {"eval": 0.0, "train": 0.6339}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43326846"}
+{"i": 761, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/45819950"}
+{"i": 762, "headline_found": ["eval", "train"], "share_13gram": 0.5238, "share_13gram_by_file": {"eval": 0.1328, "train": 0.4035}, "url_found": [], "url": "https://www.bbc.com/yoruba/53782131"}
+{"i": 763, "headline_found": ["train"], "share_13gram": 0.5489, "share_13gram_by_file": {"eval": 0.0402, "train": 0.5115}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48754424"}
+{"i": 764, "headline_found": [], "share_13gram": 0.0396, "share_13gram_by_file": {"eval": 0.0, "train": 0.0396}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45342726"}
+{"i": 765, "headline_found": [], "share_13gram": 0.0426, "share_13gram_by_file": {"eval": 0.015, "train": 0.0426}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51004695"}
+{"i": 766, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43813647"}
+{"i": 767, "headline_found": [], "share_13gram": 0.0127, "share_13gram_by_file": {"eval": 0.0, "train": 0.0127}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51867254"}
+{"i": 768, "headline_found": ["eval", "train"], "share_13gram": 0.6108, "share_13gram_by_file": {"eval": 0.0092, "train": 0.6108}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-45262633"}
+{"i": 769, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56165006"}
+{"i": 770, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49782600"}
+{"i": 771, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-51172742"}
+{"i": 772, "headline_found": ["train"], "share_13gram": 0.0053, "share_13gram_by_file": {"eval": 0.0, "train": 0.0053}, "url_found": [], "url": "https://www.bbc.com/yoruba/51159902"}
+{"i": 773, "headline_found": [], "share_13gram": 0.0059, "share_13gram_by_file": {"eval": 0.0, "train": 0.0059}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49712232"}
+{"i": 774, "headline_found": ["train"], "share_13gram": 0.5588, "share_13gram_by_file": {"eval": 0.0221, "train": 0.5588}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-53867070"}
+{"i": 775, "headline_found": ["train"], "share_13gram": 0.4532, "share_13gram_by_file": {"eval": 0.018, "train": 0.4353}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48946703"}
+{"i": 776, "headline_found": ["train"], "share_13gram": 0.6973, "share_13gram_by_file": {"eval": 0.2031, "train": 0.4943}, "url_found": [], "url": "https://www.bbc.com/yoruba/media-44708744"}
+{"i": 777, "headline_found": ["train"], "share_13gram": 0.5202, "share_13gram_by_file": {"eval": 0.0726, "train": 0.4476}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-54109452"}
+{"i": 778, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/56473774"}
+{"i": 779, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55584041"}
+{"i": 780, "headline_found": ["train"], "share_13gram": 0.5371, "share_13gram_by_file": {"eval": 0.0, "train": 0.5371}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-49385849"}
+{"i": 781, "headline_found": ["train"], "share_13gram": 0.6395, "share_13gram_by_file": {"eval": 0.1054, "train": 0.534}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-44058037"}
+{"i": 782, "headline_found": [], "share_13gram": 0.002, "share_13gram_by_file": {"eval": 0.0, "train": 0.002}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-57132832"}
+{"i": 783, "headline_found": ["eval", "train"], "share_13gram": 0.5746, "share_13gram_by_file": {"eval": 0.0527, "train": 0.5253}, "url_found": [], "url": "https://www.bbc.com/yoruba/53867795"}
+{"i": 784, "headline_found": ["train"], "share_13gram": 0.7082, "share_13gram_by_file": {"eval": 0.1159, "train": 0.5923}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-50231171"}
+{"i": 785, "headline_found": ["train"], "share_13gram": 0.6082, "share_13gram_by_file": {"eval": 0.0, "train": 0.6082}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43954152"}
+{"i": 786, "headline_found": ["train"], "share_13gram": 0.5119, "share_13gram_by_file": {"eval": 0.0725, "train": 0.4435}, "url_found": [], "url": "https://www.bbc.com/yoruba/ere-idaraya-48661963"}
+{"i": 787, "headline_found": ["train"], "share_13gram": 0.5352, "share_13gram_by_file": {"eval": 0.0411, "train": 0.4941}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-52932406"}
+{"i": 788, "headline_found": ["train"], "share_13gram": 0.6407, "share_13gram_by_file": {"eval": 0.0487, "train": 0.6078}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-55451132"}
+{"i": 789, "headline_found": ["train"], "share_13gram": 0.7429, "share_13gram_by_file": {"eval": 0.0, "train": 0.7429}, "url_found": [], "url": "https://www.bbc.com/yoruba/50683505?fbclid=IwAR1RmT7y8H0QcnNYt0lYpcg62d8kcuqwam6lzJIsnAYqv-Y2voFwuf_NUPQ"}
+{"i": 790, "headline_found": ["train"], "share_13gram": 0.5776, "share_13gram_by_file": {"eval": 0.0, "train": 0.5776}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48613664"}
+{"i": 791, "headline_found": ["train"], "share_13gram": 0.6259, "share_13gram_by_file": {"eval": 0.0, "train": 0.6259}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-43565679"}
+{"i": 792, "headline_found": ["train"], "share_13gram": 0.4232, "share_13gram_by_file": {"eval": 0.0, "train": 0.4232}, "url_found": [], "url": "https://www.bbc.com/yoruba/afrika-48014766"}

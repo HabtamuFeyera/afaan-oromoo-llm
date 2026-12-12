@@ -1,0 +1,681 @@
+{"i": 0, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56586476"}
+{"i": 1, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56821652"}
+{"i": 2, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44380085"}
+{"i": 3, "headline_found": ["eval", "train"], "share_13gram": 0.7793, "share_13gram_by_file": {"eval": 0.0, "train": 0.7793}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50548273"}
+{"i": 4, "headline_found": ["eval", "train"], "share_13gram": 0.8333, "share_13gram_by_file": {"eval": 0.4944, "train": 0.8333}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54486459"}
+{"i": 5, "headline_found": ["eval", "train"], "share_13gram": 0.8543, "share_13gram_by_file": {"eval": 0.0, "train": 0.8543}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50178665"}
+{"i": 6, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55778709"}
+{"i": 7, "headline_found": ["eval", "train"], "share_13gram": 0.869, "share_13gram_by_file": {"eval": 0.0, "train": 0.869}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43538320"}
+{"i": 8, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45417702"}
+{"i": 9, "headline_found": ["eval", "train"], "share_13gram": 0.8491, "share_13gram_by_file": {"eval": 0.0, "train": 0.8491}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54136770"}
+{"i": 10, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51338284"}
+{"i": 11, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53591078"}
+{"i": 12, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50198653"}
+{"i": 13, "headline_found": ["eval"], "share_13gram": 0.8235, "share_13gram_by_file": {"eval": 0.1471, "train": 0.6765}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50714757"}
+{"i": 14, "headline_found": ["eval", "train"], "share_13gram": 0.9286, "share_13gram_by_file": {"eval": 0.9286, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43802802"}
+{"i": 15, "headline_found": ["eval", "train"], "share_13gram": 0.7591, "share_13gram_by_file": {"eval": 0.0, "train": 0.7591}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49239835"}
+{"i": 16, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41799646"}
+{"i": 17, "headline_found": ["eval", "train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44255890"}
+{"i": 18, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53238824"}
+{"i": 19, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56398683"}
+{"i": 20, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54009153"}
+{"i": 21, "headline_found": ["eval", "train"], "share_13gram": 0.8959, "share_13gram_by_file": {"eval": 0.0, "train": 0.8959}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41495658"}
+{"i": 22, "headline_found": ["eval", "train"], "share_13gram": 0.856, "share_13gram_by_file": {"eval": 0.472, "train": 0.396}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50252503"}
+{"i": 23, "headline_found": ["eval", "train"], "share_13gram": 0.9583, "share_13gram_by_file": {"eval": 0.9583, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48263859"}
+{"i": 24, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44000386"}
+{"i": 25, "headline_found": ["eval", "train"], "share_13gram": 0.9089, "share_13gram_by_file": {"eval": 0.0, "train": 0.9089}, "url_found": [], "url": "https://www.bbc.com/tigrinya/52975299"}
+{"i": 26, "headline_found": ["eval", "train"], "share_13gram": 0.9388, "share_13gram_by_file": {"eval": 0.0, "train": 0.9388}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46354813"}
+{"i": 27, "headline_found": ["eval"], "share_13gram": 0.8588, "share_13gram_by_file": {"eval": 0.6431, "train": 0.2157}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53372989"}
+{"i": 28, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55870352"}
+{"i": 29, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55851674"}
+{"i": 30, "headline_found": ["train"], "share_13gram": 0.9155, "share_13gram_by_file": {"eval": 0.0, "train": 0.9155}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46240212"}
+{"i": 31, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54786916"}
+{"i": 32, "headline_found": ["eval", "train"], "share_13gram": 0.9302, "share_13gram_by_file": {"eval": 0.9302, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46590001"}
+{"i": 33, "headline_found": ["train"], "share_13gram": 0.8276, "share_13gram_by_file": {"eval": 0.0, "train": 0.8276}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45886466"}
+{"i": 34, "headline_found": ["eval", "train"], "share_13gram": 0.0547, "share_13gram_by_file": {"eval": 0.0547, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53524804"}
+{"i": 35, "headline_found": ["eval", "train"], "share_13gram": 0.8832, "share_13gram_by_file": {"eval": 0.0, "train": 0.8832}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48482522"}
+{"i": 36, "headline_found": ["eval", "train"], "share_13gram": 0.8475, "share_13gram_by_file": {"eval": 0.0, "train": 0.8475}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55392468"}
+{"i": 37, "headline_found": ["eval", "train"], "share_13gram": 0.8659, "share_13gram_by_file": {"eval": 0.419, "train": 0.4469}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49457612"}
+{"i": 38, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42062372"}
+{"i": 39, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45715741"}
+{"i": 40, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45028301"}
+{"i": 41, "headline_found": ["eval", "train"], "share_13gram": 0.8537, "share_13gram_by_file": {"eval": 0.0, "train": 0.8537}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54636032"}
+{"i": 42, "headline_found": ["train"], "share_13gram": 0.8725, "share_13gram_by_file": {"eval": 0.0, "train": 0.8725}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46358649"}
+{"i": 43, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54791229"}
+{"i": 44, "headline_found": ["eval", "train"], "share_13gram": 0.0218, "share_13gram_by_file": {"eval": 0.0218, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53519577"}
+{"i": 45, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43241476"}
+{"i": 46, "headline_found": ["train"], "share_13gram": 0.9085, "share_13gram_by_file": {"eval": 0.2424, "train": 0.6662}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52658274"}
+{"i": 47, "headline_found": [], "share_13gram": 0.2071, "share_13gram_by_file": {"eval": 0.1681, "train": 0.1443}, "url_found": [], "url": "https://www.bbc.com/tigrinya/55883896"}
+{"i": 48, "headline_found": ["train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45975240"}
+{"i": 49, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51520738"}
+{"i": 50, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53936845"}
+{"i": 51, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55673221"}
+{"i": 52, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44165329"}
+{"i": 53, "headline_found": ["eval", "train"], "share_13gram": 0.8968, "share_13gram_by_file": {"eval": 0.0, "train": 0.8968}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45506043"}
+{"i": 54, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44305906"}
+{"i": 55, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48552396"}
+{"i": 56, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55837382"}
+{"i": 57, "headline_found": ["train"], "share_13gram": 0.7602, "share_13gram_by_file": {"eval": 0.7251, "train": 0.0351}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45097552"}
+{"i": 58, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56157911"}
+{"i": 59, "headline_found": ["eval", "train"], "share_13gram": 0.7945, "share_13gram_by_file": {"eval": 0.7945, "train": 0.024}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48777044"}
+{"i": 60, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50654851"}
+{"i": 61, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45352046"}
+{"i": 62, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55785087"}
+{"i": 63, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/43341025"}
+{"i": 64, "headline_found": ["eval", "train"], "share_13gram": 0.9506, "share_13gram_by_file": {"eval": 0.0, "train": 0.9506}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45600025"}
+{"i": 65, "headline_found": ["eval", "train"], "share_13gram": 0.8808, "share_13gram_by_file": {"eval": 0.8808, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42745685"}
+{"i": 66, "headline_found": ["eval", "train"], "share_13gram": 0.9385, "share_13gram_by_file": {"eval": 0.0, "train": 0.9385}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48452455"}
+{"i": 67, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57151715"}
+{"i": 68, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54457388"}
+{"i": 69, "headline_found": ["train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45125992"}
+{"i": 70, "headline_found": ["eval", "train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43735824"}
+{"i": 71, "headline_found": ["train"], "share_13gram": 0.9514, "share_13gram_by_file": {"eval": 0.0, "train": 0.9514}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47981204"}
+{"i": 72, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46622683"}
+{"i": 73, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48034252"}
+{"i": 74, "headline_found": ["eval", "train"], "share_13gram": 0.8026, "share_13gram_by_file": {"eval": 0.0, "train": 0.8026}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48737995"}
+{"i": 75, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53060014"}
+{"i": 76, "headline_found": ["eval", "train"], "share_13gram": 0.8498, "share_13gram_by_file": {"eval": 0.1042, "train": 0.7456}, "url_found": [], "url": "https://www.bbc.com/tigrinya/48593291"}
+{"i": 77, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43069510"}
+{"i": 78, "headline_found": ["train"], "share_13gram": 0.811, "share_13gram_by_file": {"eval": 0.0, "train": 0.811}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41384092"}
+{"i": 79, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44222785"}
+{"i": 80, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56898199"}
+{"i": 81, "headline_found": ["train"], "share_13gram": 0.7847, "share_13gram_by_file": {"eval": 0.5949, "train": 0.2628}, "url_found": [], "url": "https://www.bbc.com/tigrinya/48591863"}
+{"i": 82, "headline_found": ["train"], "share_13gram": 0.7171, "share_13gram_by_file": {"eval": 0.0, "train": 0.7171}, "url_found": [], "url": "https://www.bbc.com/tigrinya/50555186"}
+{"i": 83, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47412436"}
+{"i": 84, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53439534"}
+{"i": 85, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/56544189"}
+{"i": 86, "headline_found": ["train"], "share_13gram": 0.8594, "share_13gram_by_file": {"eval": 0.0, "train": 0.8594}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50597516"}
+{"i": 87, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56425505"}
+{"i": 88, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47194843"}
+{"i": 89, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53040223"}
+{"i": 90, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51116888"}
+{"i": 91, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53858746"}
+{"i": 92, "headline_found": [], "share_13gram": 0.2079, "share_13gram_by_file": {"eval": 0.2079, "train": 0.1685}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55650118"}
+{"i": 93, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49631987"}
+{"i": 94, "headline_found": ["train"], "share_13gram": 0.0437, "share_13gram_by_file": {"eval": 0.0437, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44648781"}
+{"i": 95, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51432320"}
+{"i": 96, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57218450"}
+{"i": 97, "headline_found": ["train"], "share_13gram": 0.8941, "share_13gram_by_file": {"eval": 0.0, "train": 0.8941}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45019223"}
+{"i": 98, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55868899"}
+{"i": 99, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54782784"}
+{"i": 100, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56668466"}
+{"i": 101, "headline_found": ["eval", "train"], "share_13gram": 0.8884, "share_13gram_by_file": {"eval": 0.8884, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45480914"}
+{"i": 102, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52666844"}
+{"i": 103, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44608462"}
+{"i": 104, "headline_found": ["train"], "share_13gram": 0.9412, "share_13gram_by_file": {"eval": 0.0, "train": 0.9412}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48898941"}
+{"i": 105, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57007065"}
+{"i": 106, "headline_found": ["train"], "share_13gram": 0.9286, "share_13gram_by_file": {"eval": 0.4286, "train": 0.5}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49316701"}
+{"i": 107, "headline_found": ["eval"], "share_13gram": 0.8676, "share_13gram_by_file": {"eval": 0.4449, "train": 0.4228}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49272396"}
+{"i": 108, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/41521980"}
+{"i": 109, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53209692"}
+{"i": 110, "headline_found": [], "share_13gram": 0.0109, "share_13gram_by_file": {"eval": 0.0, "train": 0.0109}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55844145"}
+{"i": 111, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50724235"}
+{"i": 112, "headline_found": ["eval", "train"], "share_13gram": 0.7915, "share_13gram_by_file": {"eval": 0.0739, "train": 0.7176}, "url_found": [], "url": "https://www.bbc.com/tigrinya/52075687"}
+{"i": 113, "headline_found": ["eval", "train"], "share_13gram": 0.9586, "share_13gram_by_file": {"eval": 0.3207, "train": 0.6379}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51686599"}
+{"i": 114, "headline_found": ["eval", "train"], "share_13gram": 0.8809, "share_13gram_by_file": {"eval": 0.5704, "train": 0.3105}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42869291"}
+{"i": 115, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56480535"}
+{"i": 116, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49889189"}
+{"i": 117, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51040376"}
+{"i": 118, "headline_found": ["eval", "train"], "share_13gram": 0.8983, "share_13gram_by_file": {"eval": 0.1723, "train": 0.726}, "url_found": [], "url": "https://www.bbc.com/tigrinya/48403322"}
+{"i": 119, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56487726"}
+{"i": 120, "headline_found": ["eval", "train"], "share_13gram": 0.7936, "share_13gram_by_file": {"eval": 0.0, "train": 0.7936}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49218490"}
+{"i": 121, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50683105"}
+{"i": 122, "headline_found": ["eval", "train"], "share_13gram": 0.8689, "share_13gram_by_file": {"eval": 0.0, "train": 0.8689}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46609475"}
+{"i": 123, "headline_found": ["eval", "train"], "share_13gram": 0.8265, "share_13gram_by_file": {"eval": 0.0868, "train": 0.7397}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52260231"}
+{"i": 124, "headline_found": ["train"], "share_13gram": 0.9603, "share_13gram_by_file": {"eval": 0.0, "train": 0.9603}, "url_found": [], "url": "https://www.bbc.com/tigrinya/50212143"}
+{"i": 125, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56888794"}
+{"i": 126, "headline_found": ["train"], "share_13gram": 0.771, "share_13gram_by_file": {"eval": 0.0, "train": 0.771}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45108892"}
+{"i": 127, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/57107986"}
+{"i": 128, "headline_found": ["eval", "train"], "share_13gram": 0.8891, "share_13gram_by_file": {"eval": 0.0, "train": 0.8891}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51957108"}
+{"i": 129, "headline_found": ["train"], "share_13gram": 0.9529, "share_13gram_by_file": {"eval": 0.0, "train": 0.9529}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44393843"}
+{"i": 130, "headline_found": ["eval", "train"], "share_13gram": 0.8274, "share_13gram_by_file": {"eval": 0.8274, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53345261"}
+{"i": 131, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44036867"}
+{"i": 132, "headline_found": ["eval", "train"], "share_13gram": 0.9493, "share_13gram_by_file": {"eval": 0.0, "train": 0.9493}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51426312"}
+{"i": 133, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44977476"}
+{"i": 134, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57005924"}
+{"i": 135, "headline_found": ["eval", "train"], "share_13gram": 0.7612, "share_13gram_by_file": {"eval": 0.4254, "train": 0.3358}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49506805"}
+{"i": 136, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49712820"}
+{"i": 137, "headline_found": ["eval", "train"], "share_13gram": 0.9619, "share_13gram_by_file": {"eval": 0.9619, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41974416"}
+{"i": 138, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56941141"}
+{"i": 139, "headline_found": ["eval", "train"], "share_13gram": 0.7537, "share_13gram_by_file": {"eval": 0.7537, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51485742"}
+{"i": 140, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51732142"}
+{"i": 141, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54824716"}
+{"i": 142, "headline_found": ["eval", "train"], "share_13gram": 0.9412, "share_13gram_by_file": {"eval": 0.0, "train": 0.9412}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50126664"}
+{"i": 143, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56623787"}
+{"i": 144, "headline_found": ["eval", "train"], "share_13gram": 0.9192, "share_13gram_by_file": {"eval": 0.3535, "train": 0.5657}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51066310"}
+{"i": 145, "headline_found": ["eval", "train"], "share_13gram": 0.9236, "share_13gram_by_file": {"eval": 0.5032, "train": 0.4204}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47849788"}
+{"i": 146, "headline_found": ["eval", "train"], "share_13gram": 0.8, "share_13gram_by_file": {"eval": 0.0, "train": 0.8}, "url_found": [], "url": "https://www.bbc.com/tigrinya/45002780"}
+{"i": 147, "headline_found": ["train"], "share_13gram": 0.8509, "share_13gram_by_file": {"eval": 0.0, "train": 0.8509}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49557203"}
+{"i": 148, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54399331"}
+{"i": 149, "headline_found": ["train"], "share_13gram": 0.8012, "share_13gram_by_file": {"eval": 0.0, "train": 0.8012}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47174406"}
+{"i": 150, "headline_found": ["train"], "share_13gram": 0.8085, "share_13gram_by_file": {"eval": 0.0, "train": 0.8085}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47353984"}
+{"i": 151, "headline_found": ["eval", "train"], "share_13gram": 0.9722, "share_13gram_by_file": {"eval": 0.9722, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44220806"}
+{"i": 152, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42532185"}
+{"i": 153, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46874087"}
+{"i": 154, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47810960"}
+{"i": 155, "headline_found": ["eval", "train"], "share_13gram": 0.9724, "share_13gram_by_file": {"eval": 0.9724, "train": 0.9724}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55147519"}
+{"i": 156, "headline_found": [], "share_13gram": 0.0047, "share_13gram_by_file": {"eval": 0.0, "train": 0.0047}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43056902"}
+{"i": 157, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50144411"}
+{"i": 158, "headline_found": ["eval", "train"], "share_13gram": 0.7989, "share_13gram_by_file": {"eval": 0.7989, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50245270"}
+{"i": 159, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53143854"}
+{"i": 160, "headline_found": ["eval", "train"], "share_13gram": 0.9367, "share_13gram_by_file": {"eval": 0.9367, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41855216"}
+{"i": 161, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56507072"}
+{"i": 162, "headline_found": ["eval", "train"], "share_13gram": 0.9129, "share_13gram_by_file": {"eval": 0.0, "train": 0.9129}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43247430"}
+{"i": 163, "headline_found": ["eval", "train"], "share_13gram": 0.8372, "share_13gram_by_file": {"eval": 0.6279, "train": 0.2093}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48183644"}
+{"i": 164, "headline_found": ["eval", "train"], "share_13gram": 0.8364, "share_13gram_by_file": {"eval": 0.5985, "train": 0.2379}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51132244"}
+{"i": 165, "headline_found": ["train"], "share_13gram": 0.0299, "share_13gram_by_file": {"eval": 0.0, "train": 0.0299}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52805791"}
+{"i": 166, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53902213"}
+{"i": 167, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56613401"}
+{"i": 168, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55570897"}
+{"i": 169, "headline_found": [], "share_13gram": 0.0244, "share_13gram_by_file": {"eval": 0.0231, "train": 0.0244}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56824427"}
+{"i": 170, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/56856114"}
+{"i": 171, "headline_found": ["train"], "share_13gram": 0.7399, "share_13gram_by_file": {"eval": 0.0, "train": 0.7399}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48144565"}
+{"i": 172, "headline_found": ["eval"], "share_13gram": 0.9607, "share_13gram_by_file": {"eval": 0.9607, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47113869"}
+{"i": 173, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50829853"}
+{"i": 174, "headline_found": [], "share_13gram": 0.9635, "share_13gram_by_file": {"eval": 0.0, "train": 0.9635}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51318270"}
+{"i": 175, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41550816"}
+{"i": 176, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55526675"}
+{"i": 177, "headline_found": ["train"], "share_13gram": 0.8756, "share_13gram_by_file": {"eval": 0.0, "train": 0.8756}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43579774"}
+{"i": 178, "headline_found": ["train"], "share_13gram": 0.9733, "share_13gram_by_file": {"eval": 0.0, "train": 0.9733}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42771314"}
+{"i": 179, "headline_found": ["train"], "share_13gram": 0.9309, "share_13gram_by_file": {"eval": 0.0, "train": 0.9309}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47938728"}
+{"i": 180, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50704206"}
+{"i": 181, "headline_found": ["eval", "train"], "share_13gram": 0.7769, "share_13gram_by_file": {"eval": 0.0, "train": 0.7769}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50251559"}
+{"i": 182, "headline_found": ["eval", "train"], "share_13gram": 0.8966, "share_13gram_by_file": {"eval": 0.0, "train": 0.8966}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53629776"}
+{"i": 183, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47113060"}
+{"i": 184, "headline_found": ["eval", "train"], "share_13gram": 0.9564, "share_13gram_by_file": {"eval": 0.9564, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53160894"}
+{"i": 185, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55130363"}
+{"i": 186, "headline_found": ["eval", "train"], "share_13gram": 0.9571, "share_13gram_by_file": {"eval": 0.9571, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54904424"}
+{"i": 187, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50114288"}
+{"i": 188, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53147251"}
+{"i": 189, "headline_found": ["train"], "share_13gram": 0.9572, "share_13gram_by_file": {"eval": 0.0126, "train": 0.9572}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54928164"}
+{"i": 190, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41344364"}
+{"i": 191, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47308515"}
+{"i": 192, "headline_found": ["eval", "train"], "share_13gram": 0.7509, "share_13gram_by_file": {"eval": 0.2094, "train": 0.5415}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41120888"}
+{"i": 193, "headline_found": ["eval", "train"], "share_13gram": 0.877, "share_13gram_by_file": {"eval": 0.0984, "train": 0.7787}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52469271"}
+{"i": 194, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46099443"}
+{"i": 195, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/56817367"}
+{"i": 196, "headline_found": ["train"], "share_13gram": 0.9259, "share_13gram_by_file": {"eval": 0.0, "train": 0.9259}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41425584"}
+{"i": 197, "headline_found": ["eval", "train"], "share_13gram": 0.8356, "share_13gram_by_file": {"eval": 0.516, "train": 0.3196}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53317190"}
+{"i": 198, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43665387"}
+{"i": 199, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53534880"}
+{"i": 200, "headline_found": ["eval", "train"], "share_13gram": 0.8733, "share_13gram_by_file": {"eval": 0.0, "train": 0.8733}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51030282"}
+{"i": 201, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/50883239"}
+{"i": 202, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52885453"}
+{"i": 203, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43412154"}
+{"i": 204, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48672466"}
+{"i": 205, "headline_found": ["train"], "share_13gram": 0.823, "share_13gram_by_file": {"eval": 0.4758, "train": 0.3472}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47811960"}
+{"i": 206, "headline_found": ["eval", "train"], "share_13gram": 0.8125, "share_13gram_by_file": {"eval": 0.3798, "train": 0.4327}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49174804"}
+{"i": 207, "headline_found": ["eval", "train"], "share_13gram": 0.881, "share_13gram_by_file": {"eval": 0.6837, "train": 0.1973}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55673222"}
+{"i": 208, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57111267"}
+{"i": 209, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48159776"}
+{"i": 210, "headline_found": ["eval"], "share_13gram": 0.8155, "share_13gram_by_file": {"eval": 0.1803, "train": 0.6352}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52129258"}
+{"i": 211, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55960886"}
+{"i": 212, "headline_found": ["eval", "train"], "share_13gram": 0.9241, "share_13gram_by_file": {"eval": 0.9241, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/50597375"}
+{"i": 213, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56976918"}
+{"i": 214, "headline_found": ["eval", "train"], "share_13gram": 0.8411, "share_13gram_by_file": {"eval": 0.245, "train": 0.596}, "url_found": [], "url": "https://www.bbc.com/tigrinya/46136473"}
+{"i": 215, "headline_found": ["eval", "train"], "share_13gram": 0.0701, "share_13gram_by_file": {"eval": 0.0332, "train": 0.048}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53477644"}
+{"i": 216, "headline_found": ["eval", "train"], "share_13gram": 0.9622, "share_13gram_by_file": {"eval": 0.0, "train": 0.9622}, "url_found": [], "url": "https://www.bbc.com/tigrinya/55361973"}
+{"i": 217, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54021633"}
+{"i": 218, "headline_found": ["train"], "share_13gram": 0.8594, "share_13gram_by_file": {"eval": 0.0, "train": 0.8594}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48919595"}
+{"i": 219, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41316765"}
+{"i": 220, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57169916"}
+{"i": 221, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50163814"}
+{"i": 222, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43252585"}
+{"i": 223, "headline_found": ["eval", "train"], "share_13gram": 0.8585, "share_13gram_by_file": {"eval": 0.4067, "train": 0.4519}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45002787"}
+{"i": 224, "headline_found": ["train"], "share_13gram": 0.8669, "share_13gram_by_file": {"eval": 0.0, "train": 0.8669}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50612464"}
+{"i": 225, "headline_found": ["eval", "train"], "share_13gram": 0.7559, "share_13gram_by_file": {"eval": 0.2126, "train": 0.5433}, "url_found": [], "url": "https://www.bbc.com/tigrinya/49903869"}
+{"i": 226, "headline_found": ["eval", "train"], "share_13gram": 0.8594, "share_13gram_by_file": {"eval": 0.0, "train": 0.8594}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47328734"}
+{"i": 227, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55643037"}
+{"i": 228, "headline_found": [], "share_13gram": 0.0414, "share_13gram_by_file": {"eval": 0.0, "train": 0.0414}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57310548"}
+{"i": 229, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51196979"}
+{"i": 230, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51848210"}
+{"i": 231, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42659426"}
+{"i": 232, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50449897"}
+{"i": 233, "headline_found": ["train"], "share_13gram": 0.8044, "share_13gram_by_file": {"eval": 0.1974, "train": 0.607}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46678469"}
+{"i": 234, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50668534"}
+{"i": 235, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51591240"}
+{"i": 236, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54806495"}
+{"i": 237, "headline_found": ["eval", "train"], "share_13gram": 0.8206, "share_13gram_by_file": {"eval": 0.2825, "train": 0.5381}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48747178"}
+{"i": 238, "headline_found": ["train"], "share_13gram": 0.0652, "share_13gram_by_file": {"eval": 0.0652, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41814169"}
+{"i": 239, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55584114"}
+{"i": 240, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53001662"}
+{"i": 241, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55078676"}
+{"i": 242, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56192296"}
+{"i": 243, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48565880"}
+{"i": 244, "headline_found": ["eval", "train"], "share_13gram": 0.9333, "share_13gram_by_file": {"eval": 0.0, "train": 0.9333}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54827782"}
+{"i": 245, "headline_found": ["train"], "share_13gram": 0.9467, "share_13gram_by_file": {"eval": 0.4578, "train": 0.4889}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49470303"}
+{"i": 246, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57184165"}
+{"i": 247, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/50078574"}
+{"i": 248, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55526805"}
+{"i": 249, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57231990"}
+{"i": 250, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48442917"}
+{"i": 251, "headline_found": ["eval", "train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 1.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44772592"}
+{"i": 252, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42061912"}
+{"i": 253, "headline_found": ["train"], "share_13gram": 0.9467, "share_13gram_by_file": {"eval": 0.1762, "train": 0.7705}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55482553"}
+{"i": 254, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54814664"}
+{"i": 255, "headline_found": ["train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48739072"}
+{"i": 256, "headline_found": ["train"], "share_13gram": 0.9191, "share_13gram_by_file": {"eval": 0.0, "train": 0.9191}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51775694"}
+{"i": 257, "headline_found": ["train"], "share_13gram": 0.8286, "share_13gram_by_file": {"eval": 0.519, "train": 0.3095}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50328238"}
+{"i": 258, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53668928"}
+{"i": 259, "headline_found": ["eval", "train"], "share_13gram": 0.9412, "share_13gram_by_file": {"eval": 0.0, "train": 0.9412}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51030684"}
+{"i": 260, "headline_found": ["eval", "train"], "share_13gram": 0.7926, "share_13gram_by_file": {"eval": 0.7926, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48552524"}
+{"i": 261, "headline_found": ["eval", "train"], "share_13gram": 0.9186, "share_13gram_by_file": {"eval": 0.0, "train": 0.9186}, "url_found": [], "url": "https://www.bbc.com/tigrinya/52874818"}
+{"i": 262, "headline_found": ["eval", "train"], "share_13gram": 0.8953, "share_13gram_by_file": {"eval": 0.5031, "train": 0.3922}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53872736"}
+{"i": 263, "headline_found": ["train"], "share_13gram": 0.9026, "share_13gram_by_file": {"eval": 0.5091, "train": 0.4341}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47222171"}
+{"i": 264, "headline_found": ["eval", "train"], "share_13gram": 0.9146, "share_13gram_by_file": {"eval": 0.6868, "train": 0.2278}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52541297"}
+{"i": 265, "headline_found": ["eval", "train"], "share_13gram": 0.9226, "share_13gram_by_file": {"eval": 0.9226, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50864197"}
+{"i": 266, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56586472"}
+{"i": 267, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46534892"}
+{"i": 268, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54143840"}
+{"i": 269, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45807460"}
+{"i": 270, "headline_found": ["train"], "share_13gram": 0.9016, "share_13gram_by_file": {"eval": 0.0, "train": 0.9016}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54031516"}
+{"i": 271, "headline_found": ["eval", "train"], "share_13gram": 0.8114, "share_13gram_by_file": {"eval": 0.0793, "train": 0.732}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51694952"}
+{"i": 272, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56858733"}
+{"i": 273, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46551476"}
+{"i": 274, "headline_found": ["eval", "train"], "share_13gram": 0.9476, "share_13gram_by_file": {"eval": 0.1572, "train": 0.7904}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44948904"}
+{"i": 275, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43299641"}
+{"i": 276, "headline_found": ["train"], "share_13gram": 0.7719, "share_13gram_by_file": {"eval": 0.2623, "train": 0.5096}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46703505"}
+{"i": 277, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54150814"}
+{"i": 278, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48145838"}
+{"i": 279, "headline_found": ["eval", "train"], "share_13gram": 0.8703, "share_13gram_by_file": {"eval": 0.0, "train": 0.8703}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45360253"}
+{"i": 280, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51631457"}
+{"i": 281, "headline_found": ["eval", "train"], "share_13gram": 0.9104, "share_13gram_by_file": {"eval": 0.9104, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/48673833"}
+{"i": 282, "headline_found": ["train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47437541"}
+{"i": 283, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51145711"}
+{"i": 284, "headline_found": [], "share_13gram": 0.0507, "share_13gram_by_file": {"eval": 0.0372, "train": 0.0135}, "url_found": [], "url": "https://www.bbc.com/tigrinya/46719178"}
+{"i": 285, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42367391"}
+{"i": 286, "headline_found": ["train"], "share_13gram": 0.0947, "share_13gram_by_file": {"eval": 0.0, "train": 0.0947}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53675266"}
+{"i": 287, "headline_found": ["eval", "train"], "share_13gram": 0.9082, "share_13gram_by_file": {"eval": 0.4971, "train": 0.4111}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54732931"}
+{"i": 288, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56021416"}
+{"i": 289, "headline_found": ["train"], "share_13gram": 0.8481, "share_13gram_by_file": {"eval": 0.0, "train": 0.8481}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49213472"}
+{"i": 290, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54838292"}
+{"i": 291, "headline_found": ["train"], "share_13gram": 0.918, "share_13gram_by_file": {"eval": 0.0501, "train": 0.918}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47850828"}
+{"i": 292, "headline_found": ["train"], "share_13gram": 0.9205, "share_13gram_by_file": {"eval": 0.0, "train": 0.9205}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50364735"}
+{"i": 293, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44480076"}
+{"i": 294, "headline_found": ["eval"], "share_13gram": 0.8681, "share_13gram_by_file": {"eval": 0.0366, "train": 0.8315}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50470408"}
+{"i": 295, "headline_found": ["eval", "train"], "share_13gram": 0.8318, "share_13gram_by_file": {"eval": 0.0, "train": 0.8318}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50358273"}
+{"i": 296, "headline_found": ["eval", "train"], "share_13gram": 0.8796, "share_13gram_by_file": {"eval": 0.5251, "train": 0.3545}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54641464"}
+{"i": 297, "headline_found": ["train"], "share_13gram": 0.8879, "share_13gram_by_file": {"eval": 0.0, "train": 0.8879}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54400242"}
+{"i": 298, "headline_found": ["train"], "share_13gram": 0.854, "share_13gram_by_file": {"eval": 0.0, "train": 0.854}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53668757"}
+{"i": 299, "headline_found": ["train"], "share_13gram": 0.8723, "share_13gram_by_file": {"eval": 0.1963, "train": 0.7383}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49027635"}
+{"i": 300, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55536205"}
+{"i": 301, "headline_found": ["eval", "train"], "share_13gram": 0.8981, "share_13gram_by_file": {"eval": 0.0, "train": 0.8981}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44883819"}
+{"i": 302, "headline_found": ["eval", "train"], "share_13gram": 0.9211, "share_13gram_by_file": {"eval": 0.4342, "train": 0.4868}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52113389"}
+{"i": 303, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46678467"}
+{"i": 304, "headline_found": ["eval", "train"], "share_13gram": 0.8872, "share_13gram_by_file": {"eval": 0.0, "train": 0.8872}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52152155"}
+{"i": 305, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56507075"}
+{"i": 306, "headline_found": ["eval", "train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54143805"}
+{"i": 307, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54384315"}
+{"i": 308, "headline_found": ["train"], "share_13gram": 0.9407, "share_13gram_by_file": {"eval": 0.0, "train": 0.9407}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42077564"}
+{"i": 309, "headline_found": ["train"], "share_13gram": 0.7907, "share_13gram_by_file": {"eval": 0.0, "train": 0.7907}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48782546"}
+{"i": 310, "headline_found": ["eval", "train"], "share_13gram": 0.945, "share_13gram_by_file": {"eval": 0.0, "train": 0.945}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49479741"}
+{"i": 311, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/56108280"}
+{"i": 312, "headline_found": ["eval", "train"], "share_13gram": 0.9467, "share_13gram_by_file": {"eval": 0.8, "train": 0.1467}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54091459"}
+{"i": 313, "headline_found": [], "share_13gram": 0.0745, "share_13gram_by_file": {"eval": 0.0745, "train": 0.0745}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56289672"}
+{"i": 314, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46176299"}
+{"i": 315, "headline_found": ["eval", "train"], "share_13gram": 0.9599, "share_13gram_by_file": {"eval": 0.0, "train": 0.9599}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43467329"}
+{"i": 316, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55908528"}
+{"i": 317, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54430805"}
+{"i": 318, "headline_found": ["eval", "train"], "share_13gram": 0.7079, "share_13gram_by_file": {"eval": 0.0, "train": 0.7079}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48313172"}
+{"i": 319, "headline_found": ["eval", "train"], "share_13gram": 0.928, "share_13gram_by_file": {"eval": 0.0, "train": 0.928}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53943970"}
+{"i": 320, "headline_found": ["train"], "share_13gram": 0.9349, "share_13gram_by_file": {"eval": 0.0, "train": 0.9349}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41708397"}
+{"i": 321, "headline_found": ["eval", "train"], "share_13gram": 0.8893, "share_13gram_by_file": {"eval": 0.0, "train": 0.8893}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46049704"}
+{"i": 322, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41732679"}
+{"i": 323, "headline_found": ["eval", "train"], "share_13gram": 0.9216, "share_13gram_by_file": {"eval": 0.0065, "train": 0.9216}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46573762"}
+{"i": 324, "headline_found": ["train"], "share_13gram": 0.9518, "share_13gram_by_file": {"eval": 0.0, "train": 0.9518}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55141231"}
+{"i": 325, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57313890"}
+{"i": 326, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47810940"}
+{"i": 327, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49624938"}
+{"i": 328, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56426535"}
+{"i": 329, "headline_found": ["train"], "share_13gram": 0.7279, "share_13gram_by_file": {"eval": 0.0, "train": 0.7279}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50236151"}
+{"i": 330, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55033729"}
+{"i": 331, "headline_found": ["eval", "train"], "share_13gram": 0.8586, "share_13gram_by_file": {"eval": 0.5598, "train": 0.2988}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52226984"}
+{"i": 332, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43890724"}
+{"i": 333, "headline_found": ["eval", "train"], "share_13gram": 0.9583, "share_13gram_by_file": {"eval": 0.9583, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46763750"}
+{"i": 334, "headline_found": ["eval", "train"], "share_13gram": 0.8142, "share_13gram_by_file": {"eval": 0.1858, "train": 0.6285}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45393356"}
+{"i": 335, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42883763"}
+{"i": 336, "headline_found": ["train"], "share_13gram": 0.9667, "share_13gram_by_file": {"eval": 0.0, "train": 0.9667}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47819017"}
+{"i": 337, "headline_found": ["eval", "train"], "share_13gram": 0.8152, "share_13gram_by_file": {"eval": 0.1572, "train": 0.6579}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54157737"}
+{"i": 338, "headline_found": ["eval", "train"], "share_13gram": 0.8203, "share_13gram_by_file": {"eval": 0.0, "train": 0.8203}, "url_found": [], "url": "https://www.bbc.com/tigrinya/44658719"}
+{"i": 339, "headline_found": ["train"], "share_13gram": 0.9514, "share_13gram_by_file": {"eval": 0.0, "train": 0.9514}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49550215"}
+{"i": 340, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51247965"}
+{"i": 341, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46670020"}
+{"i": 342, "headline_found": ["eval", "train"], "share_13gram": 0.9351, "share_13gram_by_file": {"eval": 0.9351, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/52526830"}
+{"i": 343, "headline_found": ["eval", "train"], "share_13gram": 0.8571, "share_13gram_by_file": {"eval": 0.1131, "train": 0.744}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50107023"}
+{"i": 344, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50727431"}
+{"i": 345, "headline_found": ["eval", "train"], "share_13gram": 0.777, "share_13gram_by_file": {"eval": 0.777, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44640468"}
+{"i": 346, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45041368"}
+{"i": 347, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50291862"}
+{"i": 348, "headline_found": ["eval", "train"], "share_13gram": 0.9231, "share_13gram_by_file": {"eval": 0.0833, "train": 0.9231}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50245273"}
+{"i": 349, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57046595"}
+{"i": 350, "headline_found": ["eval", "train"], "share_13gram": 0.775, "share_13gram_by_file": {"eval": 0.525, "train": 0.25}, "url_found": [], "url": "https://www.bbc.com/tigrinya/46655532"}
+{"i": 351, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43628855"}
+{"i": 352, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50350882"}
+{"i": 353, "headline_found": ["eval", "train"], "share_13gram": 0.901, "share_13gram_by_file": {"eval": 0.0, "train": 0.901}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42533153"}
+{"i": 354, "headline_found": ["eval", "train"], "share_13gram": 0.8648, "share_13gram_by_file": {"eval": 0.8648, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43486561"}
+{"i": 355, "headline_found": ["train"], "share_13gram": 0.8108, "share_13gram_by_file": {"eval": 0.0, "train": 0.8108}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54282396"}
+{"i": 356, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41550817"}
+{"i": 357, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44523745"}
+{"i": 358, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/45425652"}
+{"i": 359, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52984506"}
+{"i": 360, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56791155"}
+{"i": 361, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56708841"}
+{"i": 362, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45756020"}
+{"i": 363, "headline_found": ["eval", "train"], "share_13gram": 0.9358, "share_13gram_by_file": {"eval": 0.0, "train": 0.9358}, "url_found": [], "url": "https://www.bbc.com/tigrinya/48034255"}
+{"i": 364, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46744422"}
+{"i": 365, "headline_found": ["eval", "train"], "share_13gram": 0.7833, "share_13gram_by_file": {"eval": 0.0, "train": 0.7833}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54612132"}
+{"i": 366, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43412157"}
+{"i": 367, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46629762"}
+{"i": 368, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50439241"}
+{"i": 369, "headline_found": ["eval", "train"], "share_13gram": 0.9, "share_13gram_by_file": {"eval": 0.2724, "train": 0.6276}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55695689"}
+{"i": 370, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53441095"}
+{"i": 371, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42728599"}
+{"i": 372, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53506157"}
+{"i": 373, "headline_found": ["train"], "share_13gram": 0.8246, "share_13gram_by_file": {"eval": 0.0, "train": 0.8246}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46860775"}
+{"i": 374, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55715005"}
+{"i": 375, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55292872"}
+{"i": 376, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42218742"}
+{"i": 377, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43641685"}
+{"i": 378, "headline_found": ["eval", "train"], "share_13gram": 0.8682, "share_13gram_by_file": {"eval": 0.0, "train": 0.8682}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45022898"}
+{"i": 379, "headline_found": ["train"], "share_13gram": 0.9804, "share_13gram_by_file": {"eval": 0.0, "train": 0.9804}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43838097"}
+{"i": 380, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44869538"}
+{"i": 381, "headline_found": ["eval", "train"], "share_13gram": 0.8268, "share_13gram_by_file": {"eval": 0.0, "train": 0.8268}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49766068"}
+{"i": 382, "headline_found": ["eval", "train"], "share_13gram": 0.8924, "share_13gram_by_file": {"eval": 0.8924, "train": 0.0269}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54505040"}
+{"i": 383, "headline_found": ["train"], "share_13gram": 0.9066, "share_13gram_by_file": {"eval": 0.0, "train": 0.9066}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53372776"}
+{"i": 384, "headline_found": ["train"], "share_13gram": 0.9016, "share_13gram_by_file": {"eval": 0.0, "train": 0.9016}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42822568"}
+{"i": 385, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53143855"}
+{"i": 386, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45493614"}
+{"i": 387, "headline_found": ["eval", "train"], "share_13gram": 0.9651, "share_13gram_by_file": {"eval": 0.9651, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50044620"}
+{"i": 388, "headline_found": ["train"], "share_13gram": 0.8605, "share_13gram_by_file": {"eval": 0.0, "train": 0.8605}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51559141"}
+{"i": 389, "headline_found": ["eval", "train"], "share_13gram": 0.8662, "share_13gram_by_file": {"eval": 0.0, "train": 0.8662}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45669490"}
+{"i": 390, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54491290"}
+{"i": 391, "headline_found": ["eval", "train"], "share_13gram": 0.9665, "share_13gram_by_file": {"eval": 0.0, "train": 0.9665}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54558755"}
+{"i": 392, "headline_found": ["train"], "share_13gram": 0.8046, "share_13gram_by_file": {"eval": 0.0, "train": 0.8046}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48591864"}
+{"i": 393, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43876136"}
+{"i": 394, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48652351"}
+{"i": 395, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54956633"}
+{"i": 396, "headline_found": ["eval", "train"], "share_13gram": 0.8341, "share_13gram_by_file": {"eval": 0.5115, "train": 0.3226}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47655054"}
+{"i": 397, "headline_found": ["eval", "train"], "share_13gram": 0.9285, "share_13gram_by_file": {"eval": 0.9285, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42271574"}
+{"i": 398, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53873362"}
+{"i": 399, "headline_found": ["train"], "share_13gram": 0.8132, "share_13gram_by_file": {"eval": 0.0, "train": 0.8132}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50812526"}
+{"i": 400, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51267789"}
+{"i": 401, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44658720"}
+{"i": 402, "headline_found": ["train"], "share_13gram": 0.8276, "share_13gram_by_file": {"eval": 0.0, "train": 0.8276}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49225250"}
+{"i": 403, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50025362"}
+{"i": 404, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44064420"}
+{"i": 405, "headline_found": ["eval", "train"], "share_13gram": 0.0069, "share_13gram_by_file": {"eval": 0.0069, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45405067"}
+{"i": 406, "headline_found": ["eval", "train"], "share_13gram": 0.9055, "share_13gram_by_file": {"eval": 0.0, "train": 0.9055}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53333534"}
+{"i": 407, "headline_found": ["train"], "share_13gram": 0.87, "share_13gram_by_file": {"eval": 0.0144, "train": 0.8556}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55344398"}
+{"i": 408, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47376148"}
+{"i": 409, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46574612"}
+{"i": 410, "headline_found": ["eval", "train"], "share_13gram": 0.942, "share_13gram_by_file": {"eval": 0.4879, "train": 0.4541}, "url_found": [], "url": "https://www.bbc.com/tigrinya/49863377"}
+{"i": 411, "headline_found": ["eval", "train"], "share_13gram": 0.9124, "share_13gram_by_file": {"eval": 0.0, "train": 0.9124}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45873415"}
+{"i": 412, "headline_found": ["eval", "train"], "share_13gram": 0.9228, "share_13gram_by_file": {"eval": 0.0, "train": 0.9228}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49531784"}
+{"i": 413, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43478695"}
+{"i": 414, "headline_found": ["eval", "train"], "share_13gram": 0.828, "share_13gram_by_file": {"eval": 0.0, "train": 0.828}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43653639"}
+{"i": 415, "headline_found": ["eval", "train"], "share_13gram": 0.9016, "share_13gram_by_file": {"eval": 0.0, "train": 0.9016}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53371573"}
+{"i": 416, "headline_found": ["eval", "train"], "share_13gram": 0.9137, "share_13gram_by_file": {"eval": 0.0144, "train": 0.9137}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53088974"}
+{"i": 417, "headline_found": ["eval", "train"], "share_13gram": 0.9437, "share_13gram_by_file": {"eval": 0.0, "train": 0.9437}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49705903"}
+{"i": 418, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44934522"}
+{"i": 419, "headline_found": ["train"], "share_13gram": 0.9375, "share_13gram_by_file": {"eval": 0.0, "train": 0.9375}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53605490"}
+{"i": 420, "headline_found": ["train"], "share_13gram": 0.956, "share_13gram_by_file": {"eval": 0.5413, "train": 0.4147}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43547233"}
+{"i": 421, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41676416"}
+{"i": 422, "headline_found": ["train"], "share_13gram": 0.047, "share_13gram_by_file": {"eval": 0.0, "train": 0.047}, "url_found": [], "url": "https://www.bbc.com/tigrinya/54201153"}
+{"i": 423, "headline_found": ["eval", "train"], "share_13gram": 0.9153, "share_13gram_by_file": {"eval": 0.0, "train": 0.9153}, "url_found": [], "url": "https://www.bbc.com/tigrinya/46744425"}
+{"i": 424, "headline_found": ["eval", "train"], "share_13gram": 0.9045, "share_13gram_by_file": {"eval": 0.252, "train": 0.6525}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53553289"}
+{"i": 425, "headline_found": ["train"], "share_13gram": 0.7931, "share_13gram_by_file": {"eval": 0.0, "train": 0.7931}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54126094"}
+{"i": 426, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53896939"}
+{"i": 427, "headline_found": ["eval", "train"], "share_13gram": 0.9268, "share_13gram_by_file": {"eval": 0.9268, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55113066"}
+{"i": 428, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56991693"}
+{"i": 429, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53229390"}
+{"i": 430, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56237375"}
+{"i": 431, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53563839"}
+{"i": 432, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41855210"}
+{"i": 433, "headline_found": ["train"], "share_13gram": 0.8996, "share_13gram_by_file": {"eval": 0.0, "train": 0.8996}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42532198"}
+{"i": 434, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56109296"}
+{"i": 435, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54837600"}
+{"i": 436, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51353302"}
+{"i": 437, "headline_found": ["eval", "train"], "share_13gram": 0.8968, "share_13gram_by_file": {"eval": 0.0, "train": 0.8968}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44804327"}
+{"i": 438, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56686045"}
+{"i": 439, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42856074"}
+{"i": 440, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53814953"}
+{"i": 441, "headline_found": ["train"], "share_13gram": 0.9555, "share_13gram_by_file": {"eval": 0.0, "train": 0.9555}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43001330"}
+{"i": 442, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47314862"}
+{"i": 443, "headline_found": ["eval"], "share_13gram": 0.8233, "share_13gram_by_file": {"eval": 0.023, "train": 0.8004}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46943752"}
+{"i": 444, "headline_found": ["eval", "train"], "share_13gram": 0.7826, "share_13gram_by_file": {"eval": 0.4812, "train": 0.3014}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48130391"}
+{"i": 445, "headline_found": ["train"], "share_13gram": 0.9453, "share_13gram_by_file": {"eval": 0.0, "train": 0.9453}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45570398"}
+{"i": 446, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46669912"}
+{"i": 447, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46503884"}
+{"i": 448, "headline_found": ["train"], "share_13gram": 0.9462, "share_13gram_by_file": {"eval": 0.0, "train": 0.9462}, "url_found": [], "url": "https://www.bbc.com/tigrinya/48412513"}
+{"i": 449, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56321727"}
+{"i": 450, "headline_found": ["train"], "share_13gram": 0.8209, "share_13gram_by_file": {"eval": 0.0, "train": 0.8209}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50967878"}
+{"i": 451, "headline_found": ["eval", "train"], "share_13gram": 0.9667, "share_13gram_by_file": {"eval": 0.0, "train": 0.9667}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55170563"}
+{"i": 452, "headline_found": ["eval", "train"], "share_13gram": 0.9232, "share_13gram_by_file": {"eval": 0.4733, "train": 0.4499}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53298841"}
+{"i": 453, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/55543054"}
+{"i": 454, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43252586"}
+{"i": 455, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42148563"}
+{"i": 456, "headline_found": ["eval", "train"], "share_13gram": 0.9368, "share_13gram_by_file": {"eval": 0.5316, "train": 0.5053}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53245527"}
+{"i": 457, "headline_found": [], "share_13gram": 0.0599, "share_13gram_by_file": {"eval": 0.0069, "train": 0.053}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56974801"}
+{"i": 458, "headline_found": ["eval", "train"], "share_13gram": 0.9085, "share_13gram_by_file": {"eval": 0.0, "train": 0.9085}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48735327"}
+{"i": 459, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/55251860"}
+{"i": 460, "headline_found": ["eval", "train"], "share_13gram": 0.8607, "share_13gram_by_file": {"eval": 0.0, "train": 0.8607}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50536111"}
+{"i": 461, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53619696"}
+{"i": 462, "headline_found": ["eval", "train"], "share_13gram": 0.6449, "share_13gram_by_file": {"eval": 0.6449, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46157747"}
+{"i": 463, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54581542"}
+{"i": 464, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41882592"}
+{"i": 465, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50676312"}
+{"i": 466, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56416933"}
+{"i": 467, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43982742"}
+{"i": 468, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46601535"}
+{"i": 469, "headline_found": ["train"], "share_13gram": 0.8987, "share_13gram_by_file": {"eval": 0.0, "train": 0.8987}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45319982"}
+{"i": 470, "headline_found": ["eval", "train"], "share_13gram": 0.849, "share_13gram_by_file": {"eval": 0.0, "train": 0.849}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46108115"}
+{"i": 471, "headline_found": ["train"], "share_13gram": 0.7989, "share_13gram_by_file": {"eval": 0.0, "train": 0.7989}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50031859"}
+{"i": 472, "headline_found": ["train"], "share_13gram": 0.87, "share_13gram_by_file": {"eval": 0.0, "train": 0.87}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48456071"}
+{"i": 473, "headline_found": ["train"], "share_13gram": 0.8945, "share_13gram_by_file": {"eval": 0.0, "train": 0.8945}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52805786"}
+{"i": 474, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50093960"}
+{"i": 475, "headline_found": ["eval", "train"], "share_13gram": 0.7719, "share_13gram_by_file": {"eval": 0.0, "train": 0.7719}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48836499"}
+{"i": 476, "headline_found": ["eval", "train"], "share_13gram": 0.8267, "share_13gram_by_file": {"eval": 0.0, "train": 0.8267}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51716838"}
+{"i": 477, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56074485"}
+{"i": 478, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57126020"}
+{"i": 479, "headline_found": ["eval", "train"], "share_13gram": 0.9333, "share_13gram_by_file": {"eval": 0.4353, "train": 0.5216}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54927763"}
+{"i": 480, "headline_found": ["train"], "share_13gram": 0.9137, "share_13gram_by_file": {"eval": 0.0, "train": 0.9137}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48250878"}
+{"i": 481, "headline_found": [], "share_13gram": 0.91, "share_13gram_by_file": {"eval": 0.75, "train": 0.91}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41012079"}
+{"i": 482, "headline_found": ["eval", "train"], "share_13gram": 0.9038, "share_13gram_by_file": {"eval": 0.0, "train": 0.9038}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44679138"}
+{"i": 483, "headline_found": ["eval", "train"], "share_13gram": 0.9101, "share_13gram_by_file": {"eval": 0.3933, "train": 0.9101}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55155827"}
+{"i": 484, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46744427"}
+{"i": 485, "headline_found": ["eval", "train"], "share_13gram": 0.7983, "share_13gram_by_file": {"eval": 0.0, "train": 0.7983}, "url_found": [], "url": "https://www.bbc.com/tigrinya/44366151"}
+{"i": 486, "headline_found": ["train"], "share_13gram": 0.8941, "share_13gram_by_file": {"eval": 0.0, "train": 0.8941}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47353993"}
+{"i": 487, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52267550"}
+{"i": 488, "headline_found": ["eval"], "share_13gram": 0.8198, "share_13gram_by_file": {"eval": 0.8198, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49815026"}
+{"i": 489, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47797302"}
+{"i": 490, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52477395"}
+{"i": 491, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45781690"}
+{"i": 492, "headline_found": ["train"], "share_13gram": 0.9236, "share_13gram_by_file": {"eval": 0.6306, "train": 0.293}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44920714"}
+{"i": 493, "headline_found": ["eval", "train"], "share_13gram": 0.8898, "share_13gram_by_file": {"eval": 0.7165, "train": 0.1732}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48263928"}
+{"i": 494, "headline_found": ["eval"], "share_13gram": 0.9424, "share_13gram_by_file": {"eval": 0.097, "train": 0.8455}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47950197"}
+{"i": 495, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47451758"}
+{"i": 496, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44249277"}
+{"i": 497, "headline_found": ["train"], "share_13gram": 0.9231, "share_13gram_by_file": {"eval": 0.0, "train": 0.9231}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47056179"}
+{"i": 498, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55694526"}
+{"i": 499, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51740547"}
+{"i": 500, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49626160"}
+{"i": 501, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50548073"}
+{"i": 502, "headline_found": ["train"], "share_13gram": 0.9185, "share_13gram_by_file": {"eval": 0.3564, "train": 0.5621}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45544641"}
+{"i": 503, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56351597"}
+{"i": 504, "headline_found": ["train"], "share_13gram": 0.9259, "share_13gram_by_file": {"eval": 0.0, "train": 0.9259}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50889263"}
+{"i": 505, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43074534"}
+{"i": 506, "headline_found": ["eval", "train"], "share_13gram": 0.932, "share_13gram_by_file": {"eval": 0.7039, "train": 0.2282}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44082943"}
+{"i": 507, "headline_found": ["eval", "train"], "share_13gram": 0.8627, "share_13gram_by_file": {"eval": 0.4641, "train": 0.3987}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51922673"}
+{"i": 508, "headline_found": ["eval", "train"], "share_13gram": 0.9234, "share_13gram_by_file": {"eval": 0.0, "train": 0.9234}, "url_found": [], "url": "https://www.bbc.com/tigrinya/44052372"}
+{"i": 509, "headline_found": ["train"], "share_13gram": 0.9576, "share_13gram_by_file": {"eval": 0.0, "train": 0.9576}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49631443"}
+{"i": 510, "headline_found": ["eval", "train"], "share_13gram": 0.7623, "share_13gram_by_file": {"eval": 0.7623, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/48325771"}
+{"i": 511, "headline_found": ["eval"], "share_13gram": 0.9297, "share_13gram_by_file": {"eval": 0.9297, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45469052"}
+{"i": 512, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53260641"}
+{"i": 513, "headline_found": ["train"], "share_13gram": 0.9196, "share_13gram_by_file": {"eval": 0.2915, "train": 0.6281}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49311207"}
+{"i": 514, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55786332"}
+{"i": 515, "headline_found": ["train"], "share_13gram": 0.9551, "share_13gram_by_file": {"eval": 0.7626, "train": 0.9551}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54949349"}
+{"i": 516, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52992967"}
+{"i": 517, "headline_found": ["train"], "share_13gram": 0.7778, "share_13gram_by_file": {"eval": 0.0, "train": 0.7778}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49547989"}
+{"i": 518, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55464691"}
+{"i": 519, "headline_found": ["eval", "train"], "share_13gram": 0.9228, "share_13gram_by_file": {"eval": 0.6977, "train": 0.2251}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47451753"}
+{"i": 520, "headline_found": ["eval", "train"], "share_13gram": 0.853, "share_13gram_by_file": {"eval": 0.0, "train": 0.853}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45037940"}
+{"i": 521, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42952354"}
+{"i": 522, "headline_found": ["eval"], "share_13gram": 0.9139, "share_13gram_by_file": {"eval": 0.9139, "train": 0.0359}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49041956"}
+{"i": 523, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54807818"}
+{"i": 524, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41359614"}
+{"i": 525, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51017235"}
+{"i": 526, "headline_found": ["eval", "train"], "share_13gram": 0.8478, "share_13gram_by_file": {"eval": 0.0, "train": 0.8478}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53006516"}
+{"i": 527, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/56262933"}
+{"i": 528, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46218103"}
+{"i": 529, "headline_found": ["train"], "share_13gram": 0.9409, "share_13gram_by_file": {"eval": 0.0, "train": 0.9409}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47521078"}
+{"i": 530, "headline_found": ["train"], "share_13gram": 0.7619, "share_13gram_by_file": {"eval": 0.0, "train": 0.7619}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45500094"}
+{"i": 531, "headline_found": ["eval", "train"], "share_13gram": 0.9198, "share_13gram_by_file": {"eval": 0.0, "train": 0.9198}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50066175"}
+{"i": 532, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47091994"}
+{"i": 533, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56769460"}
+{"i": 534, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56747055"}
+{"i": 535, "headline_found": ["eval"], "share_13gram": 0.8954, "share_13gram_by_file": {"eval": 0.1475, "train": 0.748}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52161445"}
+{"i": 536, "headline_found": ["eval", "train"], "share_13gram": 0.8814, "share_13gram_by_file": {"eval": 0.4339, "train": 0.4475}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48865090"}
+{"i": 537, "headline_found": ["eval", "train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45589583"}
+{"i": 538, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46563208"}
+{"i": 539, "headline_found": ["train"], "share_13gram": 0.8769, "share_13gram_by_file": {"eval": 0.0, "train": 0.8769}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51123699"}
+{"i": 540, "headline_found": ["eval", "train"], "share_13gram": 0.9737, "share_13gram_by_file": {"eval": 0.0351, "train": 0.9737}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54884059"}
+{"i": 541, "headline_found": ["eval", "train"], "share_13gram": 0.8918, "share_13gram_by_file": {"eval": 0.2329, "train": 0.6588}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54899442"}
+{"i": 542, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56009372"}
+{"i": 543, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46676060"}
+{"i": 544, "headline_found": ["train"], "share_13gram": 0.8351, "share_13gram_by_file": {"eval": 0.0034, "train": 0.8316}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44276635"}
+{"i": 545, "headline_found": ["eval", "train"], "share_13gram": 0.8579, "share_13gram_by_file": {"eval": 0.3968, "train": 0.6756}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54469636"}
+{"i": 546, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47634897"}
+{"i": 547, "headline_found": ["eval", "train"], "share_13gram": 0.8502, "share_13gram_by_file": {"eval": 0.0, "train": 0.8502}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54913819"}
+{"i": 548, "headline_found": ["train"], "share_13gram": 0.9099, "share_13gram_by_file": {"eval": 0.0, "train": 0.9099}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51716814"}
+{"i": 549, "headline_found": ["eval", "train"], "share_13gram": 0.7414, "share_13gram_by_file": {"eval": 0.0, "train": 0.7414}, "url_found": [], "url": "https://www.bbc.com/tigrinya/46287524"}
+{"i": 550, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57251421"}
+{"i": 551, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53468774"}
+{"i": 552, "headline_found": ["eval", "train"], "share_13gram": 0.894, "share_13gram_by_file": {"eval": 0.894, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49924344"}
+{"i": 553, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56567407"}
+{"i": 554, "headline_found": ["eval", "train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 1.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/55465800"}
+{"i": 555, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56962051"}
+{"i": 556, "headline_found": ["train"], "share_13gram": 0.9448, "share_13gram_by_file": {"eval": 0.5877, "train": 0.4156}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55472516"}
+{"i": 557, "headline_found": ["eval", "train"], "share_13gram": 0.956, "share_13gram_by_file": {"eval": 0.0, "train": 0.956}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42687724"}
+{"i": 558, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55513602"}
+{"i": 559, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46509435"}
+{"i": 560, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51956812"}
+{"i": 561, "headline_found": ["train"], "share_13gram": 0.8742, "share_13gram_by_file": {"eval": 0.3377, "train": 0.5364}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46563728"}
+{"i": 562, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48325768"}
+{"i": 563, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/48500923"}
+{"i": 564, "headline_found": ["train"], "share_13gram": 0.8703, "share_13gram_by_file": {"eval": 0.0, "train": 0.8703}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49400393"}
+{"i": 565, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53532849"}
+{"i": 566, "headline_found": ["eval", "train"], "share_13gram": 0.8015, "share_13gram_by_file": {"eval": 0.6336, "train": 0.1679}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54806541"}
+{"i": 567, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48009813"}
+{"i": 568, "headline_found": ["eval", "train"], "share_13gram": 0.9341, "share_13gram_by_file": {"eval": 0.0, "train": 0.9341}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54869665"}
+{"i": 569, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52718641"}
+{"i": 570, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41332719"}
+{"i": 571, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55786342"}
+{"i": 572, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54445004"}
+{"i": 573, "headline_found": ["eval", "train"], "share_13gram": 0.9305, "share_13gram_by_file": {"eval": 0.0, "train": 0.9305}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43431734"}
+{"i": 574, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52744593"}
+{"i": 575, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44278662"}
+{"i": 576, "headline_found": ["eval", "train"], "share_13gram": 0.929, "share_13gram_by_file": {"eval": 0.3728, "train": 0.929}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55141433"}
+{"i": 577, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54415411"}
+{"i": 578, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46778932"}
+{"i": 579, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51432188"}
+{"i": 580, "headline_found": ["eval", "train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 1.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53579528"}
+{"i": 581, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44454113"}
+{"i": 582, "headline_found": ["train"], "share_13gram": 0.9676, "share_13gram_by_file": {"eval": 0.0, "train": 0.9676}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55083070"}
+{"i": 583, "headline_found": ["train"], "share_13gram": 0.9451, "share_13gram_by_file": {"eval": 0.7529, "train": 0.1922}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48197313"}
+{"i": 584, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44438789"}
+{"i": 585, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53305900"}
+{"i": 586, "headline_found": ["train"], "share_13gram": 0.8739, "share_13gram_by_file": {"eval": 0.1149, "train": 0.759}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41015274"}
+{"i": 587, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47038361"}
+{"i": 588, "headline_found": ["eval", "train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52148190"}
+{"i": 589, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46285731"}
+{"i": 590, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43166038"}
+{"i": 591, "headline_found": ["eval", "train"], "share_13gram": 0.9099, "share_13gram_by_file": {"eval": 0.0, "train": 0.9099}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45724791"}
+{"i": 592, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56051889"}
+{"i": 593, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41591865"}
+{"i": 594, "headline_found": ["eval", "train"], "share_13gram": 0.863, "share_13gram_by_file": {"eval": 0.863, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48870941"}
+{"i": 595, "headline_found": ["train"], "share_13gram": 0.8723, "share_13gram_by_file": {"eval": 0.1735, "train": 0.6988}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48108707"}
+{"i": 596, "headline_found": ["eval", "train"], "share_13gram": 0.9363, "share_13gram_by_file": {"eval": 0.9363, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41429149"}
+{"i": 597, "headline_found": ["train"], "share_13gram": 0.9448, "share_13gram_by_file": {"eval": 0.151, "train": 0.7938}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41897804"}
+{"i": 598, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/45523276"}
+{"i": 599, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44558169"}
+{"i": 600, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49750833"}
+{"i": 601, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55242141"}
+{"i": 602, "headline_found": ["eval", "train"], "share_13gram": 0.7936, "share_13gram_by_file": {"eval": 0.0418, "train": 0.7789}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54047386"}
+{"i": 603, "headline_found": ["eval", "train"], "share_13gram": 0.9284, "share_13gram_by_file": {"eval": 0.0, "train": 0.9284}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43290019"}
+{"i": 604, "headline_found": ["eval", "train"], "share_13gram": 0.8717, "share_13gram_by_file": {"eval": 0.8717, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41503783"}
+{"i": 605, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52457439"}
+{"i": 606, "headline_found": ["eval", "train"], "share_13gram": 0.8617, "share_13gram_by_file": {"eval": 0.1514, "train": 0.7103}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41467500"}
+{"i": 607, "headline_found": ["eval", "train"], "share_13gram": 0.9008, "share_13gram_by_file": {"eval": 0.2259, "train": 0.6749}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43625191"}
+{"i": 608, "headline_found": ["eval", "train"], "share_13gram": 0.8958, "share_13gram_by_file": {"eval": 0.776, "train": 0.1198}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47250785"}
+{"i": 609, "headline_found": ["eval", "train"], "share_13gram": 0.9304, "share_13gram_by_file": {"eval": 0.9304, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53468764"}
+{"i": 610, "headline_found": ["eval", "train"], "share_13gram": 0.898, "share_13gram_by_file": {"eval": 0.898, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52063587"}
+{"i": 611, "headline_found": ["train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42957365"}
+{"i": 612, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55763509"}
+{"i": 613, "headline_found": ["eval", "train"], "share_13gram": 0.842, "share_13gram_by_file": {"eval": 0.092, "train": 0.75}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-42009550"}
+{"i": 614, "headline_found": ["train"], "share_13gram": 0.118, "share_13gram_by_file": {"eval": 0.0, "train": 0.118}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49658937"}
+{"i": 615, "headline_found": ["train"], "share_13gram": 0.8178, "share_13gram_by_file": {"eval": 0.0, "train": 0.8178}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47146928"}
+{"i": 616, "headline_found": ["eval", "train"], "share_13gram": 0.9725, "share_13gram_by_file": {"eval": 0.2959, "train": 0.6766}, "url_found": [], "url": "https://www.bbc.com/tigrinya/55141229"}
+{"i": 617, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51116885"}
+{"i": 618, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55756431"}
+{"i": 619, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41548662"}
+{"i": 620, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48048466"}
+{"i": 621, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46604156"}
+{"i": 622, "headline_found": ["eval", "train"], "share_13gram": 0.7473, "share_13gram_by_file": {"eval": 0.7473, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50619606"}
+{"i": 623, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53896941"}
+{"i": 624, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/51321886"}
+{"i": 625, "headline_found": ["train"], "share_13gram": 0.8767, "share_13gram_by_file": {"eval": 0.0, "train": 0.8767}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45544637"}
+{"i": 626, "headline_found": ["eval", "train"], "share_13gram": 0.8405, "share_13gram_by_file": {"eval": 0.437, "train": 0.4035}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48341479"}
+{"i": 627, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-45512223"}
+{"i": 628, "headline_found": ["train"], "share_13gram": 0.8812, "share_13gram_by_file": {"eval": 0.0, "train": 0.8812}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49341025"}
+{"i": 629, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47479377"}
+{"i": 630, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57111439"}
+{"i": 631, "headline_found": ["eval", "train"], "share_13gram": 0.9055, "share_13gram_by_file": {"eval": 0.6693, "train": 0.2362}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48782455"}
+{"i": 632, "headline_found": ["eval", "train"], "share_13gram": 0.9273, "share_13gram_by_file": {"eval": 0.9273, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51687934"}
+{"i": 633, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44249282"}
+{"i": 634, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52541294"}
+{"i": 635, "headline_found": ["eval", "train"], "share_13gram": 0.9035, "share_13gram_by_file": {"eval": 0.2105, "train": 0.693}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47279283"}
+{"i": 636, "headline_found": ["eval", "train"], "share_13gram": 0.9288, "share_13gram_by_file": {"eval": 0.4985, "train": 0.4926}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54863065"}
+{"i": 637, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-47113063"}
+{"i": 638, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51225294"}
+{"i": 639, "headline_found": ["train"], "share_13gram": 0.8193, "share_13gram_by_file": {"eval": 0.0, "train": 0.8193}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48872340"}
+{"i": 640, "headline_found": ["eval", "train"], "share_13gram": 0.8961, "share_13gram_by_file": {"eval": 0.2121, "train": 0.684}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48430191"}
+{"i": 641, "headline_found": ["eval", "train"], "share_13gram": 0.9605, "share_13gram_by_file": {"eval": 0.3482, "train": 0.9605}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55100466"}
+{"i": 642, "headline_found": [], "share_13gram": 0.0167, "share_13gram_by_file": {"eval": 0.0, "train": 0.0167}, "url_found": [], "url": "https://www.bbc.com/tigrinya/56817366"}
+{"i": 643, "headline_found": ["train"], "share_13gram": 0.0387, "share_13gram_by_file": {"eval": 0.0387, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46643941"}
+{"i": 644, "headline_found": ["eval", "train"], "share_13gram": 0.93, "share_13gram_by_file": {"eval": 0.93, "train": 0.1091}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55193876"}
+{"i": 645, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53109720"}
+{"i": 646, "headline_found": ["eval", "train"], "share_13gram": 0.9389, "share_13gram_by_file": {"eval": 0.0, "train": 0.9389}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-55265070"}
+{"i": 647, "headline_found": ["train"], "share_13gram": 0.9761, "share_13gram_by_file": {"eval": 0.0, "train": 0.9761}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-41993693"}
+{"i": 648, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56547943"}
+{"i": 649, "headline_found": ["train"], "share_13gram": 0.8138, "share_13gram_by_file": {"eval": 0.0, "train": 0.8138}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46873750"}
+{"i": 650, "headline_found": ["train"], "share_13gram": 0.9141, "share_13gram_by_file": {"eval": 0.0, "train": 0.9141}, "url_found": [], "url": "https://www.bbc.com/tigrinya/53442528"}
+{"i": 651, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51321993"}
+{"i": 652, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50135370"}
+{"i": 653, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/57111435"}
+{"i": 654, "headline_found": ["eval", "train"], "share_13gram": 1.0, "share_13gram_by_file": {"eval": 0.0, "train": 1.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44776198"}
+{"i": 655, "headline_found": ["train"], "share_13gram": 0.8065, "share_13gram_by_file": {"eval": 0.0, "train": 0.8065}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46984802"}
+{"i": 656, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-51809128"}
+{"i": 657, "headline_found": ["eval", "train"], "share_13gram": 0.8671, "share_13gram_by_file": {"eval": 0.8671, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49055383"}
+{"i": 658, "headline_found": ["eval", "train"], "share_13gram": 0.7958, "share_13gram_by_file": {"eval": 0.0, "train": 0.7958}, "url_found": [], "url": "https://www.bbc.com/tigrinya/51748334"}
+{"i": 659, "headline_found": [], "share_13gram": 0.1151, "share_13gram_by_file": {"eval": 0.0, "train": 0.1151}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50984493"}
+{"i": 660, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46942662"}
+{"i": 661, "headline_found": ["eval", "train"], "share_13gram": 0.9155, "share_13gram_by_file": {"eval": 0.4465, "train": 0.469}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-48810972"}
+{"i": 662, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-56487722"}
+{"i": 663, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-43307115"}
+{"i": 664, "headline_found": ["train"], "share_13gram": 0.8421, "share_13gram_by_file": {"eval": 0.0, "train": 0.8421}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53550611"}
+{"i": 665, "headline_found": ["eval"], "share_13gram": 0.8475, "share_13gram_by_file": {"eval": 0.8475, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49361017"}
+{"i": 666, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46969676"}
+{"i": 667, "headline_found": ["train"], "share_13gram": 0.9044, "share_13gram_by_file": {"eval": 0.0, "train": 0.9044}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-44875358"}
+{"i": 668, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/51237235"}
+{"i": 669, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-57111263"}
+{"i": 670, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-52017591"}
+{"i": 671, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/41668759"}
+{"i": 672, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-49868903"}
+{"i": 673, "headline_found": ["train"], "share_13gram": 0.9181, "share_13gram_by_file": {"eval": 0.0, "train": 0.9181}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54104666"}
+{"i": 674, "headline_found": ["eval", "train"], "share_13gram": 0.7485, "share_13gram_by_file": {"eval": 0.0, "train": 0.7485}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46983459"}
+{"i": 675, "headline_found": ["eval", "train"], "share_13gram": 0.9393, "share_13gram_by_file": {"eval": 0.1741, "train": 0.7753}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-54744485"}
+{"i": 676, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50458022"}
+{"i": 677, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-50470172"}
+{"i": 678, "headline_found": ["eval", "train"], "share_13gram": 0.9337, "share_13gram_by_file": {"eval": 0.0, "train": 0.9337}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-46229343"}
+{"i": 679, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/tigrinya/news-53019269"}
+{"i": 680, "headline_found": ["eval", "train"], "share_13gram": 0.9281, "share_13gram_by_file": {"eval": 0.0, "train": 0.9281}, "url_found": [], "url": "https://www.bbc.com/tigrinya/51986457"}

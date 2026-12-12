@@ -34,3 +34,9 @@ audit/results/mechanism_afriberta.json
 audit/results/*.log
 !audit/paper/main.pdf
 !audit/paper/figures/*.pdf
+audit/results/task_outputs_*.jsonl
+
+# Kept local: journal submission versions (TMLR is double-blind) and the handbook
+audit/tmlr/
+audit/scirep/
+handbook/

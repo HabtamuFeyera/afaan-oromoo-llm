@@ -671,6 +671,902 @@
       "held_out": 265
     }
   },
+  "afrique-9b": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": 0.6072,
+        "mean_held_out": 0.6004,
+        "gap": -0.0068,
+        "relative_gap_pct": -1.13,
+        "auc": 0.468,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": 1.2954,
+        "mean_held_out": 1.4549,
+        "gap": 0.1595,
+        "relative_gap_pct": 10.97,
+        "auc": 0.625,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": 1.2385,
+        "mean_held_out": 1.4593,
+        "gap": 0.2208,
+        "relative_gap_pct": 15.13,
+        "auc": 0.761,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": 1.345,
+        "mean_held_out": 1.6177,
+        "gap": 0.2727,
+        "relative_gap_pct": 16.86,
+        "auc": 0.771,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": 0.7073,
+        "mean_held_out": 1.338,
+        "gap": 0.6307,
+        "relative_gap_pct": 47.14,
+        "auc": 0.942,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": 1.4422,
+        "mean_held_out": 1.9994,
+        "gap": 0.5572,
+        "relative_gap_pct": 27.87,
+        "auc": 0.973,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": 1.5134,
+        "mean_held_out": 1.5568,
+        "gap": 0.0434,
+        "relative_gap_pct": 2.79,
+        "auc": 0.553,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": 0.6081,
+        "mean_held_out": 0.7327,
+        "gap": 0.1246,
+        "relative_gap_pct": 17.01,
+        "auc": 0.716,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": 1.3117,
+        "mean_held_out": 1.4178,
+        "gap": 0.1062,
+        "relative_gap_pct": 7.49,
+        "auc": 0.633,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": 1.1752,
+        "mean_held_out": 1.4937,
+        "gap": 0.3185,
+        "relative_gap_pct": 21.32,
+        "auc": 0.778,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": 0.1874,
+      "relative_gap_pct": 14.19,
+      "auc": 0.676,
+      "p_one_sided": 0.0001,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
+  "qwen-9b-base": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": 1.0473,
+        "mean_held_out": 1.0446,
+        "gap": -0.0027,
+        "relative_gap_pct": -0.26,
+        "auc": 0.5,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": 2.623,
+        "mean_held_out": 2.6625,
+        "gap": 0.0395,
+        "relative_gap_pct": 1.48,
+        "auc": 0.519,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": 2.2864,
+        "mean_held_out": 2.163,
+        "gap": -0.1234,
+        "relative_gap_pct": -5.7,
+        "auc": 0.403,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": 3.1555,
+        "mean_held_out": 3.0549,
+        "gap": -0.1006,
+        "relative_gap_pct": -3.29,
+        "auc": 0.407,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": 2.5496,
+        "mean_held_out": 2.7134,
+        "gap": 0.1637,
+        "relative_gap_pct": 6.03,
+        "auc": 0.658,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": 2.1075,
+        "mean_held_out": 2.761,
+        "gap": 0.6535,
+        "relative_gap_pct": 23.67,
+        "auc": 0.98,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": 2.3459,
+        "mean_held_out": 2.3631,
+        "gap": 0.0172,
+        "relative_gap_pct": 0.73,
+        "auc": 0.519,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": 1.1401,
+        "mean_held_out": 1.1836,
+        "gap": 0.0435,
+        "relative_gap_pct": 3.67,
+        "auc": 0.571,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": 2.8761,
+        "mean_held_out": 2.7642,
+        "gap": -0.1118,
+        "relative_gap_pct": -4.05,
+        "auc": 0.402,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": 2.4869,
+        "mean_held_out": 2.6013,
+        "gap": 0.1143,
+        "relative_gap_pct": 4.39,
+        "auc": 0.592,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": 0.0187,
+      "relative_gap_pct": 0.82,
+      "auc": 0.517,
+      "p_one_sided": 0.20868,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
+  "afriqueqwen3-4b": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": 0.7435,
+        "mean_held_out": 0.7072,
+        "gap": -0.0363,
+        "relative_gap_pct": -5.13,
+        "auc": 0.425,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": 1.4453,
+        "mean_held_out": 1.5733,
+        "gap": 0.128,
+        "relative_gap_pct": 8.14,
+        "auc": 0.599,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": 1.5507,
+        "mean_held_out": 1.5758,
+        "gap": 0.0251,
+        "relative_gap_pct": 1.59,
+        "auc": 0.555,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": 1.6542,
+        "mean_held_out": 1.703,
+        "gap": 0.0488,
+        "relative_gap_pct": 2.87,
+        "auc": 0.572,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": 1.1489,
+        "mean_held_out": 1.3925,
+        "gap": 0.2436,
+        "relative_gap_pct": 17.49,
+        "auc": 0.813,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": 1.5746,
+        "mean_held_out": 2.1615,
+        "gap": 0.5869,
+        "relative_gap_pct": 27.15,
+        "auc": 0.96,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": 1.5888,
+        "mean_held_out": 1.6193,
+        "gap": 0.0305,
+        "relative_gap_pct": 1.88,
+        "auc": 0.529,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": 0.8346,
+        "mean_held_out": 0.9252,
+        "gap": 0.0905,
+        "relative_gap_pct": 9.79,
+        "auc": 0.641,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": 1.6725,
+        "mean_held_out": 1.5507,
+        "gap": -0.1218,
+        "relative_gap_pct": -7.85,
+        "auc": 0.409,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": 1.4511,
+        "mean_held_out": 1.6004,
+        "gap": 0.1494,
+        "relative_gap_pct": 9.33,
+        "auc": 0.634,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": 0.078,
+      "relative_gap_pct": 5.47,
+      "auc": 0.58,
+      "p_one_sided": 0.0001,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
+  "qwen3-4b-base": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": 1.7377,
+        "mean_held_out": 1.7285,
+        "gap": -0.0092,
+        "relative_gap_pct": -0.53,
+        "auc": 0.495,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": 4.6912,
+        "mean_held_out": 4.6545,
+        "gap": -0.0367,
+        "relative_gap_pct": -0.79,
+        "auc": 0.47,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": 3.6232,
+        "mean_held_out": 3.5127,
+        "gap": -0.1106,
+        "relative_gap_pct": -3.15,
+        "auc": 0.421,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": 4.2186,
+        "mean_held_out": 4.1617,
+        "gap": -0.0569,
+        "relative_gap_pct": -1.37,
+        "auc": 0.427,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": 4.4106,
+        "mean_held_out": 4.5687,
+        "gap": 0.1581,
+        "relative_gap_pct": 3.46,
+        "auc": 0.631,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": 4.3073,
+        "mean_held_out": 4.8976,
+        "gap": 0.5903,
+        "relative_gap_pct": 12.05,
+        "auc": 0.993,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": 3.2713,
+        "mean_held_out": 3.2796,
+        "gap": 0.0083,
+        "relative_gap_pct": 0.25,
+        "auc": 0.512,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": 2.1597,
+        "mean_held_out": 2.1678,
+        "gap": 0.0082,
+        "relative_gap_pct": 0.38,
+        "auc": 0.516,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": 4.3575,
+        "mean_held_out": 4.26,
+        "gap": -0.0975,
+        "relative_gap_pct": -2.29,
+        "auc": 0.391,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": 3.6644,
+        "mean_held_out": 3.7032,
+        "gap": 0.0388,
+        "relative_gap_pct": 1.05,
+        "auc": 0.513,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": -0.0062,
+      "relative_gap_pct": -0.17,
+      "auc": 0.491,
+      "p_one_sided": 0.60264,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
+  "afriqueqwen3-8b": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": 0.7139,
+        "mean_held_out": 0.6827,
+        "gap": -0.0312,
+        "relative_gap_pct": -4.57,
+        "auc": 0.423,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": 1.3607,
+        "mean_held_out": 1.49,
+        "gap": 0.1293,
+        "relative_gap_pct": 8.68,
+        "auc": 0.598,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": 1.4521,
+        "mean_held_out": 1.5026,
+        "gap": 0.0504,
+        "relative_gap_pct": 3.36,
+        "auc": 0.586,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": 1.5454,
+        "mean_held_out": 1.6338,
+        "gap": 0.0884,
+        "relative_gap_pct": 5.41,
+        "auc": 0.618,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": 1.0263,
+        "mean_held_out": 1.3547,
+        "gap": 0.3284,
+        "relative_gap_pct": 24.24,
+        "auc": 0.867,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": 1.4988,
+        "mean_held_out": 2.1029,
+        "gap": 0.604,
+        "relative_gap_pct": 28.72,
+        "auc": 0.987,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": 1.5159,
+        "mean_held_out": 1.5432,
+        "gap": 0.0273,
+        "relative_gap_pct": 1.77,
+        "auc": 0.53,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": 0.7822,
+        "mean_held_out": 0.8747,
+        "gap": 0.0925,
+        "relative_gap_pct": 10.58,
+        "auc": 0.657,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": 1.5495,
+        "mean_held_out": 1.4699,
+        "gap": -0.0796,
+        "relative_gap_pct": -5.42,
+        "auc": 0.435,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": 1.3592,
+        "mean_held_out": 1.5385,
+        "gap": 0.1793,
+        "relative_gap_pct": 11.66,
+        "auc": 0.668,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": 0.0956,
+      "relative_gap_pct": 7.01,
+      "auc": 0.598,
+      "p_one_sided": 0.0001,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
+  "qwen3-8b-base": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": 1.5166,
+        "mean_held_out": 1.487,
+        "gap": -0.0296,
+        "relative_gap_pct": -1.99,
+        "auc": 0.471,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": 4.1106,
+        "mean_held_out": 4.1293,
+        "gap": 0.0187,
+        "relative_gap_pct": 0.45,
+        "auc": 0.517,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": 3.3255,
+        "mean_held_out": 3.2051,
+        "gap": -0.1204,
+        "relative_gap_pct": -3.76,
+        "auc": 0.413,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": 3.8282,
+        "mean_held_out": 3.7872,
+        "gap": -0.0411,
+        "relative_gap_pct": -1.08,
+        "auc": 0.458,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": 3.904,
+        "mean_held_out": 4.0506,
+        "gap": 0.1466,
+        "relative_gap_pct": 3.62,
+        "auc": 0.628,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": 3.9242,
+        "mean_held_out": 4.4867,
+        "gap": 0.5625,
+        "relative_gap_pct": 12.54,
+        "auc": 0.993,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": 2.9071,
+        "mean_held_out": 2.9136,
+        "gap": 0.0065,
+        "relative_gap_pct": 0.22,
+        "auc": 0.509,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": 1.9122,
+        "mean_held_out": 1.9336,
+        "gap": 0.0214,
+        "relative_gap_pct": 1.11,
+        "auc": 0.533,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": 4.0182,
+        "mean_held_out": 3.9272,
+        "gap": -0.091,
+        "relative_gap_pct": -2.32,
+        "auc": 0.416,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": 3.395,
+        "mean_held_out": 3.4477,
+        "gap": 0.0527,
+        "relative_gap_pct": 1.53,
+        "auc": 0.536,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": 0.0056,
+      "relative_gap_pct": 0.17,
+      "auc": 0.506,
+      "p_one_sided": 0.40316,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
+  "afriquegemma-4b": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": 1.374,
+        "mean_held_out": 1.3133,
+        "gap": -0.0607,
+        "relative_gap_pct": -4.62,
+        "auc": 0.43,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": 1.5384,
+        "mean_held_out": 1.6521,
+        "gap": 0.1136,
+        "relative_gap_pct": 6.88,
+        "auc": 0.572,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": 1.567,
+        "mean_held_out": 1.643,
+        "gap": 0.076,
+        "relative_gap_pct": 4.62,
+        "auc": 0.602,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": 1.6482,
+        "mean_held_out": 1.782,
+        "gap": 0.1338,
+        "relative_gap_pct": 7.51,
+        "auc": 0.637,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": 1.1048,
+        "mean_held_out": 1.4774,
+        "gap": 0.3726,
+        "relative_gap_pct": 25.22,
+        "auc": 0.873,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": 1.6757,
+        "mean_held_out": 2.2447,
+        "gap": 0.5691,
+        "relative_gap_pct": 25.35,
+        "auc": 0.967,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": 1.7515,
+        "mean_held_out": 1.7876,
+        "gap": 0.036,
+        "relative_gap_pct": 2.02,
+        "auc": 0.528,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": 1.2674,
+        "mean_held_out": 1.4543,
+        "gap": 0.1868,
+        "relative_gap_pct": 12.85,
+        "auc": 0.687,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": 1.6364,
+        "mean_held_out": 1.6005,
+        "gap": -0.0359,
+        "relative_gap_pct": -2.24,
+        "auc": 0.484,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": 1.5159,
+        "mean_held_out": 1.7693,
+        "gap": 0.2534,
+        "relative_gap_pct": 14.32,
+        "auc": 0.718,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": 0.1226,
+      "relative_gap_pct": 7.48,
+      "auc": 0.61,
+      "p_one_sided": 0.0001,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
+  "afriquellama-8b": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": 0.3874,
+        "mean_held_out": 0.3891,
+        "gap": 0.0017,
+        "relative_gap_pct": 0.44,
+        "auc": 0.506,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": 1.2651,
+        "mean_held_out": 1.4572,
+        "gap": 0.1922,
+        "relative_gap_pct": 13.19,
+        "auc": 0.638,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": 1.2759,
+        "mean_held_out": 1.4577,
+        "gap": 0.1818,
+        "relative_gap_pct": 12.47,
+        "auc": 0.73,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": 1.3692,
+        "mean_held_out": 1.6051,
+        "gap": 0.2359,
+        "relative_gap_pct": 14.69,
+        "auc": 0.741,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": 0.7715,
+        "mean_held_out": 1.3525,
+        "gap": 0.581,
+        "relative_gap_pct": 42.96,
+        "auc": 0.945,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": 1.421,
+        "mean_held_out": 2.0021,
+        "gap": 0.5811,
+        "relative_gap_pct": 29.02,
+        "auc": 0.987,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": 1.4597,
+        "mean_held_out": 1.504,
+        "gap": 0.0443,
+        "relative_gap_pct": 2.94,
+        "auc": 0.553,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": 0.4019,
+        "mean_held_out": 0.4989,
+        "gap": 0.097,
+        "relative_gap_pct": 19.44,
+        "auc": 0.726,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": 1.318,
+        "mean_held_out": 1.4168,
+        "gap": 0.0988,
+        "relative_gap_pct": 6.97,
+        "auc": 0.63,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": 1.2067,
+        "mean_held_out": 1.4792,
+        "gap": 0.2725,
+        "relative_gap_pct": 18.42,
+        "auc": 0.752,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": 0.1743,
+      "relative_gap_pct": 13.83,
+      "auc": 0.674,
+      "p_one_sided": 0.0001,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
   "afrique_minus_qwen_base": {
     "per_language": {
       "amh": {
@@ -890,6 +1786,342 @@
       "gap": 0.1284,
       "relative_gap_pct": null,
       "auc": 0.637,
+      "p_one_sided": 0.0001,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
+  "afrique-9b_minus_qwen-9b_base": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": -0.4401,
+        "mean_held_out": -0.4442,
+        "gap": -0.0041,
+        "relative_gap_pct": null,
+        "auc": 0.489,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": -1.3276,
+        "mean_held_out": -1.2076,
+        "gap": 0.12,
+        "relative_gap_pct": null,
+        "auc": 0.621,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": -1.0479,
+        "mean_held_out": -0.7037,
+        "gap": 0.3441,
+        "relative_gap_pct": null,
+        "auc": 0.911,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": -1.8105,
+        "mean_held_out": -1.4372,
+        "gap": 0.3732,
+        "relative_gap_pct": null,
+        "auc": 0.845,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": -1.8424,
+        "mean_held_out": -1.3754,
+        "gap": 0.467,
+        "relative_gap_pct": null,
+        "auc": 0.859,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": -0.6654,
+        "mean_held_out": -0.7616,
+        "gap": -0.0962,
+        "relative_gap_pct": null,
+        "auc": 0.22,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": -0.8325,
+        "mean_held_out": -0.8063,
+        "gap": 0.0263,
+        "relative_gap_pct": null,
+        "auc": 0.529,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": -0.532,
+        "mean_held_out": -0.4508,
+        "gap": 0.0812,
+        "relative_gap_pct": null,
+        "auc": 0.682,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": -1.5644,
+        "mean_held_out": -1.3464,
+        "gap": 0.218,
+        "relative_gap_pct": null,
+        "auc": 0.705,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": -1.3117,
+        "mean_held_out": -1.1076,
+        "gap": 0.2041,
+        "relative_gap_pct": null,
+        "auc": 0.73,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": 0.1687,
+      "relative_gap_pct": null,
+      "auc": 0.677,
+      "p_one_sided": 0.0001,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
+  "afriqueqwen3-4b_minus_qwen3-4b_base": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": -0.9942,
+        "mean_held_out": -1.0213,
+        "gap": -0.0271,
+        "relative_gap_pct": null,
+        "auc": 0.43,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": -3.2459,
+        "mean_held_out": -3.0811,
+        "gap": 0.1648,
+        "relative_gap_pct": null,
+        "auc": 0.601,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": -2.0726,
+        "mean_held_out": -1.9369,
+        "gap": 0.1357,
+        "relative_gap_pct": null,
+        "auc": 0.64,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": -2.5644,
+        "mean_held_out": -2.4587,
+        "gap": 0.1057,
+        "relative_gap_pct": null,
+        "auc": 0.595,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": -3.2616,
+        "mean_held_out": -3.1761,
+        "gap": 0.0855,
+        "relative_gap_pct": null,
+        "auc": 0.612,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": -2.7327,
+        "mean_held_out": -2.736,
+        "gap": -0.0034,
+        "relative_gap_pct": null,
+        "auc": 0.48,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": -1.6825,
+        "mean_held_out": -1.6603,
+        "gap": 0.0222,
+        "relative_gap_pct": null,
+        "auc": 0.545,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": -1.325,
+        "mean_held_out": -1.2427,
+        "gap": 0.0824,
+        "relative_gap_pct": null,
+        "auc": 0.667,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": -2.685,
+        "mean_held_out": -2.7092,
+        "gap": -0.0243,
+        "relative_gap_pct": null,
+        "auc": 0.447,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": -2.2133,
+        "mean_held_out": -2.1028,
+        "gap": 0.1105,
+        "relative_gap_pct": null,
+        "auc": 0.607,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": 0.0842,
+      "relative_gap_pct": null,
+      "auc": 0.58,
+      "p_one_sided": 0.0001,
+      "seen": 1436,
+      "held_out": 265
+    }
+  },
+  "afriqueqwen3-8b_minus_qwen3-8b_base": {
+    "per_language": {
+      "amh": {
+        "seen": 150,
+        "held_out": 30,
+        "mean_seen": -0.8027,
+        "mean_held_out": -0.8043,
+        "gap": -0.0016,
+        "relative_gap_pct": null,
+        "auc": 0.482,
+        "reported": true
+      },
+      "hau": {
+        "seen": 150,
+        "held_out": 49,
+        "mean_seen": -2.7499,
+        "mean_held_out": -2.6394,
+        "gap": 0.1106,
+        "relative_gap_pct": null,
+        "auc": 0.576,
+        "reported": true
+      },
+      "ibo": {
+        "seen": 150,
+        "held_out": 20,
+        "mean_seen": -1.8733,
+        "mean_held_out": -1.7025,
+        "gap": 0.1708,
+        "relative_gap_pct": null,
+        "auc": 0.671,
+        "reported": true
+      },
+      "orm": {
+        "seen": 150,
+        "held_out": 34,
+        "mean_seen": -2.2828,
+        "mean_held_out": -2.1533,
+        "gap": 0.1295,
+        "relative_gap_pct": null,
+        "auc": 0.627,
+        "reported": true
+      },
+      "sna": {
+        "seen": 150,
+        "held_out": 15,
+        "mean_seen": -2.8777,
+        "mean_held_out": -2.6959,
+        "gap": 0.1818,
+        "relative_gap_pct": null,
+        "auc": 0.734,
+        "reported": true
+      },
+      "som": {
+        "seen": 150,
+        "held_out": 1,
+        "mean_seen": -2.4253,
+        "mean_held_out": -2.3838,
+        "gap": 0.0415,
+        "relative_gap_pct": null,
+        "auc": 0.533,
+        "reported": false
+      },
+      "swa": {
+        "seen": 150,
+        "held_out": 44,
+        "mean_seen": -1.3912,
+        "mean_held_out": -1.3704,
+        "gap": 0.0208,
+        "relative_gap_pct": null,
+        "auc": 0.527,
+        "reported": true
+      },
+      "tir": {
+        "seen": 150,
+        "held_out": 28,
+        "mean_seen": -1.13,
+        "mean_held_out": -1.0589,
+        "gap": 0.0711,
+        "relative_gap_pct": null,
+        "auc": 0.656,
+        "reported": true
+      },
+      "xho": {
+        "seen": 86,
+        "held_out": 5,
+        "mean_seen": -2.4688,
+        "mean_held_out": -2.4574,
+        "gap": 0.0114,
+        "relative_gap_pct": null,
+        "auc": 0.505,
+        "reported": false
+      },
+      "yor": {
+        "seen": 150,
+        "held_out": 39,
+        "mean_seen": -2.0359,
+        "mean_held_out": -1.9092,
+        "gap": 0.1267,
+        "relative_gap_pct": null,
+        "auc": 0.633,
+        "reported": true
+      }
+    },
+    "pooled": {
+      "gap": 0.09,
+      "relative_gap_pct": null,
+      "auc": 0.595,
       "p_one_sided": 0.0001,
       "seen": 1436,
       "held_out": 265

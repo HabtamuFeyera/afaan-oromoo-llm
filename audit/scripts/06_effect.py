@@ -86,14 +86,19 @@ def analyse(values):
 def main():
     out = {}
     models = {m: load(m) for m in ("afriteva-base", "afriteva-large", "afrique", "qwen-base",
-                                    "afrique-4b", "qwen-4b-base")}
+                                    "afrique-4b", "qwen-4b-base", "afrique-9b", "qwen-9b-base",
+                                    "afriqueqwen3-4b", "qwen3-4b-base", "afriqueqwen3-8b", "qwen3-8b-base",
+                                    "afriquegemma-4b", "afriquellama-8b")}
     for name, rows in models.items():
         if rows:
             out[name] = dict(zip(("per_language", "pooled"),
                                  analyse([(r["lang"], r["group"], r["loss"]) for r in rows.values()])))
     for tuned, base, label in (("afrique", "qwen-base", "afrique_minus_qwen_base"),
-                               ("afrique-4b", "qwen-4b-base", "afrique-4b_minus_qwen-4b_base")):
-        if models[tuned] and models[base]:
+                               ("afrique-4b", "qwen-4b-base", "afrique-4b_minus_qwen-4b_base"),
+                               ("afrique-9b", "qwen-9b-base", "afrique-9b_minus_qwen-9b_base"),
+                               ("afriqueqwen3-4b", "qwen3-4b-base", "afriqueqwen3-4b_minus_qwen3-4b_base"),
+                               ("afriqueqwen3-8b", "qwen3-8b-base", "afriqueqwen3-8b_minus_qwen3-8b_base")):
+        if models.get(tuned) and models.get(base):
             a, b = models[tuned], models[base]
             out[label] = dict(zip(("per_language", "pooled"), analyse(
                 [(r["lang"], r["group"], r["loss"] - b[k]["loss"]) for k, r in a.items() if k in b])))

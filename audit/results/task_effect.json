@@ -1,0 +1,2734 @@
+{
+  "afrique": {
+    "chrf": {
+      "pooled": {
+        "gap": 1.6982,
+        "relative_gap_pct": null,
+        "auc": 0.53,
+        "p_one_sided": 0.06199,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 24.055,
+      "mean_held_out": 22.851,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -15.1051,
+          "mean_held_out": -12.6208,
+          "gap": 2.4843,
+          "relative_gap_pct": null,
+          "auc": 0.493,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -35.1523,
+          "mean_held_out": -33.5869,
+          "gap": 1.5654,
+          "relative_gap_pct": null,
+          "auc": 0.524,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": -18.504,
+          "mean_held_out": -18.0515,
+          "gap": 0.4524,
+          "relative_gap_pct": null,
+          "auc": 0.545,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -36.8417,
+          "mean_held_out": -32.4507,
+          "gap": 4.391,
+          "relative_gap_pct": null,
+          "auc": 0.582,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -29.1188,
+          "mean_held_out": -18.6861,
+          "gap": 10.4327,
+          "relative_gap_pct": null,
+          "auc": 0.677,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -33.0759,
+          "mean_held_out": -25.999,
+          "gap": 7.0769,
+          "relative_gap_pct": null,
+          "auc": 0.717,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -25.0618,
+          "mean_held_out": -25.0807,
+          "gap": -0.0189,
+          "relative_gap_pct": null,
+          "auc": 0.493,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -16.5054,
+          "mean_held_out": -15.9569,
+          "gap": 0.5485,
+          "relative_gap_pct": null,
+          "auc": 0.486,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -15.9861,
+          "mean_held_out": -15.5532,
+          "gap": 0.4329,
+          "relative_gap_pct": null,
+          "auc": 0.48,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -15.1945,
+          "mean_held_out": -16.2151,
+          "gap": -1.0206,
+          "relative_gap_pct": null,
+          "auc": 0.532,
+          "reported": true
+        }
+      }
+    },
+    "rougeL": {
+      "pooled": {
+        "gap": 1.2598,
+        "relative_gap_pct": null,
+        "auc": 0.518,
+        "p_one_sided": 0.12959,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 13.256,
+      "mean_held_out": 12.658,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -11.3209,
+          "mean_held_out": -5.0657,
+          "gap": 6.2552,
+          "relative_gap_pct": null,
+          "auc": 0.563,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -19.5249,
+          "mean_held_out": -18.6738,
+          "gap": 0.8511,
+          "relative_gap_pct": null,
+          "auc": 0.511,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": -9.6373,
+          "mean_held_out": -9.2335,
+          "gap": 0.4038,
+          "relative_gap_pct": null,
+          "auc": 0.431,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -17.6053,
+          "mean_held_out": -14.6023,
+          "gap": 3.003,
+          "relative_gap_pct": null,
+          "auc": 0.547,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -12.5713,
+          "mean_held_out": -3.3827,
+          "gap": 9.1886,
+          "relative_gap_pct": null,
+          "auc": 0.693,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -18.4835,
+          "mean_held_out": -16.216,
+          "gap": 2.2675,
+          "relative_gap_pct": null,
+          "auc": 0.492,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -12.4525,
+          "mean_held_out": -11.1911,
+          "gap": 1.2614,
+          "relative_gap_pct": null,
+          "auc": 0.53,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -17.0599,
+          "mean_held_out": -17.832,
+          "gap": -0.7721,
+          "relative_gap_pct": null,
+          "auc": 0.49,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -5.1204,
+          "mean_held_out": -3.077,
+          "gap": 2.0434,
+          "relative_gap_pct": null,
+          "auc": 0.532,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -8.7798,
+          "mean_held_out": -13.6485,
+          "gap": -4.8687,
+          "relative_gap_pct": null,
+          "auc": 0.446,
+          "reported": true
+        }
+      }
+    },
+    "exact": {
+      "pooled": {
+        "gap": 0.0031,
+        "relative_gap_pct": null,
+        "auc": 0.502,
+        "p_one_sided": 0.54905,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 0.002,
+      "mean_held_out": 0.0,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -0.0167,
+          "mean_held_out": 0.0,
+          "gap": 0.0167,
+          "relative_gap_pct": null,
+          "auc": 0.508,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        }
+      }
+    },
+    "head_nll": {
+      "pooled": {
+        "gap": 0.0019,
+        "relative_gap_pct": 0.13,
+        "auc": 0.51,
+        "p_one_sided": 0.48425,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 1.524,
+      "mean_held_out": 1.465,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 0.6639,
+          "mean_held_out": 0.6665,
+          "gap": 0.0025,
+          "relative_gap_pct": 0.38,
+          "auc": 0.536,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": 1.5399,
+          "mean_held_out": 1.609,
+          "gap": 0.0691,
+          "relative_gap_pct": 4.29,
+          "auc": 0.515,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 1.982,
+          "mean_held_out": 1.6089,
+          "gap": -0.373,
+          "relative_gap_pct": -23.19,
+          "auc": 0.333,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 1.6186,
+          "mean_held_out": 1.4626,
+          "gap": -0.156,
+          "relative_gap_pct": -10.66,
+          "auc": 0.406,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 1.8829,
+          "mean_held_out": 1.8604,
+          "gap": -0.0225,
+          "relative_gap_pct": -1.21,
+          "auc": 0.553,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 1.6744,
+          "mean_held_out": 2.5876,
+          "gap": 0.9132,
+          "relative_gap_pct": 35.29,
+          "auc": 0.967,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 1.7163,
+          "mean_held_out": 1.8201,
+          "gap": 0.1038,
+          "relative_gap_pct": 5.7,
+          "auc": 0.554,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 0.6334,
+          "mean_held_out": 0.6598,
+          "gap": 0.0263,
+          "relative_gap_pct": 3.99,
+          "auc": 0.531,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 1.858,
+          "mean_held_out": 1.6617,
+          "gap": -0.1963,
+          "relative_gap_pct": -11.81,
+          "auc": 0.42,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 1.6752,
+          "mean_held_out": 1.8008,
+          "gap": 0.1256,
+          "relative_gap_pct": 6.97,
+          "auc": 0.587,
+          "reported": true
+        }
+      }
+    }
+  },
+  "qwen-base": {
+    "chrf": {
+      "pooled": {
+        "gap": 0.1873,
+        "relative_gap_pct": null,
+        "auc": 0.507,
+        "p_one_sided": 0.41416,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 20.178,
+      "mean_held_out": 19.377,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -4.9577,
+          "mean_held_out": -4.9712,
+          "gap": -0.0135,
+          "relative_gap_pct": null,
+          "auc": 0.503,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -22.3733,
+          "mean_held_out": -21.3957,
+          "gap": 0.9776,
+          "relative_gap_pct": null,
+          "auc": 0.567,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": -19.3691,
+          "mean_held_out": -22.4828,
+          "gap": -3.1136,
+          "relative_gap_pct": null,
+          "auc": 0.424,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -32.4822,
+          "mean_held_out": -26.741,
+          "gap": 5.7412,
+          "relative_gap_pct": null,
+          "auc": 0.592,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -27.3,
+          "mean_held_out": -34.3509,
+          "gap": -7.051,
+          "relative_gap_pct": null,
+          "auc": 0.344,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -33.3253,
+          "mean_held_out": -22.752,
+          "gap": 10.5733,
+          "relative_gap_pct": null,
+          "auc": 0.817,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -22.2718,
+          "mean_held_out": -24.0321,
+          "gap": -1.7603,
+          "relative_gap_pct": null,
+          "auc": 0.455,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -13.6007,
+          "mean_held_out": -15.6795,
+          "gap": -2.0788,
+          "relative_gap_pct": null,
+          "auc": 0.463,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -10.9991,
+          "mean_held_out": -10.9786,
+          "gap": 0.0205,
+          "relative_gap_pct": null,
+          "auc": 0.48,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -15.1053,
+          "mean_held_out": -12.5422,
+          "gap": 2.5631,
+          "relative_gap_pct": null,
+          "auc": 0.55,
+          "reported": true
+        }
+      }
+    },
+    "rougeL": {
+      "pooled": {
+        "gap": -0.7239,
+        "relative_gap_pct": null,
+        "auc": 0.487,
+        "p_one_sided": 0.79472,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 8.539,
+      "mean_held_out": 8.922,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -7.5398,
+          "mean_held_out": -7.339,
+          "gap": 0.2008,
+          "relative_gap_pct": null,
+          "auc": 0.523,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": -12.9372,
+          "mean_held_out": -15.4887,
+          "gap": -2.5515,
+          "relative_gap_pct": null,
+          "auc": 0.447,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -11.0946,
+          "mean_held_out": -9.5352,
+          "gap": 1.5594,
+          "relative_gap_pct": null,
+          "auc": 0.512,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -8.9384,
+          "mean_held_out": -12.0776,
+          "gap": -3.1392,
+          "relative_gap_pct": null,
+          "auc": 0.402,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -16.2332,
+          "mean_held_out": -9.091,
+          "gap": 7.1422,
+          "relative_gap_pct": null,
+          "auc": 0.742,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -8.8401,
+          "mean_held_out": -11.2267,
+          "gap": -2.3866,
+          "relative_gap_pct": null,
+          "auc": 0.476,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -12.4012,
+          "mean_held_out": -14.3775,
+          "gap": -1.9764,
+          "relative_gap_pct": null,
+          "auc": 0.492,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -0.2381,
+          "mean_held_out": 0.0,
+          "gap": 0.2381,
+          "relative_gap_pct": null,
+          "auc": 0.508,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -7.164,
+          "mean_held_out": -7.281,
+          "gap": -0.117,
+          "relative_gap_pct": null,
+          "auc": 0.463,
+          "reported": true
+        }
+      }
+    },
+    "exact": {
+      "pooled": {
+        "gap": 0.0,
+        "relative_gap_pct": null,
+        "auc": 0.5,
+        "p_one_sided": 1.0,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 0.0,
+      "mean_held_out": 0.0,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        }
+      }
+    },
+    "head_nll": {
+      "pooled": {
+        "gap": 0.0345,
+        "relative_gap_pct": 1.28,
+        "auc": 0.535,
+        "p_one_sided": 0.30487,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 2.728,
+      "mean_held_out": 2.69,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 1.1678,
+          "mean_held_out": 1.2695,
+          "gap": 0.1016,
+          "relative_gap_pct": 8.01,
+          "auc": 0.588,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": 2.9373,
+          "mean_held_out": 2.9133,
+          "gap": -0.024,
+          "relative_gap_pct": -0.82,
+          "auc": 0.5,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 2.9172,
+          "mean_held_out": 2.5509,
+          "gap": -0.3663,
+          "relative_gap_pct": -14.36,
+          "auc": 0.393,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 3.0551,
+          "mean_held_out": 2.8865,
+          "gap": -0.1685,
+          "relative_gap_pct": -5.84,
+          "auc": 0.463,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 3.7022,
+          "mean_held_out": 3.839,
+          "gap": 0.1368,
+          "relative_gap_pct": 3.56,
+          "auc": 0.563,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 2.8606,
+          "mean_held_out": 4.4471,
+          "gap": 1.5865,
+          "relative_gap_pct": 35.67,
+          "auc": 0.983,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 3.0636,
+          "mean_held_out": 3.3504,
+          "gap": 0.2868,
+          "relative_gap_pct": 8.56,
+          "auc": 0.605,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 1.2051,
+          "mean_held_out": 1.285,
+          "gap": 0.08,
+          "relative_gap_pct": 6.22,
+          "auc": 0.562,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 3.317,
+          "mean_held_out": 3.0427,
+          "gap": -0.2743,
+          "relative_gap_pct": -9.02,
+          "auc": 0.393,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 3.0543,
+          "mean_held_out": 3.1361,
+          "gap": 0.0818,
+          "relative_gap_pct": 2.61,
+          "auc": 0.574,
+          "reported": true
+        }
+      }
+    }
+  },
+  "afrique-4b": {
+    "chrf": {
+      "pooled": {
+        "gap": 0.4055,
+        "relative_gap_pct": null,
+        "auc": 0.49,
+        "p_one_sided": 0.35946,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 26.033,
+      "mean_held_out": 26.966,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -24.868,
+          "mean_held_out": -27.332,
+          "gap": -2.464,
+          "relative_gap_pct": null,
+          "auc": 0.46,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -43.7127,
+          "mean_held_out": -41.5857,
+          "gap": 2.127,
+          "relative_gap_pct": null,
+          "auc": 0.539,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": -20.8857,
+          "mean_held_out": -22.0553,
+          "gap": -1.1696,
+          "relative_gap_pct": null,
+          "auc": 0.464,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -23.7262,
+          "mean_held_out": -24.2216,
+          "gap": -0.4953,
+          "relative_gap_pct": null,
+          "auc": 0.464,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -25.7527,
+          "mean_held_out": -24.3061,
+          "gap": 1.4467,
+          "relative_gap_pct": null,
+          "auc": 0.513,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -33.4536,
+          "mean_held_out": -25.858,
+          "gap": 7.5956,
+          "relative_gap_pct": null,
+          "auc": 0.717,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -33.0349,
+          "mean_held_out": -32.8931,
+          "gap": 0.1418,
+          "relative_gap_pct": null,
+          "auc": 0.511,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -24.7637,
+          "mean_held_out": -21.7512,
+          "gap": 3.0125,
+          "relative_gap_pct": null,
+          "auc": 0.546,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -17.6748,
+          "mean_held_out": -15.9912,
+          "gap": 1.6836,
+          "relative_gap_pct": null,
+          "auc": 0.557,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -12.4597,
+          "mean_held_out": -12.7396,
+          "gap": -0.28,
+          "relative_gap_pct": null,
+          "auc": 0.403,
+          "reported": true
+        }
+      }
+    },
+    "rougeL": {
+      "pooled": {
+        "gap": 0.1747,
+        "relative_gap_pct": null,
+        "auc": 0.512,
+        "p_one_sided": 0.44666,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 16.736,
+      "mean_held_out": 17.864,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -23.8854,
+          "mean_held_out": -26.3377,
+          "gap": -2.4522,
+          "relative_gap_pct": null,
+          "auc": 0.479,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -29.7242,
+          "mean_held_out": -28.5378,
+          "gap": 1.1864,
+          "relative_gap_pct": null,
+          "auc": 0.546,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": -13.7335,
+          "mean_held_out": -15.0978,
+          "gap": -1.3643,
+          "relative_gap_pct": null,
+          "auc": 0.463,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -5.0146,
+          "mean_held_out": -6.926,
+          "gap": -1.9114,
+          "relative_gap_pct": null,
+          "auc": 0.49,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -15.9426,
+          "mean_held_out": -11.8344,
+          "gap": 4.1082,
+          "relative_gap_pct": null,
+          "auc": 0.566,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -21.2494,
+          "mean_held_out": -16.216,
+          "gap": 5.0334,
+          "relative_gap_pct": null,
+          "auc": 0.55,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -18.791,
+          "mean_held_out": -20.3916,
+          "gap": -1.6007,
+          "relative_gap_pct": null,
+          "auc": 0.496,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -27.5607,
+          "mean_held_out": -21.3265,
+          "gap": 6.2342,
+          "relative_gap_pct": null,
+          "auc": 0.607,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -4.2301,
+          "mean_held_out": -4.4444,
+          "gap": -0.2143,
+          "relative_gap_pct": null,
+          "auc": 0.498,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -7.2282,
+          "mean_held_out": -7.631,
+          "gap": -0.4028,
+          "relative_gap_pct": null,
+          "auc": 0.47,
+          "reported": true
+        }
+      }
+    },
+    "exact": {
+      "pooled": {
+        "gap": 0.0031,
+        "relative_gap_pct": null,
+        "auc": 0.502,
+        "p_one_sided": 0.54905,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 0.002,
+      "mean_held_out": 0.0,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -0.0167,
+          "mean_held_out": 0.0,
+          "gap": 0.0167,
+          "relative_gap_pct": null,
+          "auc": 0.508,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        }
+      }
+    },
+    "head_nll": {
+      "pooled": {
+        "gap": 0.0467,
+        "relative_gap_pct": 4.05,
+        "auc": 0.523,
+        "p_one_sided": 0.09019,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 1.166,
+      "mean_held_out": 1.153,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 0.4696,
+          "mean_held_out": 0.4642,
+          "gap": -0.0054,
+          "relative_gap_pct": -1.16,
+          "auc": 0.531,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": 1.1257,
+          "mean_held_out": 1.215,
+          "gap": 0.0893,
+          "relative_gap_pct": 7.35,
+          "auc": 0.52,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 1.57,
+          "mean_held_out": 1.2638,
+          "gap": -0.3062,
+          "relative_gap_pct": -24.23,
+          "auc": 0.346,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 1.2538,
+          "mean_held_out": 1.1851,
+          "gap": -0.0687,
+          "relative_gap_pct": -5.8,
+          "auc": 0.436,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 1.366,
+          "mean_held_out": 1.5249,
+          "gap": 0.1589,
+          "relative_gap_pct": 10.42,
+          "auc": 0.626,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 1.3055,
+          "mean_held_out": 2.3726,
+          "gap": 1.0671,
+          "relative_gap_pct": 44.98,
+          "auc": 1.0,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 1.3107,
+          "mean_held_out": 1.4171,
+          "gap": 0.1064,
+          "relative_gap_pct": 7.51,
+          "auc": 0.539,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 0.467,
+          "mean_held_out": 0.5232,
+          "gap": 0.0562,
+          "relative_gap_pct": 10.74,
+          "auc": 0.558,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 1.5185,
+          "mean_held_out": 1.4167,
+          "gap": -0.1018,
+          "relative_gap_pct": -7.19,
+          "auc": 0.423,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 1.2746,
+          "mean_held_out": 1.4651,
+          "gap": 0.1904,
+          "relative_gap_pct": 13.0,
+          "auc": 0.606,
+          "reported": true
+        }
+      }
+    }
+  },
+  "qwen-4b-base": {
+    "chrf": {
+      "pooled": {
+        "gap": 2.1331,
+        "relative_gap_pct": null,
+        "auc": 0.551,
+        "p_one_sided": 0.0274,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 27.581,
+      "mean_held_out": 26.454,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -22.009,
+          "mean_held_out": -23.0791,
+          "gap": -1.0701,
+          "relative_gap_pct": null,
+          "auc": 0.484,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -39.4064,
+          "mean_held_out": -33.5189,
+          "gap": 5.8875,
+          "relative_gap_pct": null,
+          "auc": 0.599,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": -25.7222,
+          "mean_held_out": -25.5587,
+          "gap": 0.1636,
+          "relative_gap_pct": null,
+          "auc": 0.497,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -32.8026,
+          "mean_held_out": -32.3269,
+          "gap": 0.4758,
+          "relative_gap_pct": null,
+          "auc": 0.507,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -27.7447,
+          "mean_held_out": -24.5841,
+          "gap": 3.1606,
+          "relative_gap_pct": null,
+          "auc": 0.566,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -32.9256,
+          "mean_held_out": -21.985,
+          "gap": 10.9406,
+          "relative_gap_pct": null,
+          "auc": 0.717,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -31.2001,
+          "mean_held_out": -29.9745,
+          "gap": 1.2256,
+          "relative_gap_pct": null,
+          "auc": 0.547,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -24.0633,
+          "mean_held_out": -18.0502,
+          "gap": 6.013,
+          "relative_gap_pct": null,
+          "auc": 0.643,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -20.5486,
+          "mean_held_out": -16.2162,
+          "gap": 4.3324,
+          "relative_gap_pct": null,
+          "auc": 0.6,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -19.3923,
+          "mean_held_out": -19.7218,
+          "gap": -0.3295,
+          "relative_gap_pct": null,
+          "auc": 0.535,
+          "reported": true
+        }
+      }
+    },
+    "rougeL": {
+      "pooled": {
+        "gap": 1.2441,
+        "relative_gap_pct": null,
+        "auc": 0.539,
+        "p_one_sided": 0.16788,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 18.702,
+      "mean_held_out": 19.383,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -18.4964,
+          "mean_held_out": -24.577,
+          "gap": -6.0806,
+          "relative_gap_pct": null,
+          "auc": 0.413,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -28.9886,
+          "mean_held_out": -25.483,
+          "gap": 3.5055,
+          "relative_gap_pct": null,
+          "auc": 0.549,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": -18.7158,
+          "mean_held_out": -18.3629,
+          "gap": 0.3529,
+          "relative_gap_pct": null,
+          "auc": 0.52,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -16.8845,
+          "mean_held_out": -16.9334,
+          "gap": -0.049,
+          "relative_gap_pct": null,
+          "auc": 0.495,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -15.0971,
+          "mean_held_out": -11.3894,
+          "gap": 3.7077,
+          "relative_gap_pct": null,
+          "auc": 0.547,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -19.8332,
+          "mean_held_out": -8.333,
+          "gap": 11.5002,
+          "relative_gap_pct": null,
+          "auc": 0.825,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -21.2259,
+          "mean_held_out": -18.7895,
+          "gap": 2.4364,
+          "relative_gap_pct": null,
+          "auc": 0.578,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -28.8024,
+          "mean_held_out": -23.3152,
+          "gap": 5.4871,
+          "relative_gap_pct": null,
+          "auc": 0.587,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -5.4224,
+          "mean_held_out": -10.0,
+          "gap": -4.5776,
+          "relative_gap_pct": null,
+          "auc": 0.417,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -13.5563,
+          "mean_held_out": -12.7907,
+          "gap": 0.7656,
+          "relative_gap_pct": null,
+          "auc": 0.596,
+          "reported": true
+        }
+      }
+    },
+    "exact": {
+      "pooled": {
+        "gap": 0.0,
+        "relative_gap_pct": null,
+        "auc": 0.5,
+        "p_one_sided": 1.0,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 0.0,
+      "mean_held_out": 0.0,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        }
+      }
+    },
+    "head_nll": {
+      "pooled": {
+        "gap": 0.0192,
+        "relative_gap_pct": 0.98,
+        "auc": 0.522,
+        "p_one_sided": 0.36676,
+        "seen": 600,
+        "held_out": 265
+      },
+      "mean_seen": 2.009,
+      "mean_held_out": 1.967,
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 0.8742,
+          "mean_held_out": 0.8918,
+          "gap": 0.0175,
+          "relative_gap_pct": 1.97,
+          "auc": 0.546,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": 2.1507,
+          "mean_held_out": 2.1225,
+          "gap": -0.0282,
+          "relative_gap_pct": -1.33,
+          "auc": 0.488,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 2.3219,
+          "mean_held_out": 1.8711,
+          "gap": -0.4509,
+          "relative_gap_pct": -24.1,
+          "auc": 0.344,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 2.2746,
+          "mean_held_out": 2.1019,
+          "gap": -0.1727,
+          "relative_gap_pct": -8.21,
+          "auc": 0.439,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 2.7862,
+          "mean_held_out": 2.8979,
+          "gap": 0.1117,
+          "relative_gap_pct": 3.85,
+          "auc": 0.538,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 1.9919,
+          "mean_held_out": 3.3407,
+          "gap": 1.3488,
+          "relative_gap_pct": 40.37,
+          "auc": 0.983,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 2.1537,
+          "mean_held_out": 2.3571,
+          "gap": 0.2034,
+          "relative_gap_pct": 8.63,
+          "auc": 0.585,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 0.8923,
+          "mean_held_out": 0.9612,
+          "gap": 0.0689,
+          "relative_gap_pct": 7.17,
+          "auc": 0.554,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 2.4689,
+          "mean_held_out": 2.2744,
+          "gap": -0.1945,
+          "relative_gap_pct": -8.55,
+          "auc": 0.427,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 2.1777,
+          "mean_held_out": 2.3804,
+          "gap": 0.2026,
+          "relative_gap_pct": 8.51,
+          "auc": 0.61,
+          "reported": true
+        }
+      }
+    }
+  },
+  "afrique_minus_qwen-base": {
+    "chrf": {
+      "pooled": {
+        "gap": 1.5109,
+        "relative_gap_pct": null,
+        "auc": 0.522,
+        "p_one_sided": 0.10239,
+        "seen": 600,
+        "held_out": 265
+      },
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -10.1474,
+          "mean_held_out": -7.6496,
+          "gap": 2.4977,
+          "relative_gap_pct": null,
+          "auc": 0.503,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -12.779,
+          "mean_held_out": -12.1912,
+          "gap": 0.5878,
+          "relative_gap_pct": null,
+          "auc": 0.498,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 0.8652,
+          "mean_held_out": 4.4312,
+          "gap": 3.566,
+          "relative_gap_pct": 80.48,
+          "auc": 0.596,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -4.3595,
+          "mean_held_out": -5.7097,
+          "gap": -1.3502,
+          "relative_gap_pct": null,
+          "auc": 0.458,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -1.8188,
+          "mean_held_out": 15.6649,
+          "gap": 17.4837,
+          "relative_gap_pct": 111.61,
+          "auc": 0.745,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 0.2494,
+          "mean_held_out": -3.247,
+          "gap": -3.4964,
+          "relative_gap_pct": null,
+          "auc": 0.283,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -2.79,
+          "mean_held_out": -1.0486,
+          "gap": 1.7414,
+          "relative_gap_pct": null,
+          "auc": 0.536,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -2.9046,
+          "mean_held_out": -0.2774,
+          "gap": 2.6273,
+          "relative_gap_pct": null,
+          "auc": 0.544,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -4.987,
+          "mean_held_out": -4.5746,
+          "gap": 0.4124,
+          "relative_gap_pct": null,
+          "auc": 0.435,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -0.0893,
+          "mean_held_out": -3.673,
+          "gap": -3.5837,
+          "relative_gap_pct": null,
+          "auc": 0.486,
+          "reported": true
+        }
+      }
+    },
+    "rougeL": {
+      "pooled": {
+        "gap": 1.9838,
+        "relative_gap_pct": null,
+        "auc": 0.536,
+        "p_one_sided": 0.0483,
+        "seen": 600,
+        "held_out": 265
+      },
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -11.3209,
+          "mean_held_out": -5.0657,
+          "gap": 6.2552,
+          "relative_gap_pct": null,
+          "auc": 0.563,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -11.9851,
+          "mean_held_out": -11.3348,
+          "gap": 0.6503,
+          "relative_gap_pct": null,
+          "auc": 0.507,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 3.2999,
+          "mean_held_out": 6.2553,
+          "gap": 2.9554,
+          "relative_gap_pct": 47.25,
+          "auc": 0.596,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -6.5107,
+          "mean_held_out": -5.0671,
+          "gap": 1.4436,
+          "relative_gap_pct": null,
+          "auc": 0.537,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -3.633,
+          "mean_held_out": 8.6949,
+          "gap": 12.3279,
+          "relative_gap_pct": 141.78,
+          "auc": 0.743,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -2.2503,
+          "mean_held_out": -7.125,
+          "gap": -4.8747,
+          "relative_gap_pct": null,
+          "auc": 0.217,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -3.6124,
+          "mean_held_out": 0.0356,
+          "gap": 3.648,
+          "relative_gap_pct": 10249.83,
+          "auc": 0.546,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -4.6587,
+          "mean_held_out": -3.4545,
+          "gap": 1.2043,
+          "relative_gap_pct": null,
+          "auc": 0.486,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -4.8824,
+          "mean_held_out": -3.077,
+          "gap": 1.8054,
+          "relative_gap_pct": null,
+          "auc": 0.525,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -1.6158,
+          "mean_held_out": -6.3675,
+          "gap": -4.7517,
+          "relative_gap_pct": null,
+          "auc": 0.474,
+          "reported": true
+        }
+      }
+    },
+    "exact": {
+      "pooled": {
+        "gap": 0.0031,
+        "relative_gap_pct": null,
+        "auc": 0.502,
+        "p_one_sided": 0.54905,
+        "seen": 600,
+        "held_out": 265
+      },
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -0.0167,
+          "mean_held_out": 0.0,
+          "gap": 0.0167,
+          "relative_gap_pct": null,
+          "auc": 0.508,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        }
+      }
+    },
+    "head_nll": {
+      "pooled": {
+        "gap": -0.0326,
+        "relative_gap_pct": null,
+        "auc": 0.461,
+        "p_one_sided": 0.77592,
+        "seen": 600,
+        "held_out": 265
+      },
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -0.5039,
+          "mean_held_out": -0.603,
+          "gap": -0.0991,
+          "relative_gap_pct": null,
+          "auc": 0.372,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -1.3974,
+          "mean_held_out": -1.3043,
+          "gap": 0.0931,
+          "relative_gap_pct": null,
+          "auc": 0.521,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": -0.9352,
+          "mean_held_out": -0.9419,
+          "gap": -0.0067,
+          "relative_gap_pct": null,
+          "auc": 0.494,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -1.4365,
+          "mean_held_out": -1.4239,
+          "gap": 0.0125,
+          "relative_gap_pct": null,
+          "auc": 0.502,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -1.8193,
+          "mean_held_out": -1.9785,
+          "gap": -0.1593,
+          "relative_gap_pct": null,
+          "auc": 0.4,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -1.1862,
+          "mean_held_out": -1.8595,
+          "gap": -0.6733,
+          "relative_gap_pct": null,
+          "auc": 0.083,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -1.3473,
+          "mean_held_out": -1.5303,
+          "gap": -0.183,
+          "relative_gap_pct": null,
+          "auc": 0.387,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -0.5716,
+          "mean_held_out": -0.6253,
+          "gap": -0.0536,
+          "relative_gap_pct": null,
+          "auc": 0.433,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -1.4591,
+          "mean_held_out": -1.381,
+          "gap": 0.078,
+          "relative_gap_pct": null,
+          "auc": 0.547,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -1.3791,
+          "mean_held_out": -1.3352,
+          "gap": 0.0438,
+          "relative_gap_pct": null,
+          "auc": 0.526,
+          "reported": true
+        }
+      }
+    }
+  },
+  "afrique-4b_minus_qwen-4b-base": {
+    "chrf": {
+      "pooled": {
+        "gap": -1.7277,
+        "relative_gap_pct": null,
+        "auc": 0.474,
+        "p_one_sided": 0.92751,
+        "seen": 600,
+        "held_out": 265
+      },
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -2.859,
+          "mean_held_out": -4.2529,
+          "gap": -1.3939,
+          "relative_gap_pct": null,
+          "auc": 0.491,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -4.3063,
+          "mean_held_out": -8.0668,
+          "gap": -3.7605,
+          "relative_gap_pct": null,
+          "auc": 0.443,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 4.8365,
+          "mean_held_out": 3.5033,
+          "gap": -1.3331,
+          "relative_gap_pct": -38.05,
+          "auc": 0.539,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 9.0764,
+          "mean_held_out": 8.1053,
+          "gap": -0.9711,
+          "relative_gap_pct": -11.98,
+          "auc": 0.525,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 1.992,
+          "mean_held_out": 0.2781,
+          "gap": -1.7139,
+          "relative_gap_pct": -616.37,
+          "auc": 0.487,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -0.528,
+          "mean_held_out": -3.873,
+          "gap": -3.345,
+          "relative_gap_pct": null,
+          "auc": 0.333,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -1.8348,
+          "mean_held_out": -2.9186,
+          "gap": -1.0839,
+          "relative_gap_pct": null,
+          "auc": 0.475,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -0.7004,
+          "mean_held_out": -3.701,
+          "gap": -3.0006,
+          "relative_gap_pct": null,
+          "auc": 0.431,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 2.8738,
+          "mean_held_out": 0.225,
+          "gap": -2.6488,
+          "relative_gap_pct": -1177.24,
+          "auc": 0.463,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 6.9326,
+          "mean_held_out": 6.9822,
+          "gap": 0.0496,
+          "relative_gap_pct": 0.71,
+          "auc": 0.45,
+          "reported": true
+        }
+      }
+    },
+    "rougeL": {
+      "pooled": {
+        "gap": -1.0693,
+        "relative_gap_pct": -70.37,
+        "auc": 0.473,
+        "p_one_sided": 0.78272,
+        "seen": 600,
+        "held_out": 265
+      },
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -5.3891,
+          "mean_held_out": -1.7607,
+          "gap": 3.6284,
+          "relative_gap_pct": null,
+          "auc": 0.547,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -0.7357,
+          "mean_held_out": -3.0548,
+          "gap": -2.3191,
+          "relative_gap_pct": null,
+          "auc": 0.473,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 4.9823,
+          "mean_held_out": 3.2651,
+          "gap": -1.7172,
+          "relative_gap_pct": -52.59,
+          "auc": 0.513,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 11.8699,
+          "mean_held_out": 10.0074,
+          "gap": -1.8624,
+          "relative_gap_pct": -18.61,
+          "auc": 0.492,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -0.8455,
+          "mean_held_out": -0.445,
+          "gap": 0.4005,
+          "relative_gap_pct": null,
+          "auc": 0.493,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -1.4162,
+          "mean_held_out": -7.883,
+          "gap": -6.4668,
+          "relative_gap_pct": null,
+          "auc": 0.283,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 2.4349,
+          "mean_held_out": -1.6022,
+          "gap": -4.0371,
+          "relative_gap_pct": null,
+          "auc": 0.386,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 1.2417,
+          "mean_held_out": 1.9888,
+          "gap": 0.7471,
+          "relative_gap_pct": 37.56,
+          "auc": 0.542,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 1.1924,
+          "mean_held_out": 5.5556,
+          "gap": 4.3632,
+          "relative_gap_pct": 78.54,
+          "auc": 0.572,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 6.3282,
+          "mean_held_out": 5.1597,
+          "gap": -1.1684,
+          "relative_gap_pct": -22.64,
+          "auc": 0.41,
+          "reported": true
+        }
+      }
+    },
+    "exact": {
+      "pooled": {
+        "gap": 0.0031,
+        "relative_gap_pct": null,
+        "auc": 0.502,
+        "p_one_sided": 0.54905,
+        "seen": 600,
+        "held_out": 265
+      },
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -0.0167,
+          "mean_held_out": 0.0,
+          "gap": 0.0167,
+          "relative_gap_pct": null,
+          "auc": 0.508,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": 0.0,
+          "mean_held_out": 0.0,
+          "gap": 0.0,
+          "relative_gap_pct": null,
+          "auc": 0.5,
+          "reported": true
+        }
+      }
+    },
+    "head_nll": {
+      "pooled": {
+        "gap": 0.0275,
+        "relative_gap_pct": null,
+        "auc": 0.498,
+        "p_one_sided": 0.23978,
+        "seen": 600,
+        "held_out": 265
+      },
+      "per_language": {
+        "amh": {
+          "seen": 60,
+          "held_out": 30,
+          "mean_seen": -0.4046,
+          "mean_held_out": -0.4275,
+          "gap": -0.0229,
+          "relative_gap_pct": null,
+          "auc": 0.429,
+          "reported": true
+        },
+        "hau": {
+          "seen": 60,
+          "held_out": 49,
+          "mean_seen": -1.025,
+          "mean_held_out": -0.9075,
+          "gap": 0.1175,
+          "relative_gap_pct": null,
+          "auc": 0.532,
+          "reported": true
+        },
+        "ibo": {
+          "seen": 60,
+          "held_out": 20,
+          "mean_seen": -0.752,
+          "mean_held_out": -0.6073,
+          "gap": 0.1447,
+          "relative_gap_pct": null,
+          "auc": 0.589,
+          "reported": true
+        },
+        "orm": {
+          "seen": 60,
+          "held_out": 34,
+          "mean_seen": -1.0208,
+          "mean_held_out": -0.9169,
+          "gap": 0.104,
+          "relative_gap_pct": null,
+          "auc": 0.551,
+          "reported": true
+        },
+        "sna": {
+          "seen": 60,
+          "held_out": 15,
+          "mean_seen": -1.4201,
+          "mean_held_out": -1.3729,
+          "gap": 0.0472,
+          "relative_gap_pct": null,
+          "auc": 0.464,
+          "reported": true
+        },
+        "som": {
+          "seen": 60,
+          "held_out": 1,
+          "mean_seen": -0.6864,
+          "mean_held_out": -0.9681,
+          "gap": -0.2817,
+          "relative_gap_pct": null,
+          "auc": 0.2,
+          "reported": false
+        },
+        "swa": {
+          "seen": 60,
+          "held_out": 44,
+          "mean_seen": -0.843,
+          "mean_held_out": -0.94,
+          "gap": -0.097,
+          "relative_gap_pct": null,
+          "auc": 0.444,
+          "reported": true
+        },
+        "tir": {
+          "seen": 60,
+          "held_out": 28,
+          "mean_seen": -0.4252,
+          "mean_held_out": -0.4379,
+          "gap": -0.0127,
+          "relative_gap_pct": null,
+          "auc": 0.472,
+          "reported": true
+        },
+        "xho": {
+          "seen": 60,
+          "held_out": 5,
+          "mean_seen": -0.9505,
+          "mean_held_out": -0.8578,
+          "gap": 0.0927,
+          "relative_gap_pct": null,
+          "auc": 0.57,
+          "reported": false
+        },
+        "yor": {
+          "seen": 60,
+          "held_out": 39,
+          "mean_seen": -0.9031,
+          "mean_held_out": -0.9153,
+          "gap": -0.0122,
+          "relative_gap_pct": null,
+          "auc": 0.509,
+          "reported": true
+        }
+      }
+    }
+  }
+}

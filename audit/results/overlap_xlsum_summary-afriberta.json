@@ -1,0 +1,222 @@
+{
+  "amh": {
+    "test": {
+      "articles": 719,
+      "headlines_eligible": 719,
+      "headlines_found": 116,
+      "headlines_found_pct": 16.1,
+      "headlines_found_in": {
+        "eval": 3,
+        "train": 113
+      },
+      "articles_seen_50pct": 103,
+      "articles_any_13gram": 106,
+      "mean_13gram_share_pct": 14.32,
+      "articles_seen_50pct_in": {
+        "eval": 3,
+        "train": 100
+      },
+      "articles_url_found": null,
+      "articles_url_found_in": null
+    },
+    "corpus_lines": 555025
+  },
+  "hau": {
+    "test": {
+      "articles": 802,
+      "headlines_eligible": 802,
+      "headlines_found": 400,
+      "headlines_found_pct": 49.9,
+      "headlines_found_in": {
+        "eval": 37,
+        "train": 370
+      },
+      "articles_seen_50pct": 420,
+      "articles_any_13gram": 437,
+      "mean_13gram_share_pct": 52.38,
+      "articles_seen_50pct_in": {
+        "eval": 40,
+        "train": 391
+      },
+      "articles_url_found": null,
+      "articles_url_found_in": null
+    },
+    "corpus_lines": 1382997
+  },
+  "ibo": {
+    "test": {
+      "articles": 522,
+      "headlines_eligible": 522,
+      "headlines_found": 354,
+      "headlines_found_pct": 67.8,
+      "headlines_found_in": {
+        "eval": 35,
+        "train": 331
+      },
+      "articles_seen_50pct": 330,
+      "articles_any_13gram": 333,
+      "mean_13gram_share_pct": 63.19,
+      "articles_seen_50pct_in": {
+        "eval": 32,
+        "train": 309
+      },
+      "articles_url_found": null,
+      "articles_url_found_in": null
+    },
+    "corpus_lines": 367082
+  },
+  "orm": {
+    "test": {
+      "articles": 757,
+      "headlines_eligible": 757,
+      "headlines_found": 293,
+      "headlines_found_pct": 38.7,
+      "headlines_found_in": {
+        "eval": 22,
+        "train": 275
+      },
+      "articles_seen_50pct": 280,
+      "articles_any_13gram": 306,
+      "mean_13gram_share_pct": 37.79,
+      "articles_seen_50pct_in": {
+        "eval": 20,
+        "train": 264
+      },
+      "articles_url_found": null,
+      "articles_url_found_in": null
+    },
+    "corpus_lines": 440841
+  },
+  "pcm": {
+    "test": {
+      "articles": 1151,
+      "headlines_eligible": 1151,
+      "headlines_found": 855,
+      "headlines_found_pct": 74.3,
+      "headlines_found_in": {
+        "eval": 73,
+        "train": 784
+      },
+      "articles_seen_50pct": 860,
+      "articles_any_13gram": 878,
+      "mean_13gram_share_pct": 74.7,
+      "articles_seen_50pct_in": {
+        "eval": 75,
+        "train": 786
+      },
+      "articles_url_found": null,
+      "articles_url_found_in": null
+    },
+    "corpus_lines": 176843
+  },
+  "run": {
+    "test": {
+      "articles": 718,
+      "headlines_eligible": 718,
+      "headlines_found": 537,
+      "headlines_found_pct": 74.8,
+      "headlines_found_in": {
+        "eval": 50,
+        "train": 487
+      },
+      "articles_seen_50pct": 545,
+      "articles_any_13gram": 552,
+      "mean_13gram_share_pct": 76.0,
+      "articles_seen_50pct_in": {
+        "eval": 51,
+        "train": 495
+      },
+      "articles_url_found": null,
+      "articles_url_found_in": null
+    },
+    "corpus_lines": 146953
+  },
+  "som": {
+    "test": {
+      "articles": 745,
+      "headlines_eligible": 745,
+      "headlines_found": 359,
+      "headlines_found_pct": 48.2,
+      "headlines_found_in": {
+        "eval": 30,
+        "train": 336
+      },
+      "articles_seen_50pct": 379,
+      "articles_any_13gram": 396,
+      "mean_13gram_share_pct": 50.49,
+      "articles_seen_50pct_in": {
+        "eval": 32,
+        "train": 356
+      },
+      "articles_url_found": null,
+      "articles_url_found_in": null
+    },
+    "corpus_lines": 1095044
+  },
+  "swa": {
+    "test": {
+      "articles": 987,
+      "headlines_eligible": 987,
+      "headlines_found": 199,
+      "headlines_found_pct": 20.2,
+      "headlines_found_in": {
+        "eval": 23,
+        "train": 183
+      },
+      "articles_seen_50pct": 218,
+      "articles_any_13gram": 246,
+      "mean_13gram_share_pct": 22.13,
+      "articles_seen_50pct_in": {
+        "eval": 25,
+        "train": 200
+      },
+      "articles_url_found": null,
+      "articles_url_found_in": null
+    },
+    "corpus_lines": 1542912
+  },
+  "tir": {
+    "test": {
+      "articles": 681,
+      "headlines_eligible": 681,
+      "headlines_found": 345,
+      "headlines_found_pct": 50.7,
+      "headlines_found_in": {
+        "eval": 99,
+        "train": 250
+      },
+      "articles_seen_50pct": 322,
+      "articles_any_13gram": 326,
+      "mean_13gram_share_pct": 47.52,
+      "articles_seen_50pct_in": {
+        "eval": 94,
+        "train": 233
+      },
+      "articles_url_found": null,
+      "articles_url_found_in": null
+    },
+    "corpus_lines": 17076
+  },
+  "yor": {
+    "test": {
+      "articles": 793,
+      "headlines_eligible": 793,
+      "headlines_found": 420,
+      "headlines_found_pct": 53.0,
+      "headlines_found_in": {
+        "eval": 36,
+        "train": 385
+      },
+      "articles_seen_50pct": 418,
+      "articles_any_13gram": 428,
+      "mean_13gram_share_pct": 52.67,
+      "articles_seen_50pct_in": {
+        "eval": 37,
+        "train": 383
+      },
+      "articles_url_found": null,
+      "articles_url_found_in": null
+    },
+    "corpus_lines": 164148
+  }
+}

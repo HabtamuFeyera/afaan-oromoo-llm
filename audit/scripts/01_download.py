@@ -4,9 +4,10 @@ Benchmark: MasakhaNEWS (masakhane/masakhanews, AFL-3.0), 16 languages, train/dev
 Corpus:    AfriBERTa corpus (castorini/afriberta-corpus, Apache-2.0), 10 of those languages.
 
 Corpus:    WURA (--wura) and FineWeb-2 (--fineweb2), the web corpora behind current African LLMs.
+Benchmark: XL-Sum (--xlsum; csebuetnlp/xlsum, CC BY-NC-SA 4.0), its 10 African languages, test and dev.
 
 Everything goes to audit/data/raw/ (git-ignored).
-Usage: python audit/scripts/01_download.py [--wura | --fineweb2]
+Usage: python audit/scripts/01_download.py [--wura | --fineweb2 | --xlsum]
 """
 
 import zipfile
@@ -49,6 +50,33 @@ FINEWEB2 = {"orm": "gaz_Latn", "amh": "amh_Ethi", "run": "run_Latn", "hau": "hau
             "lin": "lin_Latn", "lug": "lug_Latn", "sna": "sna_Latn", "xho": "xho_Latn"}
 
 
+# XL-Sum: MasakhaNEWS-style code -> XL-Sum archive name
+XLSUM = {"amh": "amharic", "hau": "hausa", "ibo": "igbo", "run": "kirundi", "orm": "oromo", "pcm": "pidgin",
+         "som": "somali", "swa": "swahili", "tir": "tigrinya", "yor": "yoruba"}
+
+
+def extract_xlsum(archive, lang):
+    """Write test.jsonl and dev.jsonl (XL-Sum's "val") for one language from its archive."""
+    import tarfile
+    name = XLSUM[lang]
+    out = RAW / "xlsum" / lang
+    out.mkdir(parents=True, exist_ok=True)
+    with tarfile.open(archive, "r:bz2") as tar:
+        for member in tar.getmembers():
+            base = Path(member.name).name
+            for split, target in (("test", "test"), ("val", "dev")):
+                if base == f"{name}_{split}.jsonl":
+                    (out / f"{target}.jsonl").write_bytes(tar.extractfile(member).read())
+
+
+def download_xlsum():
+    for lang, name in XLSUM.items():
+        archive = hf_hub_download("csebuetnlp/xlsum", f"data/{name}_XLSum_v2.0.tar.bz2", repo_type="dataset",
+                                  local_dir=RAW / "xlsum_tar")
+        extract_xlsum(archive, lang)
+        print(f"XL-Sum {lang}", flush=True)
+
+
 def download_wura():
     for lang in WURA:
         for split in ("train", "eval"):
@@ -74,6 +102,8 @@ def main():
         return download_wura()
     if "--fineweb2" in sys.argv:
         return download_fineweb2()
+    if "--xlsum" in sys.argv:
+        return download_xlsum()
     for lang in MASAKHANEWS:
         for split in ("train", "dev", "test"):
             hf_hub_download("masakhane/masakhanews", f"data/{lang}/{split}.tsv", repo_type="dataset",

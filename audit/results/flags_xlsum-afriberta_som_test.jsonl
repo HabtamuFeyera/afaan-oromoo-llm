@@ -1,0 +1,745 @@
+{"i": 0, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55837525"}
+{"i": 1, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56771129"}
+{"i": 2, "headline_found": ["eval", "train"], "share_13gram": 0.2795, "share_13gram_by_file": {"eval": 0.0202, "train": 0.2593}, "url_found": [], "url": "https://www.bbc.com/somali/war-53696410"}
+{"i": 3, "headline_found": ["train"], "share_13gram": 0.2086, "share_13gram_by_file": {"eval": 0.0, "train": 0.2086}, "url_found": [], "url": "https://www.bbc.com/somali/war-43925634"}
+{"i": 4, "headline_found": ["train"], "share_13gram": 0.326, "share_13gram_by_file": {"eval": 0.0874, "train": 0.2386}, "url_found": [], "url": "https://www.bbc.com/somali/47347709"}
+{"i": 5, "headline_found": ["train"], "share_13gram": 0.2271, "share_13gram_by_file": {"eval": 0.0, "train": 0.2271}, "url_found": [], "url": "https://www.bbc.com/somali/war-42664987"}
+{"i": 6, "headline_found": ["train"], "share_13gram": 0.3447, "share_13gram_by_file": {"eval": 0.0, "train": 0.3447}, "url_found": [], "url": "https://www.bbc.com/somali/war-52949451"}
+{"i": 7, "headline_found": ["eval", "train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/37605586"}
+{"i": 8, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56658005"}
+{"i": 9, "headline_found": ["train"], "share_13gram": 0.2357, "share_13gram_by_file": {"eval": 0.0, "train": 0.2357}, "url_found": [], "url": "https://www.bbc.com/somali/war-52555061"}
+{"i": 10, "headline_found": [], "share_13gram": 0.0444, "share_13gram_by_file": {"eval": 0.0148, "train": 0.0296}, "url_found": [], "url": "https://www.bbc.com/somali/war-55964839"}
+{"i": 11, "headline_found": [], "share_13gram": 0.1071, "share_13gram_by_file": {"eval": 0.0747, "train": 0.1071}, "url_found": [], "url": "https://www.bbc.com/somali/war-41375981"}
+{"i": 12, "headline_found": ["train"], "share_13gram": 0.313, "share_13gram_by_file": {"eval": 0.0, "train": 0.313}, "url_found": [], "url": "https://www.bbc.com/somali/war-44981570"}
+{"i": 13, "headline_found": ["eval", "train"], "share_13gram": 0.4502, "share_13gram_by_file": {"eval": 0.0664, "train": 0.3839}, "url_found": [], "url": "https://www.bbc.com/somali/war-38634915"}
+{"i": 14, "headline_found": ["eval", "train"], "share_13gram": 0.3591, "share_13gram_by_file": {"eval": 0.03, "train": 0.3591}, "url_found": [], "url": "https://www.bbc.com/somali/war-42259690"}
+{"i": 15, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-47300552"}
+{"i": 16, "headline_found": ["train"], "share_13gram": 0.0042, "share_13gram_by_file": {"eval": 0.0042, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-42080609"}
+{"i": 17, "headline_found": ["train"], "share_13gram": 0.3991, "share_13gram_by_file": {"eval": 0.0095, "train": 0.3991}, "url_found": [], "url": "https://www.bbc.com/somali/war-46243262"}
+{"i": 18, "headline_found": ["train"], "share_13gram": 0.1023, "share_13gram_by_file": {"eval": 0.0, "train": 0.1023}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-47898463"}
+{"i": 19, "headline_found": ["eval", "train"], "share_13gram": 0.2169, "share_13gram_by_file": {"eval": 0.0, "train": 0.2169}, "url_found": [], "url": "https://www.bbc.com/somali/war-50529148"}
+{"i": 20, "headline_found": ["train"], "share_13gram": 0.1146, "share_13gram_by_file": {"eval": 0.0, "train": 0.1146}, "url_found": [], "url": "https://www.bbc.com/somali/war-52252975"}
+{"i": 21, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56794703"}
+{"i": 22, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-41495447"}
+{"i": 23, "headline_found": ["train"], "share_13gram": 0.1594, "share_13gram_by_file": {"eval": 0.0, "train": 0.1594}, "url_found": [], "url": "https://www.bbc.com/somali/war-39112079"}
+{"i": 24, "headline_found": [], "share_13gram": 0.1339, "share_13gram_by_file": {"eval": 0.0251, "train": 0.1172}, "url_found": [], "url": "https://www.bbc.com/somali/war-41378219"}
+{"i": 25, "headline_found": ["train"], "share_13gram": 0.2302, "share_13gram_by_file": {"eval": 0.123, "train": 0.1071}, "url_found": [], "url": "https://www.bbc.com/somali/war-38664056"}
+{"i": 26, "headline_found": ["train"], "share_13gram": 0.0669, "share_13gram_by_file": {"eval": 0.0, "train": 0.0669}, "url_found": [], "url": "https://www.bbc.com/somali/war-38977620"}
+{"i": 27, "headline_found": ["train"], "share_13gram": 0.497, "share_13gram_by_file": {"eval": 0.0, "train": 0.497}, "url_found": [], "url": "https://www.bbc.com/somali/war-39215934"}
+{"i": 28, "headline_found": ["eval"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-48794698"}
+{"i": 29, "headline_found": ["train"], "share_13gram": 0.3439, "share_13gram_by_file": {"eval": 0.0535, "train": 0.2905}, "url_found": [], "url": "https://www.bbc.com/somali/war-48939371"}
+{"i": 30, "headline_found": ["train"], "share_13gram": 0.361, "share_13gram_by_file": {"eval": 0.0415, "train": 0.3195}, "url_found": [], "url": "https://www.bbc.com/somali/47187565"}
+{"i": 31, "headline_found": ["train"], "share_13gram": 0.4899, "share_13gram_by_file": {"eval": 0.0526, "train": 0.4372}, "url_found": [], "url": "https://www.bbc.com/somali/49647260"}
+{"i": 32, "headline_found": ["train"], "share_13gram": 0.1799, "share_13gram_by_file": {"eval": 0.0072, "train": 0.1727}, "url_found": [], "url": "https://www.bbc.com/somali/war-43679870"}
+{"i": 33, "headline_found": ["train"], "share_13gram": 0.1047, "share_13gram_by_file": {"eval": 0.0209, "train": 0.1047}, "url_found": [], "url": "https://www.bbc.com/somali/war-44236372"}
+{"i": 34, "headline_found": ["train"], "share_13gram": 0.229, "share_13gram_by_file": {"eval": 0.0421, "train": 0.1869}, "url_found": [], "url": "https://www.bbc.com/somali/war-37372103"}
+{"i": 35, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-57174633"}
+{"i": 36, "headline_found": [], "share_13gram": 0.2256, "share_13gram_by_file": {"eval": 0.0, "train": 0.2256}, "url_found": [], "url": "https://www.bbc.com/somali/war-40962075"}
+{"i": 37, "headline_found": ["eval", "train"], "share_13gram": 0.3265, "share_13gram_by_file": {"eval": 0.0, "train": 0.3265}, "url_found": [], "url": "https://www.bbc.com/somali/war-47301828"}
+{"i": 38, "headline_found": ["train"], "share_13gram": 0.4936, "share_13gram_by_file": {"eval": 0.0, "train": 0.4936}, "url_found": [], "url": "https://www.bbc.com/somali/war-39149784"}
+{"i": 39, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-37784770"}
+{"i": 40, "headline_found": ["train"], "share_13gram": 0.0305, "share_13gram_by_file": {"eval": 0.0, "train": 0.0305}, "url_found": [], "url": "https://www.bbc.com/somali/war-48740325"}
+{"i": 41, "headline_found": ["train"], "share_13gram": 0.0603, "share_13gram_by_file": {"eval": 0.0, "train": 0.0603}, "url_found": [], "url": "https://www.bbc.com/somali/war-42047259"}
+{"i": 42, "headline_found": ["train"], "share_13gram": 0.5473, "share_13gram_by_file": {"eval": 0.0, "train": 0.5473}, "url_found": [], "url": "https://www.bbc.com/somali/war-48947039"}
+{"i": 43, "headline_found": [], "share_13gram": 0.0704, "share_13gram_by_file": {"eval": 0.0, "train": 0.0704}, "url_found": [], "url": "https://www.bbc.com/somali/war-55292693"}
+{"i": 44, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55961342"}
+{"i": 45, "headline_found": ["train"], "share_13gram": 0.2189, "share_13gram_by_file": {"eval": 0.0, "train": 0.2189}, "url_found": [], "url": "https://www.bbc.com/somali/war-44629691"}
+{"i": 46, "headline_found": ["eval", "train"], "share_13gram": 0.5025, "share_13gram_by_file": {"eval": 0.0905, "train": 0.4121}, "url_found": [], "url": "https://www.bbc.com/somali/war-37983844"}
+{"i": 47, "headline_found": ["train"], "share_13gram": 0.4581, "share_13gram_by_file": {"eval": 0.0514, "train": 0.4581}, "url_found": [], "url": "https://www.bbc.com/somali/war-45397389"}
+{"i": 48, "headline_found": ["train"], "share_13gram": 0.2945, "share_13gram_by_file": {"eval": 0.0, "train": 0.2945}, "url_found": [], "url": "https://www.bbc.com/somali/war-40847432"}
+{"i": 49, "headline_found": ["eval", "train"], "share_13gram": 0.2708, "share_13gram_by_file": {"eval": 0.0722, "train": 0.2708}, "url_found": [], "url": "https://www.bbc.com/somali/war-39564899"}
+{"i": 50, "headline_found": ["train"], "share_13gram": 0.0499, "share_13gram_by_file": {"eval": 0.0, "train": 0.0499}, "url_found": [], "url": "https://www.bbc.com/somali/war-44368028"}
+{"i": 51, "headline_found": ["eval", "train"], "share_13gram": 0.2641, "share_13gram_by_file": {"eval": 0.0654, "train": 0.2248}, "url_found": [], "url": "https://www.bbc.com/somali/war-37909895"}
+{"i": 52, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-53509865"}
+{"i": 53, "headline_found": ["train"], "share_13gram": 0.3181, "share_13gram_by_file": {"eval": 0.0, "train": 0.3181}, "url_found": [], "url": "https://www.bbc.com/somali/war-49871606"}
+{"i": 54, "headline_found": ["train"], "share_13gram": 0.3203, "share_13gram_by_file": {"eval": 0.039, "train": 0.3}, "url_found": [], "url": "https://www.bbc.com/somali/war-45970217"}
+{"i": 55, "headline_found": ["train"], "share_13gram": 0.4042, "share_13gram_by_file": {"eval": 0.0, "train": 0.4042}, "url_found": [], "url": "https://www.bbc.com/somali/51016371"}
+{"i": 56, "headline_found": ["train"], "share_13gram": 0.2515, "share_13gram_by_file": {"eval": 0.0288, "train": 0.2227}, "url_found": [], "url": "https://www.bbc.com/somali/war-52226845"}
+{"i": 57, "headline_found": [], "share_13gram": 0.0032, "share_13gram_by_file": {"eval": 0.0, "train": 0.0032}, "url_found": [], "url": "https://www.bbc.com/somali/war-42123004"}
+{"i": 58, "headline_found": ["train"], "share_13gram": 0.084, "share_13gram_by_file": {"eval": 0.0, "train": 0.084}, "url_found": [], "url": "https://www.bbc.com/somali/war-48004966"}
+{"i": 59, "headline_found": ["eval", "train"], "share_13gram": 0.1478, "share_13gram_by_file": {"eval": 0.0409, "train": 0.1069}, "url_found": [], "url": "https://www.bbc.com/somali/war-38805963"}
+{"i": 60, "headline_found": ["train"], "share_13gram": 0.4095, "share_13gram_by_file": {"eval": 0.1697, "train": 0.2398}, "url_found": [], "url": "https://www.bbc.com/somali/war-48692725"}
+{"i": 61, "headline_found": ["train"], "share_13gram": 0.3777, "share_13gram_by_file": {"eval": 0.0, "train": 0.3777}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-48901257"}
+{"i": 62, "headline_found": ["train"], "share_13gram": 0.2774, "share_13gram_by_file": {"eval": 0.0292, "train": 0.2774}, "url_found": [], "url": "https://www.bbc.com/somali/war-42495223"}
+{"i": 63, "headline_found": ["train"], "share_13gram": 0.2409, "share_13gram_by_file": {"eval": 0.0335, "train": 0.2226}, "url_found": [], "url": "https://www.bbc.com/somali/war-37360517"}
+{"i": 64, "headline_found": ["train"], "share_13gram": 0.2665, "share_13gram_by_file": {"eval": 0.0, "train": 0.2665}, "url_found": [], "url": "https://www.bbc.com/somali/war-49908666"}
+{"i": 65, "headline_found": ["train"], "share_13gram": 0.4343, "share_13gram_by_file": {"eval": 0.0438, "train": 0.3905}, "url_found": [], "url": "https://www.bbc.com/somali/war-51435851"}
+{"i": 66, "headline_found": ["train"], "share_13gram": 0.4111, "share_13gram_by_file": {"eval": 0.0541, "train": 0.357}, "url_found": [], "url": "https://www.bbc.com/somali/war-52423853"}
+{"i": 67, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-41813460"}
+{"i": 68, "headline_found": ["train"], "share_13gram": 0.3371, "share_13gram_by_file": {"eval": 0.0, "train": 0.3371}, "url_found": [], "url": "https://www.bbc.com/somali/war-38914665"}
+{"i": 69, "headline_found": ["eval", "train"], "share_13gram": 0.3281, "share_13gram_by_file": {"eval": 0.0469, "train": 0.2812}, "url_found": [], "url": "https://www.bbc.com/somali/war-48033802"}
+{"i": 70, "headline_found": ["train"], "share_13gram": 0.2925, "share_13gram_by_file": {"eval": 0.0587, "train": 0.2338}, "url_found": [], "url": "https://www.bbc.com/somali/war-49989508"}
+{"i": 71, "headline_found": ["train"], "share_13gram": 0.2318, "share_13gram_by_file": {"eval": 0.0727, "train": 0.1749}, "url_found": [], "url": "https://www.bbc.com/somali/war-50082156"}
+{"i": 72, "headline_found": ["train"], "share_13gram": 0.4306, "share_13gram_by_file": {"eval": 0.0708, "train": 0.4306}, "url_found": [], "url": "https://www.bbc.com/somali/43854860"}
+{"i": 73, "headline_found": ["train"], "share_13gram": 0.3128, "share_13gram_by_file": {"eval": 0.0281, "train": 0.2847}, "url_found": [], "url": "https://www.bbc.com/somali/war-38596474"}
+{"i": 74, "headline_found": [], "share_13gram": 0.1546, "share_13gram_by_file": {"eval": 0.0, "train": 0.1546}, "url_found": [], "url": "https://www.bbc.com/somali/war-38798195"}
+{"i": 75, "headline_found": ["train"], "share_13gram": 0.2709, "share_13gram_by_file": {"eval": 0.0412, "train": 0.2629}, "url_found": [], "url": "https://www.bbc.com/somali/war-52440381"}
+{"i": 76, "headline_found": ["train"], "share_13gram": 0.2417, "share_13gram_by_file": {"eval": 0.0, "train": 0.2417}, "url_found": [], "url": "https://www.bbc.com/somali/war-39401966"}
+{"i": 77, "headline_found": ["eval", "train"], "share_13gram": 0.5534, "share_13gram_by_file": {"eval": 0.0148, "train": 0.5402}, "url_found": [], "url": "https://www.bbc.com/somali/war-42045782"}
+{"i": 78, "headline_found": [], "share_13gram": 0.0442, "share_13gram_by_file": {"eval": 0.0022, "train": 0.042}, "url_found": [], "url": "https://www.bbc.com/somali/war-56034679"}
+{"i": 79, "headline_found": ["train"], "share_13gram": 0.2564, "share_13gram_by_file": {"eval": 0.0, "train": 0.2564}, "url_found": [], "url": "https://www.bbc.com/somali/war-41256627"}
+{"i": 80, "headline_found": [], "share_13gram": 0.2554, "share_13gram_by_file": {"eval": 0.0, "train": 0.2554}, "url_found": [], "url": "https://www.bbc.com/somali/war-52794620"}
+{"i": 81, "headline_found": ["train"], "share_13gram": 0.4383, "share_13gram_by_file": {"eval": 0.0, "train": 0.4383}, "url_found": [], "url": "https://www.bbc.com/somali/war-47698485"}
+{"i": 82, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56811891"}
+{"i": 83, "headline_found": ["train"], "share_13gram": 0.2676, "share_13gram_by_file": {"eval": 0.0288, "train": 0.2388}, "url_found": [], "url": "https://www.bbc.com/somali/war-41331800"}
+{"i": 84, "headline_found": ["train"], "share_13gram": 0.2791, "share_13gram_by_file": {"eval": 0.1008, "train": 0.2054}, "url_found": [], "url": "https://www.bbc.com/somali/war-43929421"}
+{"i": 85, "headline_found": ["train"], "share_13gram": 0.4123, "share_13gram_by_file": {"eval": 0.182, "train": 0.3048}, "url_found": [], "url": "https://www.bbc.com/somali/war-48986769"}
+{"i": 86, "headline_found": ["train"], "share_13gram": 0.3056, "share_13gram_by_file": {"eval": 0.0, "train": 0.3056}, "url_found": [], "url": "https://www.bbc.com/somali/war-38710258"}
+{"i": 87, "headline_found": [], "share_13gram": 0.1231, "share_13gram_by_file": {"eval": 0.0, "train": 0.1231}, "url_found": [], "url": "https://www.bbc.com/somali/war-41025889"}
+{"i": 88, "headline_found": ["train"], "share_13gram": 0.206, "share_13gram_by_file": {"eval": 0.1116, "train": 0.0944}, "url_found": [], "url": "https://www.bbc.com/somali/war-49779290"}
+{"i": 89, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55386729"}
+{"i": 90, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56092833"}
+{"i": 91, "headline_found": ["train"], "share_13gram": 0.1661, "share_13gram_by_file": {"eval": 0.0, "train": 0.1661}, "url_found": [], "url": "https://www.bbc.com/somali/war-54849174"}
+{"i": 92, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-53978498"}
+{"i": 93, "headline_found": ["eval", "train"], "share_13gram": 0.2948, "share_13gram_by_file": {"eval": 0.019, "train": 0.2758}, "url_found": [], "url": "https://www.bbc.com/somali/war-46553146"}
+{"i": 94, "headline_found": ["eval"], "share_13gram": 0.3737, "share_13gram_by_file": {"eval": 0.0571, "train": 0.3166}, "url_found": [], "url": "https://www.bbc.com/somali/48406793"}
+{"i": 95, "headline_found": [], "share_13gram": 0.0396, "share_13gram_by_file": {"eval": 0.0396, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-57214344"}
+{"i": 96, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-38732822"}
+{"i": 97, "headline_found": ["train"], "share_13gram": 0.4913, "share_13gram_by_file": {"eval": 0.0366, "train": 0.4547}, "url_found": [], "url": "https://www.bbc.com/somali/war-45219767"}
+{"i": 98, "headline_found": ["eval", "train"], "share_13gram": 0.234, "share_13gram_by_file": {"eval": 0.0135, "train": 0.2205}, "url_found": [], "url": "https://www.bbc.com/somali/war-54930107"}
+{"i": 99, "headline_found": [], "share_13gram": 0.0602, "share_13gram_by_file": {"eval": 0.0, "train": 0.0602}, "url_found": [], "url": "https://www.bbc.com/somali/war-54667988"}
+{"i": 100, "headline_found": ["train"], "share_13gram": 0.248, "share_13gram_by_file": {"eval": 0.0, "train": 0.248}, "url_found": [], "url": "https://www.bbc.com/somali/war-51923014"}
+{"i": 101, "headline_found": ["train"], "share_13gram": 0.1864, "share_13gram_by_file": {"eval": 0.0085, "train": 0.178}, "url_found": [], "url": "https://www.bbc.com/somali/war-37599560"}
+{"i": 102, "headline_found": ["train"], "share_13gram": 0.3669, "share_13gram_by_file": {"eval": 0.0403, "train": 0.3266}, "url_found": [], "url": "https://www.bbc.com/somali/war-47857042"}
+{"i": 103, "headline_found": ["train"], "share_13gram": 0.4494, "share_13gram_by_file": {"eval": 0.0, "train": 0.4494}, "url_found": [], "url": "https://www.bbc.com/somali/war-38792242"}
+{"i": 104, "headline_found": ["eval", "train"], "share_13gram": 0.4429, "share_13gram_by_file": {"eval": 0.0, "train": 0.4429}, "url_found": [], "url": "https://www.bbc.com/somali/war-52790203"}
+{"i": 105, "headline_found": ["train"], "share_13gram": 0.0634, "share_13gram_by_file": {"eval": 0.0, "train": 0.0634}, "url_found": [], "url": "https://www.bbc.com/somali/37850634"}
+{"i": 106, "headline_found": ["eval", "train"], "share_13gram": 0.3561, "share_13gram_by_file": {"eval": 0.1136, "train": 0.2424}, "url_found": [], "url": "https://www.bbc.com/somali/46399069"}
+{"i": 107, "headline_found": ["train"], "share_13gram": 0.4093, "share_13gram_by_file": {"eval": 0.0035, "train": 0.4059}, "url_found": [], "url": "https://www.bbc.com/somali/war-42479257"}
+{"i": 108, "headline_found": ["train"], "share_13gram": 0.4932, "share_13gram_by_file": {"eval": 0.0, "train": 0.4932}, "url_found": [], "url": "https://www.bbc.com/somali/war-43909259"}
+{"i": 109, "headline_found": ["train"], "share_13gram": 0.3593, "share_13gram_by_file": {"eval": 0.0068, "train": 0.3593}, "url_found": [], "url": "https://www.bbc.com/somali/47139109"}
+{"i": 110, "headline_found": ["train"], "share_13gram": 0.3576, "share_13gram_by_file": {"eval": 0.0612, "train": 0.3341}, "url_found": [], "url": "https://www.bbc.com/somali/war-45577978"}
+{"i": 111, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55204603"}
+{"i": 112, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56472105"}
+{"i": 113, "headline_found": ["eval", "train"], "share_13gram": 0.2661, "share_13gram_by_file": {"eval": 0.0, "train": 0.2661}, "url_found": [], "url": "https://www.bbc.com/somali/war-42588893"}
+{"i": 114, "headline_found": ["train"], "share_13gram": 0.3261, "share_13gram_by_file": {"eval": 0.0126, "train": 0.3261}, "url_found": [], "url": "https://www.bbc.com/somali/war-41579724"}
+{"i": 115, "headline_found": ["train"], "share_13gram": 0.2754, "share_13gram_by_file": {"eval": 0.0, "train": 0.2754}, "url_found": [], "url": "https://www.bbc.com/somali/war-52755633"}
+{"i": 116, "headline_found": ["train"], "share_13gram": 0.3424, "share_13gram_by_file": {"eval": 0.0, "train": 0.3424}, "url_found": [], "url": "https://www.bbc.com/somali/war-43068670"}
+{"i": 117, "headline_found": ["train"], "share_13gram": 0.3128, "share_13gram_by_file": {"eval": 0.0, "train": 0.3128}, "url_found": [], "url": "https://www.bbc.com/somali/war-39893506"}
+{"i": 118, "headline_found": [], "share_13gram": 0.1688, "share_13gram_by_file": {"eval": 0.0, "train": 0.1688}, "url_found": [], "url": "https://www.bbc.com/somali/war-42534305"}
+{"i": 119, "headline_found": [], "share_13gram": 0.4743, "share_13gram_by_file": {"eval": 0.0, "train": 0.4743}, "url_found": [], "url": "https://www.bbc.com/somali/war-42215052"}
+{"i": 120, "headline_found": ["train"], "share_13gram": 0.1777, "share_13gram_by_file": {"eval": 0.0355, "train": 0.1421}, "url_found": [], "url": "https://www.bbc.com/somali/war-45623325"}
+{"i": 121, "headline_found": ["train"], "share_13gram": 0.3493, "share_13gram_by_file": {"eval": 0.1493, "train": 0.2}, "url_found": [], "url": "https://www.bbc.com/somali/war-53789364"}
+{"i": 122, "headline_found": ["eval", "train"], "share_13gram": 0.4935, "share_13gram_by_file": {"eval": 0.0, "train": 0.4935}, "url_found": [], "url": "https://www.bbc.com/somali/war-40318254"}
+{"i": 123, "headline_found": ["train"], "share_13gram": 0.3102, "share_13gram_by_file": {"eval": 0.0374, "train": 0.2727}, "url_found": [], "url": "https://www.bbc.com/somali/war-53260167"}
+{"i": 124, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/53967886"}
+{"i": 125, "headline_found": ["train"], "share_13gram": 0.2564, "share_13gram_by_file": {"eval": 0.0769, "train": 0.1795}, "url_found": [], "url": "https://www.bbc.com/somali/war-45080188"}
+{"i": 126, "headline_found": ["train"], "share_13gram": 0.3257, "share_13gram_by_file": {"eval": 0.0016, "train": 0.3241}, "url_found": [], "url": "https://www.bbc.com/somali/war-48216897"}
+{"i": 127, "headline_found": [], "share_13gram": 0.3067, "share_13gram_by_file": {"eval": 0.0288, "train": 0.2859}, "url_found": [], "url": "https://www.bbc.com/somali/war-41801265"}
+{"i": 128, "headline_found": ["train"], "share_13gram": 0.4972, "share_13gram_by_file": {"eval": 0.0068, "train": 0.4972}, "url_found": [], "url": "https://www.bbc.com/somali/war-44136894"}
+{"i": 129, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-44914229"}
+{"i": 130, "headline_found": ["train"], "share_13gram": 0.2368, "share_13gram_by_file": {"eval": 0.0, "train": 0.2368}, "url_found": [], "url": "https://www.bbc.com/somali/war-51782746"}
+{"i": 131, "headline_found": ["train"], "share_13gram": 0.3559, "share_13gram_by_file": {"eval": 0.0197, "train": 0.3362}, "url_found": [], "url": "https://www.bbc.com/somali/war-48601542"}
+{"i": 132, "headline_found": ["train"], "share_13gram": 0.1511, "share_13gram_by_file": {"eval": 0.0, "train": 0.1511}, "url_found": [], "url": "https://www.bbc.com/somali/war-39533418"}
+{"i": 133, "headline_found": ["train"], "share_13gram": 0.4681, "share_13gram_by_file": {"eval": 0.034, "train": 0.4342}, "url_found": [], "url": "https://www.bbc.com/somali/war-49388853"}
+{"i": 134, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56451253"}
+{"i": 135, "headline_found": ["train"], "share_13gram": 0.1693, "share_13gram_by_file": {"eval": 0.0374, "train": 0.1586}, "url_found": [], "url": "https://www.bbc.com/somali/war-46199934"}
+{"i": 136, "headline_found": ["train"], "share_13gram": 0.2862, "share_13gram_by_file": {"eval": 0.0308, "train": 0.2554}, "url_found": [], "url": "https://www.bbc.com/somali/war-38132425"}
+{"i": 137, "headline_found": [], "share_13gram": 0.3229, "share_13gram_by_file": {"eval": 0.041, "train": 0.2819}, "url_found": [], "url": "https://www.bbc.com/somali/war-53426713"}
+{"i": 138, "headline_found": ["train"], "share_13gram": 0.235, "share_13gram_by_file": {"eval": 0.0716, "train": 0.1633}, "url_found": [], "url": "https://www.bbc.com/somali/war-43699665"}
+{"i": 139, "headline_found": ["train"], "share_13gram": 0.3945, "share_13gram_by_file": {"eval": 0.2997, "train": 0.1774}, "url_found": [], "url": "https://www.bbc.com/somali/war-42704646"}
+{"i": 140, "headline_found": ["train"], "share_13gram": 0.3534, "share_13gram_by_file": {"eval": 0.0, "train": 0.3534}, "url_found": [], "url": "https://www.bbc.com/somali/43840996"}
+{"i": 141, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-47235391"}
+{"i": 142, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-37335859"}
+{"i": 143, "headline_found": ["train"], "share_13gram": 0.3606, "share_13gram_by_file": {"eval": 0.0, "train": 0.3606}, "url_found": [], "url": "https://www.bbc.com/somali/war-39869070"}
+{"i": 144, "headline_found": ["eval", "train"], "share_13gram": 0.26, "share_13gram_by_file": {"eval": 0.0, "train": 0.26}, "url_found": [], "url": "https://www.bbc.com/somali/war-47927785"}
+{"i": 145, "headline_found": ["train"], "share_13gram": 0.2404, "share_13gram_by_file": {"eval": 0.0, "train": 0.2404}, "url_found": [], "url": "https://www.bbc.com/somali/war-46756930"}
+{"i": 146, "headline_found": ["train"], "share_13gram": 0.1864, "share_13gram_by_file": {"eval": 0.0198, "train": 0.1667}, "url_found": [], "url": "https://www.bbc.com/somali/war-51327829"}
+{"i": 147, "headline_found": ["train"], "share_13gram": 0.177, "share_13gram_by_file": {"eval": 0.0, "train": 0.177}, "url_found": [], "url": "https://www.bbc.com/somali/war-37270286"}
+{"i": 148, "headline_found": ["train"], "share_13gram": 0.3344, "share_13gram_by_file": {"eval": 0.0, "train": 0.3344}, "url_found": [], "url": "https://www.bbc.com/somali/war-41048230"}
+{"i": 149, "headline_found": ["train"], "share_13gram": 0.2094, "share_13gram_by_file": {"eval": 0.0, "train": 0.2094}, "url_found": [], "url": "https://www.bbc.com/somali/war-52353521"}
+{"i": 150, "headline_found": ["train"], "share_13gram": 0.3326, "share_13gram_by_file": {"eval": 0.022, "train": 0.3106}, "url_found": [], "url": "https://www.bbc.com/somali/war-54762775"}
+{"i": 151, "headline_found": ["eval", "train"], "share_13gram": 0.2368, "share_13gram_by_file": {"eval": 0.0079, "train": 0.2368}, "url_found": [], "url": "https://www.bbc.com/somali/war-38896826"}
+{"i": 152, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-54321566"}
+{"i": 153, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56976727"}
+{"i": 154, "headline_found": ["train"], "share_13gram": 0.4074, "share_13gram_by_file": {"eval": 0.0519, "train": 0.3556}, "url_found": [], "url": "https://www.bbc.com/somali/war-43181083"}
+{"i": 155, "headline_found": ["train"], "share_13gram": 0.3382, "share_13gram_by_file": {"eval": 0.0483, "train": 0.2899}, "url_found": [], "url": "https://www.bbc.com/somali/war-49760090"}
+{"i": 156, "headline_found": ["eval", "train"], "share_13gram": 0.1433, "share_13gram_by_file": {"eval": 0.0444, "train": 0.099}, "url_found": [], "url": "https://www.bbc.com/somali/47025242"}
+{"i": 157, "headline_found": ["train"], "share_13gram": 0.2397, "share_13gram_by_file": {"eval": 0.0, "train": 0.2397}, "url_found": [], "url": "https://www.bbc.com/somali/war-54876482"}
+{"i": 158, "headline_found": ["train"], "share_13gram": 0.4707, "share_13gram_by_file": {"eval": 0.0918, "train": 0.3789}, "url_found": [], "url": "https://www.bbc.com/somali/war-45947604"}
+{"i": 159, "headline_found": ["train"], "share_13gram": 0.3251, "share_13gram_by_file": {"eval": 0.0, "train": 0.3251}, "url_found": [], "url": "https://www.bbc.com/somali/39319637"}
+{"i": 160, "headline_found": ["train"], "share_13gram": 0.2701, "share_13gram_by_file": {"eval": 0.0354, "train": 0.2347}, "url_found": [], "url": "https://www.bbc.com/somali/war-47642289"}
+{"i": 161, "headline_found": [], "share_13gram": 0.3493, "share_13gram_by_file": {"eval": 0.0, "train": 0.3493}, "url_found": [], "url": "https://www.bbc.com/somali/war-45925133"}
+{"i": 162, "headline_found": ["train"], "share_13gram": 0.5248, "share_13gram_by_file": {"eval": 0.0, "train": 0.5248}, "url_found": [], "url": "https://www.bbc.com/somali/war-49457522"}
+{"i": 163, "headline_found": ["train"], "share_13gram": 0.2315, "share_13gram_by_file": {"eval": 0.0, "train": 0.2315}, "url_found": [], "url": "https://www.bbc.com/somali/war-47840206"}
+{"i": 164, "headline_found": ["train"], "share_13gram": 0.1747, "share_13gram_by_file": {"eval": 0.006, "train": 0.1687}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-38469645"}
+{"i": 165, "headline_found": ["train"], "share_13gram": 0.276, "share_13gram_by_file": {"eval": 0.086, "train": 0.276}, "url_found": [], "url": "https://www.bbc.com/somali/war-38299506"}
+{"i": 166, "headline_found": ["eval"], "share_13gram": 0.3456, "share_13gram_by_file": {"eval": 0.0, "train": 0.3456}, "url_found": [], "url": "https://www.bbc.com/somali/war-52335989"}
+{"i": 167, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-38673614"}
+{"i": 168, "headline_found": [], "share_13gram": 0.3109, "share_13gram_by_file": {"eval": 0.0348, "train": 0.2761}, "url_found": [], "url": "https://www.bbc.com/somali/53590777"}
+{"i": 169, "headline_found": ["train"], "share_13gram": 0.1222, "share_13gram_by_file": {"eval": 0.0, "train": 0.1222}, "url_found": [], "url": "https://www.bbc.com/somali/war-40604355"}
+{"i": 170, "headline_found": ["train"], "share_13gram": 0.3249, "share_13gram_by_file": {"eval": 0.0, "train": 0.3249}, "url_found": [], "url": "https://www.bbc.com/somali/war-46514190"}
+{"i": 171, "headline_found": ["train"], "share_13gram": 0.2176, "share_13gram_by_file": {"eval": 0.0344, "train": 0.2176}, "url_found": [], "url": "https://www.bbc.com/somali/war-39065494"}
+{"i": 172, "headline_found": ["train"], "share_13gram": 0.4, "share_13gram_by_file": {"eval": 0.0136, "train": 0.4}, "url_found": [], "url": "https://www.bbc.com/somali/war-54144776"}
+{"i": 173, "headline_found": ["train"], "share_13gram": 0.4667, "share_13gram_by_file": {"eval": 0.1407, "train": 0.3259}, "url_found": [], "url": "https://www.bbc.com/somali/43369573"}
+{"i": 174, "headline_found": ["eval", "train"], "share_13gram": 0.2991, "share_13gram_by_file": {"eval": 0.0, "train": 0.2991}, "url_found": [], "url": "https://www.bbc.com/somali/war-38504667"}
+{"i": 175, "headline_found": ["eval", "train"], "share_13gram": 0.3143, "share_13gram_by_file": {"eval": 0.0643, "train": 0.25}, "url_found": [], "url": "https://www.bbc.com/somali/war-49379694"}
+{"i": 176, "headline_found": ["train"], "share_13gram": 0.2775, "share_13gram_by_file": {"eval": 0.0, "train": 0.2775}, "url_found": [], "url": "https://www.bbc.com/somali/38991286"}
+{"i": 177, "headline_found": ["eval", "train"], "share_13gram": 0.4567, "share_13gram_by_file": {"eval": 0.126, "train": 0.3307}, "url_found": [], "url": "https://www.bbc.com/somali/war-42319687"}
+{"i": 178, "headline_found": ["eval", "train"], "share_13gram": 0.29, "share_13gram_by_file": {"eval": 0.0093, "train": 0.2807}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-41071787"}
+{"i": 179, "headline_found": ["train"], "share_13gram": 0.3605, "share_13gram_by_file": {"eval": 0.0, "train": 0.3605}, "url_found": [], "url": "https://www.bbc.com/somali/war-48800475"}
+{"i": 180, "headline_found": ["train"], "share_13gram": 0.2169, "share_13gram_by_file": {"eval": 0.0, "train": 0.2169}, "url_found": [], "url": "https://www.bbc.com/somali/war-52973023"}
+{"i": 181, "headline_found": ["train"], "share_13gram": 0.3168, "share_13gram_by_file": {"eval": 0.0, "train": 0.3168}, "url_found": [], "url": "https://www.bbc.com/somali/war-49194958"}
+{"i": 182, "headline_found": ["eval", "train"], "share_13gram": 0.3481, "share_13gram_by_file": {"eval": 0.0, "train": 0.3481}, "url_found": [], "url": "https://www.bbc.com/somali/39995580"}
+{"i": 183, "headline_found": ["eval", "train"], "share_13gram": 0.4777, "share_13gram_by_file": {"eval": 0.0, "train": 0.4777}, "url_found": [], "url": "https://www.bbc.com/somali/war-40721784"}
+{"i": 184, "headline_found": ["train"], "share_13gram": 0.4512, "share_13gram_by_file": {"eval": 0.033, "train": 0.4182}, "url_found": [], "url": "https://www.bbc.com/somali/war-41185504"}
+{"i": 185, "headline_found": ["train"], "share_13gram": 0.5026, "share_13gram_by_file": {"eval": 0.0, "train": 0.5026}, "url_found": [], "url": "https://www.bbc.com/somali/war-39014460"}
+{"i": 186, "headline_found": ["eval", "train"], "share_13gram": 0.2743, "share_13gram_by_file": {"eval": 0.0, "train": 0.2743}, "url_found": [], "url": "https://www.bbc.com/somali/41839377"}
+{"i": 187, "headline_found": ["train"], "share_13gram": 0.4111, "share_13gram_by_file": {"eval": 0.0525, "train": 0.3586}, "url_found": [], "url": "https://www.bbc.com/somali/war-52569730"}
+{"i": 188, "headline_found": ["train"], "share_13gram": 0.4248, "share_13gram_by_file": {"eval": 0.0654, "train": 0.4248}, "url_found": [], "url": "https://www.bbc.com/somali/46403938"}
+{"i": 189, "headline_found": ["train"], "share_13gram": 0.2631, "share_13gram_by_file": {"eval": 0.0135, "train": 0.2631}, "url_found": [], "url": "https://www.bbc.com/somali/war-48422146"}
+{"i": 190, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-44623339"}
+{"i": 191, "headline_found": ["train"], "share_13gram": 0.3262, "share_13gram_by_file": {"eval": 0.0, "train": 0.3262}, "url_found": [], "url": "https://www.bbc.com/somali/war-50644045"}
+{"i": 192, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-39919209"}
+{"i": 193, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56841167"}
+{"i": 194, "headline_found": ["train"], "share_13gram": 0.2575, "share_13gram_by_file": {"eval": 0.0853, "train": 0.1722}, "url_found": [], "url": "https://www.bbc.com/somali/war-47905350"}
+{"i": 195, "headline_found": [], "share_13gram": 0.3248, "share_13gram_by_file": {"eval": 0.1051, "train": 0.2739}, "url_found": [], "url": "https://www.bbc.com/somali/war-42335833"}
+{"i": 196, "headline_found": ["train"], "share_13gram": 0.2484, "share_13gram_by_file": {"eval": 0.0206, "train": 0.2278}, "url_found": [], "url": "https://www.bbc.com/somali/war-50258708"}
+{"i": 197, "headline_found": ["train"], "share_13gram": 0.2812, "share_13gram_by_file": {"eval": 0.0257, "train": 0.2554}, "url_found": [], "url": "https://www.bbc.com/somali/49679424"}
+{"i": 198, "headline_found": ["train"], "share_13gram": 0.3703, "share_13gram_by_file": {"eval": 0.1071, "train": 0.2632}, "url_found": [], "url": "https://www.bbc.com/somali/war-45258854"}
+{"i": 199, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-48740545"}
+{"i": 200, "headline_found": ["train"], "share_13gram": 0.4201, "share_13gram_by_file": {"eval": 0.1413, "train": 0.4126}, "url_found": [], "url": "https://www.bbc.com/somali/war-44922724"}
+{"i": 201, "headline_found": ["train"], "share_13gram": 0.3256, "share_13gram_by_file": {"eval": 0.0133, "train": 0.3189}, "url_found": [], "url": "https://www.bbc.com/somali/war-52779607"}
+{"i": 202, "headline_found": ["eval", "train"], "share_13gram": 0.0939, "share_13gram_by_file": {"eval": 0.0, "train": 0.0939}, "url_found": [], "url": "https://www.bbc.com/somali/war-38927456"}
+{"i": 203, "headline_found": ["eval", "train"], "share_13gram": 0.2828, "share_13gram_by_file": {"eval": 0.0, "train": 0.2828}, "url_found": [], "url": "https://www.bbc.com/somali/war-39125689"}
+{"i": 204, "headline_found": ["train"], "share_13gram": 0.2531, "share_13gram_by_file": {"eval": 0.0, "train": 0.2531}, "url_found": [], "url": "https://www.bbc.com/somali/war-49379692"}
+{"i": 205, "headline_found": ["train"], "share_13gram": 0.212, "share_13gram_by_file": {"eval": 0.053, "train": 0.159}, "url_found": [], "url": "https://www.bbc.com/somali/war-49750750"}
+{"i": 206, "headline_found": [], "share_13gram": 0.4634, "share_13gram_by_file": {"eval": 0.078, "train": 0.3854}, "url_found": [], "url": "https://www.bbc.com/somali/war-37283650"}
+{"i": 207, "headline_found": ["train"], "share_13gram": 0.3463, "share_13gram_by_file": {"eval": 0.0146, "train": 0.3317}, "url_found": [], "url": "https://www.bbc.com/somali/war-45934043"}
+{"i": 208, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56862578"}
+{"i": 209, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55442093"}
+{"i": 210, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56826679"}
+{"i": 211, "headline_found": ["eval", "train"], "share_13gram": 0.0735, "share_13gram_by_file": {"eval": 0.0, "train": 0.0735}, "url_found": [], "url": "https://www.bbc.com/somali/war-41080156"}
+{"i": 212, "headline_found": [], "share_13gram": 0.4522, "share_13gram_by_file": {"eval": 0.0756, "train": 0.3766}, "url_found": [], "url": "https://www.bbc.com/somali/war-55136055"}
+{"i": 213, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55197977"}
+{"i": 214, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-47921239"}
+{"i": 215, "headline_found": ["train"], "share_13gram": 0.4471, "share_13gram_by_file": {"eval": 0.1106, "train": 0.3365}, "url_found": [], "url": "https://www.bbc.com/somali/39189234"}
+{"i": 216, "headline_found": ["train"], "share_13gram": 0.585, "share_13gram_by_file": {"eval": 0.0, "train": 0.585}, "url_found": [], "url": "https://www.bbc.com/somali/war-43369574"}
+{"i": 217, "headline_found": ["eval", "train"], "share_13gram": 0.4721, "share_13gram_by_file": {"eval": 0.0, "train": 0.4721}, "url_found": [], "url": "https://www.bbc.com/somali/war-48449787"}
+{"i": 218, "headline_found": ["train"], "share_13gram": 0.2218, "share_13gram_by_file": {"eval": 0.0, "train": 0.2218}, "url_found": [], "url": "https://www.bbc.com/somali/war-44881177"}
+{"i": 219, "headline_found": ["train"], "share_13gram": 0.0899, "share_13gram_by_file": {"eval": 0.0, "train": 0.0899}, "url_found": [], "url": "https://www.bbc.com/somali/war-38564743"}
+{"i": 220, "headline_found": ["eval", "train"], "share_13gram": 0.0465, "share_13gram_by_file": {"eval": 0.0, "train": 0.0465}, "url_found": [], "url": "https://www.bbc.com/somali/war-39149785"}
+{"i": 221, "headline_found": [], "share_13gram": 0.4502, "share_13gram_by_file": {"eval": 0.0853, "train": 0.3886}, "url_found": [], "url": "https://www.bbc.com/somali/war-45430123"}
+{"i": 222, "headline_found": ["train"], "share_13gram": 0.2195, "share_13gram_by_file": {"eval": 0.0, "train": 0.2195}, "url_found": [], "url": "https://www.bbc.com/somali/war-54843102"}
+{"i": 223, "headline_found": ["eval", "train"], "share_13gram": 0.3785, "share_13gram_by_file": {"eval": 0.0, "train": 0.3785}, "url_found": [], "url": "https://www.bbc.com/somali/war-42533727"}
+{"i": 224, "headline_found": [], "share_13gram": 0.4007, "share_13gram_by_file": {"eval": 0.065, "train": 0.4007}, "url_found": [], "url": "https://www.bbc.com/somali/war-52947577"}
+{"i": 225, "headline_found": ["train"], "share_13gram": 0.435, "share_13gram_by_file": {"eval": 0.0, "train": 0.435}, "url_found": [], "url": "https://www.bbc.com/somali/war-43877610"}
+{"i": 226, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55409094"}
+{"i": 227, "headline_found": ["eval", "train"], "share_13gram": 0.2602, "share_13gram_by_file": {"eval": 0.0, "train": 0.2602}, "url_found": [], "url": "https://www.bbc.com/somali/war-49155264"}
+{"i": 228, "headline_found": ["train"], "share_13gram": 0.1686, "share_13gram_by_file": {"eval": 0.0, "train": 0.1686}, "url_found": [], "url": "https://www.bbc.com/somali/war-39440585"}
+{"i": 229, "headline_found": ["train"], "share_13gram": 0.3443, "share_13gram_by_file": {"eval": 0.0379, "train": 0.3064}, "url_found": [], "url": "https://www.bbc.com/somali/war-45193931"}
+{"i": 230, "headline_found": ["eval", "train"], "share_13gram": 0.2554, "share_13gram_by_file": {"eval": 0.0, "train": 0.2554}, "url_found": [], "url": "https://www.bbc.com/somali/war-51350047"}
+{"i": 231, "headline_found": ["eval", "train"], "share_13gram": 0.4039, "share_13gram_by_file": {"eval": 0.0, "train": 0.4039}, "url_found": [], "url": "https://www.bbc.com/somali/war-44249433"}
+{"i": 232, "headline_found": ["eval", "train"], "share_13gram": 0.4387, "share_13gram_by_file": {"eval": 0.0802, "train": 0.3585}, "url_found": [], "url": "https://www.bbc.com/somali/war-37539884"}
+{"i": 233, "headline_found": [], "share_13gram": 0.425, "share_13gram_by_file": {"eval": 0.09, "train": 0.335}, "url_found": [], "url": "https://www.bbc.com/somali/war-44934545"}
+{"i": 234, "headline_found": ["train"], "share_13gram": 0.3264, "share_13gram_by_file": {"eval": 0.0, "train": 0.3264}, "url_found": [], "url": "https://www.bbc.com/somali/war-43967173"}
+{"i": 235, "headline_found": ["train"], "share_13gram": 0.2723, "share_13gram_by_file": {"eval": 0.0, "train": 0.2723}, "url_found": [], "url": "https://www.bbc.com/somali/40809726"}
+{"i": 236, "headline_found": ["eval", "train"], "share_13gram": 0.2855, "share_13gram_by_file": {"eval": 0.0, "train": 0.2855}, "url_found": [], "url": "https://www.bbc.com/somali/war-54807131"}
+{"i": 237, "headline_found": ["train"], "share_13gram": 0.5526, "share_13gram_by_file": {"eval": 0.0698, "train": 0.5044}, "url_found": [], "url": "https://www.bbc.com/somali/war-41084958"}
+{"i": 238, "headline_found": ["train"], "share_13gram": 0.2712, "share_13gram_by_file": {"eval": 0.0, "train": 0.2712}, "url_found": [], "url": "https://www.bbc.com/somali/war-45421275"}
+{"i": 239, "headline_found": [], "share_13gram": 0.1919, "share_13gram_by_file": {"eval": 0.0, "train": 0.1919}, "url_found": [], "url": "https://www.bbc.com/somali/war-45433785"}
+{"i": 240, "headline_found": [], "share_13gram": 0.2244, "share_13gram_by_file": {"eval": 0.0545, "train": 0.1699}, "url_found": [], "url": "https://www.bbc.com/somali/war-42350136"}
+{"i": 241, "headline_found": ["train"], "share_13gram": 0.1951, "share_13gram_by_file": {"eval": 0.0244, "train": 0.1707}, "url_found": [], "url": "https://www.bbc.com/somali/war-51803044"}
+{"i": 242, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-45321283"}
+{"i": 243, "headline_found": ["train"], "share_13gram": 0.5628, "share_13gram_by_file": {"eval": 0.0833, "train": 0.4794}, "url_found": [], "url": "https://www.bbc.com/somali/war-41432104"}
+{"i": 244, "headline_found": [], "share_13gram": 0.2043, "share_13gram_by_file": {"eval": 0.0, "train": 0.2043}, "url_found": [], "url": "https://www.bbc.com/somali/war-38677580"}
+{"i": 245, "headline_found": ["eval", "train"], "share_13gram": 0.2768, "share_13gram_by_file": {"eval": 0.0, "train": 0.2768}, "url_found": [], "url": "https://www.bbc.com/somali/war-50078176"}
+{"i": 246, "headline_found": ["train"], "share_13gram": 0.1788, "share_13gram_by_file": {"eval": 0.0, "train": 0.1788}, "url_found": [], "url": "https://www.bbc.com/somali/41450346"}
+{"i": 247, "headline_found": ["train"], "share_13gram": 0.3758, "share_13gram_by_file": {"eval": 0.0537, "train": 0.3758}, "url_found": [], "url": "https://www.bbc.com/somali/war-37868923"}
+{"i": 248, "headline_found": ["train"], "share_13gram": 0.4531, "share_13gram_by_file": {"eval": 0.0, "train": 0.4531}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-51424622"}
+{"i": 249, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-49684373"}
+{"i": 250, "headline_found": ["train"], "share_13gram": 0.311, "share_13gram_by_file": {"eval": 0.0, "train": 0.311}, "url_found": [], "url": "https://www.bbc.com/somali/war-38881490"}
+{"i": 251, "headline_found": ["train"], "share_13gram": 0.4907, "share_13gram_by_file": {"eval": 0.0514, "train": 0.4494}, "url_found": [], "url": "https://www.bbc.com/somali/war-48655040"}
+{"i": 252, "headline_found": ["train"], "share_13gram": 0.3531, "share_13gram_by_file": {"eval": 0.0, "train": 0.3531}, "url_found": [], "url": "https://www.bbc.com/somali/war-49369002"}
+{"i": 253, "headline_found": ["eval", "train"], "share_13gram": 0.3442, "share_13gram_by_file": {"eval": 0.0, "train": 0.3442}, "url_found": [], "url": "https://www.bbc.com/somali/39176368"}
+{"i": 254, "headline_found": ["train"], "share_13gram": 0.2389, "share_13gram_by_file": {"eval": 0.0, "train": 0.2389}, "url_found": [], "url": "https://www.bbc.com/somali/war-38158171"}
+{"i": 255, "headline_found": ["eval", "train"], "share_13gram": 0.1306, "share_13gram_by_file": {"eval": 0.0, "train": 0.1306}, "url_found": [], "url": "https://www.bbc.com/somali/war-38592087"}
+{"i": 256, "headline_found": ["train"], "share_13gram": 0.2068, "share_13gram_by_file": {"eval": 0.0055, "train": 0.2013}, "url_found": [], "url": "https://www.bbc.com/somali/war-48544996"}
+{"i": 257, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-47958335"}
+{"i": 258, "headline_found": ["train"], "share_13gram": 0.2697, "share_13gram_by_file": {"eval": 0.0788, "train": 0.1909}, "url_found": [], "url": "https://www.bbc.com/somali/war-53437067"}
+{"i": 259, "headline_found": [], "share_13gram": 0.0889, "share_13gram_by_file": {"eval": 0.0, "train": 0.0889}, "url_found": [], "url": "https://www.bbc.com/somali/war-42276017"}
+{"i": 260, "headline_found": ["train"], "share_13gram": 0.4631, "share_13gram_by_file": {"eval": 0.0, "train": 0.4631}, "url_found": [], "url": "https://www.bbc.com/somali/war-53825543"}
+{"i": 261, "headline_found": ["train"], "share_13gram": 0.1779, "share_13gram_by_file": {"eval": 0.0, "train": 0.1779}, "url_found": [], "url": "https://www.bbc.com/somali/war-37331750"}
+{"i": 262, "headline_found": [], "share_13gram": 0.1447, "share_13gram_by_file": {"eval": 0.0161, "train": 0.1447}, "url_found": [], "url": "https://www.bbc.com/somali/44571090"}
+{"i": 263, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-54316736"}
+{"i": 264, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56716810"}
+{"i": 265, "headline_found": ["train"], "share_13gram": 0.4196, "share_13gram_by_file": {"eval": 0.0415, "train": 0.4129}, "url_found": [], "url": "https://www.bbc.com/somali/war-44020989"}
+{"i": 266, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55112444"}
+{"i": 267, "headline_found": [], "share_13gram": 0.2546, "share_13gram_by_file": {"eval": 0.0, "train": 0.2546}, "url_found": [], "url": "https://www.bbc.com/somali/war-39112071"}
+{"i": 268, "headline_found": ["train"], "share_13gram": 0.2424, "share_13gram_by_file": {"eval": 0.0229, "train": 0.2195}, "url_found": [], "url": "https://www.bbc.com/somali/war-47440675"}
+{"i": 269, "headline_found": ["eval", "train"], "share_13gram": 0.4821, "share_13gram_by_file": {"eval": 0.0, "train": 0.4821}, "url_found": [], "url": "https://www.bbc.com/somali/war-38495304"}
+{"i": 270, "headline_found": ["train"], "share_13gram": 0.4585, "share_13gram_by_file": {"eval": 0.1329, "train": 0.4186}, "url_found": [], "url": "https://www.bbc.com/somali/war-45574192"}
+{"i": 271, "headline_found": ["train"], "share_13gram": 0.2719, "share_13gram_by_file": {"eval": 0.0102, "train": 0.2617}, "url_found": [], "url": "https://www.bbc.com/somali/war-49136747"}
+{"i": 272, "headline_found": ["train"], "share_13gram": 0.3039, "share_13gram_by_file": {"eval": 0.0055, "train": 0.2983}, "url_found": [], "url": "https://www.bbc.com/somali/war-38992132"}
+{"i": 273, "headline_found": ["train"], "share_13gram": 0.6087, "share_13gram_by_file": {"eval": 0.0725, "train": 0.5362}, "url_found": [], "url": "https://www.bbc.com/somali/war-44510750"}
+{"i": 274, "headline_found": ["train"], "share_13gram": 0.2569, "share_13gram_by_file": {"eval": 0.0435, "train": 0.2134}, "url_found": [], "url": "https://www.bbc.com/somali/war-43283908"}
+{"i": 275, "headline_found": ["train"], "share_13gram": 0.3426, "share_13gram_by_file": {"eval": 0.0, "train": 0.3426}, "url_found": [], "url": "https://www.bbc.com/somali/war-41334643"}
+{"i": 276, "headline_found": ["eval", "train"], "share_13gram": 0.2802, "share_13gram_by_file": {"eval": 0.1268, "train": 0.1681}, "url_found": [], "url": "https://www.bbc.com/somali/war-39945231"}
+{"i": 277, "headline_found": ["train"], "share_13gram": 0.2755, "share_13gram_by_file": {"eval": 0.0204, "train": 0.2551}, "url_found": [], "url": "https://www.bbc.com/somali/war-51340994"}
+{"i": 278, "headline_found": ["train"], "share_13gram": 0.3392, "share_13gram_by_file": {"eval": 0.0765, "train": 0.2627}, "url_found": [], "url": "https://www.bbc.com/somali/war-50059709"}
+{"i": 279, "headline_found": ["train"], "share_13gram": 0.2808, "share_13gram_by_file": {"eval": 0.1731, "train": 0.1077}, "url_found": [], "url": "https://www.bbc.com/somali/war-43426762"}
+{"i": 280, "headline_found": ["train"], "share_13gram": 0.3271, "share_13gram_by_file": {"eval": 0.0047, "train": 0.3225}, "url_found": [], "url": "https://www.bbc.com/somali/war-52280817"}
+{"i": 281, "headline_found": ["train"], "share_13gram": 0.1175, "share_13gram_by_file": {"eval": 0.0, "train": 0.1175}, "url_found": [], "url": "https://www.bbc.com/somali/war-38528302"}
+{"i": 282, "headline_found": ["train"], "share_13gram": 0.1571, "share_13gram_by_file": {"eval": 0.0, "train": 0.1571}, "url_found": [], "url": "https://www.bbc.com/somali/war/2014/11/141107_happiness_research"}
+{"i": 283, "headline_found": ["eval", "train"], "share_13gram": 0.272, "share_13gram_by_file": {"eval": 0.0665, "train": 0.2233}, "url_found": [], "url": "https://www.bbc.com/somali/war-51416245"}
+{"i": 284, "headline_found": ["train"], "share_13gram": 0.244, "share_13gram_by_file": {"eval": 0.0, "train": 0.244}, "url_found": [], "url": "https://www.bbc.com/somali/war-51922806"}
+{"i": 285, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-47849553"}
+{"i": 286, "headline_found": ["train"], "share_13gram": 0.4483, "share_13gram_by_file": {"eval": 0.0, "train": 0.4483}, "url_found": [], "url": "https://www.bbc.com/somali/47121109"}
+{"i": 287, "headline_found": ["eval", "train"], "share_13gram": 0.2873, "share_13gram_by_file": {"eval": 0.0, "train": 0.2873}, "url_found": [], "url": "https://www.bbc.com/somali/war-43476932"}
+{"i": 288, "headline_found": [], "share_13gram": 0.4108, "share_13gram_by_file": {"eval": 0.0788, "train": 0.332}, "url_found": [], "url": "https://www.bbc.com/somali/47855712"}
+{"i": 289, "headline_found": ["train"], "share_13gram": 0.125, "share_13gram_by_file": {"eval": 0.0, "train": 0.125}, "url_found": [], "url": "https://www.bbc.com/somali/war-53774919"}
+{"i": 290, "headline_found": ["eval", "train"], "share_13gram": 0.3544, "share_13gram_by_file": {"eval": 0.0, "train": 0.3544}, "url_found": [], "url": "https://www.bbc.com/somali/war-40351500"}
+{"i": 291, "headline_found": ["train"], "share_13gram": 0.256, "share_13gram_by_file": {"eval": 0.0, "train": 0.256}, "url_found": [], "url": "https://www.bbc.com/somali/war-48716298"}
+{"i": 292, "headline_found": ["train"], "share_13gram": 0.1375, "share_13gram_by_file": {"eval": 0.0, "train": 0.1375}, "url_found": [], "url": "https://www.bbc.com/somali/war-40528479"}
+{"i": 293, "headline_found": ["train"], "share_13gram": 0.1479, "share_13gram_by_file": {"eval": 0.0, "train": 0.1479}, "url_found": [], "url": "https://www.bbc.com/somali/war-44068608"}
+{"i": 294, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-54904596"}
+{"i": 295, "headline_found": ["train"], "share_13gram": 0.2199, "share_13gram_by_file": {"eval": 0.0, "train": 0.2199}, "url_found": [], "url": "https://www.bbc.com/somali/war-43425971"}
+{"i": 296, "headline_found": ["train"], "share_13gram": 0.2363, "share_13gram_by_file": {"eval": 0.0, "train": 0.2363}, "url_found": [], "url": "https://www.bbc.com/somali/war-40322690"}
+{"i": 297, "headline_found": ["train"], "share_13gram": 0.4128, "share_13gram_by_file": {"eval": 0.0, "train": 0.4128}, "url_found": [], "url": "https://www.bbc.com/somali/war-48901263"}
+{"i": 298, "headline_found": ["eval", "train"], "share_13gram": 0.386, "share_13gram_by_file": {"eval": 0.038, "train": 0.383}, "url_found": [], "url": "https://www.bbc.com/somali/war-50027673"}
+{"i": 299, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-49675314"}
+{"i": 300, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56924674"}
+{"i": 301, "headline_found": ["train"], "share_13gram": 0.2993, "share_13gram_by_file": {"eval": 0.0, "train": 0.2993}, "url_found": [], "url": "https://www.bbc.com/somali/war-43657066"}
+{"i": 302, "headline_found": ["eval"], "share_13gram": 0.127, "share_13gram_by_file": {"eval": 0.0615, "train": 0.0656}, "url_found": [], "url": "https://www.bbc.com/somali/war-47288246"}
+{"i": 303, "headline_found": ["train"], "share_13gram": 0.2148, "share_13gram_by_file": {"eval": 0.0951, "train": 0.1197}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-41357973"}
+{"i": 304, "headline_found": ["train"], "share_13gram": 0.4622, "share_13gram_by_file": {"eval": 0.0, "train": 0.4622}, "url_found": [], "url": "https://www.bbc.com/somali/war-45048796"}
+{"i": 305, "headline_found": ["train"], "share_13gram": 0.2842, "share_13gram_by_file": {"eval": 0.0, "train": 0.2842}, "url_found": [], "url": "https://www.bbc.com/somali/war-39124464"}
+{"i": 306, "headline_found": ["train"], "share_13gram": 0.2857, "share_13gram_by_file": {"eval": 0.0, "train": 0.2857}, "url_found": [], "url": "https://www.bbc.com/somali/war-41097574"}
+{"i": 307, "headline_found": ["train"], "share_13gram": 0.3716, "share_13gram_by_file": {"eval": 0.0281, "train": 0.3436}, "url_found": [], "url": "https://www.bbc.com/somali/war-52364381"}
+{"i": 308, "headline_found": ["train"], "share_13gram": 0.3532, "share_13gram_by_file": {"eval": 0.0, "train": 0.3532}, "url_found": [], "url": "https://www.bbc.com/somali/war-52962170"}
+{"i": 309, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/39094801"}
+{"i": 310, "headline_found": ["train"], "share_13gram": 0.3957, "share_13gram_by_file": {"eval": 0.0, "train": 0.3957}, "url_found": [], "url": "https://www.bbc.com/somali/war-55668118"}
+{"i": 311, "headline_found": [], "share_13gram": 0.0976, "share_13gram_by_file": {"eval": 0.0, "train": 0.0976}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-46015229"}
+{"i": 312, "headline_found": ["train"], "share_13gram": 0.0791, "share_13gram_by_file": {"eval": 0.0, "train": 0.0791}, "url_found": [], "url": "https://www.bbc.com/somali/war-48273030"}
+{"i": 313, "headline_found": ["train"], "share_13gram": 0.0437, "share_13gram_by_file": {"eval": 0.0071, "train": 0.0437}, "url_found": [], "url": "https://www.bbc.com/somali/war-48259027"}
+{"i": 314, "headline_found": ["eval", "train"], "share_13gram": 0.3071, "share_13gram_by_file": {"eval": 0.0929, "train": 0.2714}, "url_found": [], "url": "https://www.bbc.com/somali/war-41650138"}
+{"i": 315, "headline_found": [], "share_13gram": 0.1622, "share_13gram_by_file": {"eval": 0.0, "train": 0.1622}, "url_found": [], "url": "https://www.bbc.com/somali/war-44623341"}
+{"i": 316, "headline_found": ["eval"], "share_13gram": 0.2606, "share_13gram_by_file": {"eval": 0.0349, "train": 0.2256}, "url_found": [], "url": "https://www.bbc.com/somali/war-52858568"}
+{"i": 317, "headline_found": ["train"], "share_13gram": 0.1286, "share_13gram_by_file": {"eval": 0.0, "train": 0.1286}, "url_found": [], "url": "https://www.bbc.com/somali/war-41444167"}
+{"i": 318, "headline_found": ["train"], "share_13gram": 0.3034, "share_13gram_by_file": {"eval": 0.0, "train": 0.3034}, "url_found": [], "url": "https://www.bbc.com/somali/war-43085075"}
+{"i": 319, "headline_found": [], "share_13gram": 0.1241, "share_13gram_by_file": {"eval": 0.0, "train": 0.1241}, "url_found": [], "url": "https://www.bbc.com/somali/war-46088275"}
+{"i": 320, "headline_found": [], "share_13gram": 0.0234, "share_13gram_by_file": {"eval": 0.0047, "train": 0.0188}, "url_found": [], "url": "https://www.bbc.com/somali/war-55706615"}
+{"i": 321, "headline_found": ["train"], "share_13gram": 0.34, "share_13gram_by_file": {"eval": 0.0, "train": 0.34}, "url_found": [], "url": "https://www.bbc.com/somali/war-45672532"}
+{"i": 322, "headline_found": ["train"], "share_13gram": 0.4274, "share_13gram_by_file": {"eval": 0.029, "train": 0.3983}, "url_found": [], "url": "https://www.bbc.com/somali/47458409"}
+{"i": 323, "headline_found": ["train"], "share_13gram": 0.4415, "share_13gram_by_file": {"eval": 0.0439, "train": 0.3977}, "url_found": [], "url": "https://www.bbc.com/somali/51290374"}
+{"i": 324, "headline_found": ["eval"], "share_13gram": 0.3208, "share_13gram_by_file": {"eval": 0.1057, "train": 0.2151}, "url_found": [], "url": "https://www.bbc.com/somali/war-47425990"}
+{"i": 325, "headline_found": [], "share_13gram": 0.1439, "share_13gram_by_file": {"eval": 0.0, "train": 0.1439}, "url_found": [], "url": "https://www.bbc.com/somali/war-39403308"}
+{"i": 326, "headline_found": ["train"], "share_13gram": 0.3623, "share_13gram_by_file": {"eval": 0.0, "train": 0.3623}, "url_found": [], "url": "https://www.bbc.com/somali/war-54838790"}
+{"i": 327, "headline_found": [], "share_13gram": 0.1301, "share_13gram_by_file": {"eval": 0.0, "train": 0.1301}, "url_found": [], "url": "https://www.bbc.com/somali/war-42590508"}
+{"i": 328, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-44719867"}
+{"i": 329, "headline_found": ["train"], "share_13gram": 0.4683, "share_13gram_by_file": {"eval": 0.0595, "train": 0.4683}, "url_found": [], "url": "https://www.bbc.com/somali/war-42759750"}
+{"i": 330, "headline_found": ["train"], "share_13gram": 0.3027, "share_13gram_by_file": {"eval": 0.0, "train": 0.3027}, "url_found": [], "url": "https://www.bbc.com/somali/war-44467932"}
+{"i": 331, "headline_found": [], "share_13gram": 0.2543, "share_13gram_by_file": {"eval": 0.0, "train": 0.2543}, "url_found": [], "url": "https://www.bbc.com/somali/war-47764071"}
+{"i": 332, "headline_found": ["train"], "share_13gram": 0.3371, "share_13gram_by_file": {"eval": 0.0543, "train": 0.3371}, "url_found": [], "url": "https://www.bbc.com/somali/war-46539342"}
+{"i": 333, "headline_found": ["train"], "share_13gram": 0.3816, "share_13gram_by_file": {"eval": 0.0, "train": 0.3816}, "url_found": [], "url": "https://www.bbc.com/somali/war-55015237"}
+{"i": 334, "headline_found": ["train"], "share_13gram": 0.2888, "share_13gram_by_file": {"eval": 0.0, "train": 0.2888}, "url_found": [], "url": "https://www.bbc.com/somali/45338341"}
+{"i": 335, "headline_found": ["train"], "share_13gram": 0.4031, "share_13gram_by_file": {"eval": 0.0662, "train": 0.3369}, "url_found": [], "url": "https://www.bbc.com/somali/war-50698220"}
+{"i": 336, "headline_found": ["train"], "share_13gram": 0.7106, "share_13gram_by_file": {"eval": 0.0256, "train": 0.7106}, "url_found": [], "url": "https://www.bbc.com/somali/war-48877832"}
+{"i": 337, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56348273"}
+{"i": 338, "headline_found": ["train"], "share_13gram": 0.3325, "share_13gram_by_file": {"eval": 0.0, "train": 0.3325}, "url_found": [], "url": "https://www.bbc.com/somali/war-50592577"}
+{"i": 339, "headline_found": ["train"], "share_13gram": 0.1885, "share_13gram_by_file": {"eval": 0.0, "train": 0.1885}, "url_found": [], "url": "https://www.bbc.com/somali/war-46002433"}
+{"i": 340, "headline_found": ["train"], "share_13gram": 0.3932, "share_13gram_by_file": {"eval": 0.0241, "train": 0.3852}, "url_found": [], "url": "https://www.bbc.com/somali/war-46416891"}
+{"i": 341, "headline_found": [], "share_13gram": 0.3433, "share_13gram_by_file": {"eval": 0.0, "train": 0.3433}, "url_found": [], "url": "https://www.bbc.com/somali/war-49356138"}
+{"i": 342, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-41438727"}
+{"i": 343, "headline_found": ["train"], "share_13gram": 0.1925, "share_13gram_by_file": {"eval": 0.0089, "train": 0.1836}, "url_found": [], "url": "https://www.bbc.com/somali/war-45206132"}
+{"i": 344, "headline_found": ["train"], "share_13gram": 0.3179, "share_13gram_by_file": {"eval": 0.0, "train": 0.3179}, "url_found": [], "url": "https://www.bbc.com/somali/war-44530153"}
+{"i": 345, "headline_found": ["train"], "share_13gram": 0.3878, "share_13gram_by_file": {"eval": 0.0408, "train": 0.3469}, "url_found": [], "url": "https://www.bbc.com/somali/war-38515836"}
+{"i": 346, "headline_found": ["train"], "share_13gram": 0.4371, "share_13gram_by_file": {"eval": 0.0, "train": 0.4371}, "url_found": [], "url": "https://www.bbc.com/somali/47187564"}
+{"i": 347, "headline_found": ["eval", "train"], "share_13gram": 0.2321, "share_13gram_by_file": {"eval": 0.0066, "train": 0.2255}, "url_found": [], "url": "https://www.bbc.com/somali/war-51987418"}
+{"i": 348, "headline_found": ["train"], "share_13gram": 0.3643, "share_13gram_by_file": {"eval": 0.0353, "train": 0.329}, "url_found": [], "url": "https://www.bbc.com/somali/war-42256587"}
+{"i": 349, "headline_found": [], "share_13gram": 0.257, "share_13gram_by_file": {"eval": 0.0128, "train": 0.2442}, "url_found": [], "url": "https://www.bbc.com/somali/war-50198712"}
+{"i": 350, "headline_found": ["train"], "share_13gram": 0.6605, "share_13gram_by_file": {"eval": 0.2331, "train": 0.4622}, "url_found": [], "url": "https://www.bbc.com/somali/war-45951969"}
+{"i": 351, "headline_found": [], "share_13gram": 0.3064, "share_13gram_by_file": {"eval": 0.0062, "train": 0.3002}, "url_found": [], "url": "https://www.bbc.com/somali/war-53512619"}
+{"i": 352, "headline_found": ["train"], "share_13gram": 0.268, "share_13gram_by_file": {"eval": 0.0898, "train": 0.1782}, "url_found": [], "url": "https://www.bbc.com/somali/war-46269854"}
+{"i": 353, "headline_found": ["train"], "share_13gram": 0.2912, "share_13gram_by_file": {"eval": 0.0824, "train": 0.2582}, "url_found": [], "url": "https://www.bbc.com/somali/war-43961669"}
+{"i": 354, "headline_found": ["train"], "share_13gram": 0.3139, "share_13gram_by_file": {"eval": 0.1245, "train": 0.1894}, "url_found": [], "url": "https://www.bbc.com/somali/war-53461647"}
+{"i": 355, "headline_found": ["train"], "share_13gram": 0.2117, "share_13gram_by_file": {"eval": 0.0368, "train": 0.1748}, "url_found": [], "url": "https://www.bbc.com/somali/war-48661607"}
+{"i": 356, "headline_found": ["eval", "train"], "share_13gram": 0.3445, "share_13gram_by_file": {"eval": 0.0, "train": 0.3445}, "url_found": [], "url": "https://www.bbc.com/somali/war-42985279"}
+{"i": 357, "headline_found": ["train"], "share_13gram": 0.2708, "share_13gram_by_file": {"eval": 0.0271, "train": 0.2437}, "url_found": [], "url": "https://www.bbc.com/somali/war-43110880"}
+{"i": 358, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55851416"}
+{"i": 359, "headline_found": ["train"], "share_13gram": 0.3814, "share_13gram_by_file": {"eval": 0.0, "train": 0.3814}, "url_found": [], "url": "https://www.bbc.com/somali/war-44967592"}
+{"i": 360, "headline_found": ["eval", "train"], "share_13gram": 0.372, "share_13gram_by_file": {"eval": 0.0, "train": 0.372}, "url_found": [], "url": "https://www.bbc.com/somali/war-39062409"}
+{"i": 361, "headline_found": ["train"], "share_13gram": 0.3608, "share_13gram_by_file": {"eval": 0.0, "train": 0.3608}, "url_found": [], "url": "https://www.bbc.com/somali/war-42037727"}
+{"i": 362, "headline_found": ["eval"], "share_13gram": 0.4646, "share_13gram_by_file": {"eval": 0.0, "train": 0.4646}, "url_found": [], "url": "https://www.bbc.com/somali/war-45556884"}
+{"i": 363, "headline_found": ["train"], "share_13gram": 0.4145, "share_13gram_by_file": {"eval": 0.0, "train": 0.4145}, "url_found": [], "url": "https://www.bbc.com/somali/war-39551305"}
+{"i": 364, "headline_found": [], "share_13gram": 0.1912, "share_13gram_by_file": {"eval": 0.0, "train": 0.1912}, "url_found": [], "url": "https://www.bbc.com/somali/war-53065713"}
+{"i": 365, "headline_found": ["train"], "share_13gram": 0.3846, "share_13gram_by_file": {"eval": 0.1308, "train": 0.2538}, "url_found": [], "url": "https://www.bbc.com/somali/war-40798347"}
+{"i": 366, "headline_found": [], "share_13gram": 0.3545, "share_13gram_by_file": {"eval": 0.0, "train": 0.3545}, "url_found": [], "url": "https://www.bbc.com/somali/war-47111707"}
+{"i": 367, "headline_found": ["train"], "share_13gram": 0.3768, "share_13gram_by_file": {"eval": 0.0362, "train": 0.3406}, "url_found": [], "url": "https://www.bbc.com/somali/48652022"}
+{"i": 368, "headline_found": ["train"], "share_13gram": 0.2528, "share_13gram_by_file": {"eval": 0.0, "train": 0.2528}, "url_found": [], "url": "https://www.bbc.com/somali/38977493"}
+{"i": 369, "headline_found": ["train"], "share_13gram": 0.3013, "share_13gram_by_file": {"eval": 0.0453, "train": 0.256}, "url_found": [], "url": "https://www.bbc.com/somali/war-46735353"}
+{"i": 370, "headline_found": ["train"], "share_13gram": 0.2806, "share_13gram_by_file": {"eval": 0.0, "train": 0.2806}, "url_found": [], "url": "https://www.bbc.com/somali/war-36985688"}
+{"i": 371, "headline_found": ["train"], "share_13gram": 0.4454, "share_13gram_by_file": {"eval": 0.0798, "train": 0.3655}, "url_found": [], "url": "https://www.bbc.com/somali/war-37266123"}
+{"i": 372, "headline_found": [], "share_13gram": 0.3725, "share_13gram_by_file": {"eval": 0.0, "train": 0.3725}, "url_found": [], "url": "https://www.bbc.com/somali/war-45171792"}
+{"i": 373, "headline_found": ["train"], "share_13gram": 0.3233, "share_13gram_by_file": {"eval": 0.0, "train": 0.3233}, "url_found": [], "url": "https://www.bbc.com/somali/37688914"}
+{"i": 374, "headline_found": [], "share_13gram": 0.2857, "share_13gram_by_file": {"eval": 0.0, "train": 0.2857}, "url_found": [], "url": "https://www.bbc.com/somali/war-45142021"}
+{"i": 375, "headline_found": ["train"], "share_13gram": 0.3109, "share_13gram_by_file": {"eval": 0.0, "train": 0.3109}, "url_found": [], "url": "https://www.bbc.com/somali/war-39489250"}
+{"i": 376, "headline_found": ["train"], "share_13gram": 0.475, "share_13gram_by_file": {"eval": 0.0786, "train": 0.475}, "url_found": [], "url": "https://www.bbc.com/somali/war-45054410"}
+{"i": 377, "headline_found": [], "share_13gram": 0.2778, "share_13gram_by_file": {"eval": 0.0021, "train": 0.2756}, "url_found": [], "url": "https://www.bbc.com/somali/war-47853520"}
+{"i": 378, "headline_found": ["train"], "share_13gram": 0.3924, "share_13gram_by_file": {"eval": 0.0422, "train": 0.3502}, "url_found": [], "url": "https://www.bbc.com/somali/war-54759593"}
+{"i": 379, "headline_found": [], "share_13gram": 0.3532, "share_13gram_by_file": {"eval": 0.0, "train": 0.3532}, "url_found": [], "url": "https://www.bbc.com/somali/war-45416252"}
+{"i": 380, "headline_found": ["train"], "share_13gram": 0.2117, "share_13gram_by_file": {"eval": 0.0, "train": 0.2117}, "url_found": [], "url": "https://www.bbc.com/somali/war-41717974"}
+{"i": 381, "headline_found": ["train"], "share_13gram": 0.2043, "share_13gram_by_file": {"eval": 0.0, "train": 0.2043}, "url_found": [], "url": "https://www.bbc.com/somali/war-39500632"}
+{"i": 382, "headline_found": [], "share_13gram": 0.2932, "share_13gram_by_file": {"eval": 0.019, "train": 0.2742}, "url_found": [], "url": "https://www.bbc.com/somali/war-52877711"}
+{"i": 383, "headline_found": ["train"], "share_13gram": 0.4153, "share_13gram_by_file": {"eval": 0.129, "train": 0.2863}, "url_found": [], "url": "https://www.bbc.com/somali/war-38917646"}
+{"i": 384, "headline_found": ["train"], "share_13gram": 0.5752, "share_13gram_by_file": {"eval": 0.1062, "train": 0.531}, "url_found": [], "url": "https://www.bbc.com/somali/war-46140345"}
+{"i": 385, "headline_found": ["train"], "share_13gram": 0.4269, "share_13gram_by_file": {"eval": 0.0, "train": 0.4269}, "url_found": [], "url": "https://www.bbc.com/somali/war-38130538"}
+{"i": 386, "headline_found": ["eval", "train"], "share_13gram": 0.3176, "share_13gram_by_file": {"eval": 0.0, "train": 0.3176}, "url_found": [], "url": "https://www.bbc.com/somali/war-37269965"}
+{"i": 387, "headline_found": ["train"], "share_13gram": 0.2938, "share_13gram_by_file": {"eval": 0.0, "train": 0.2938}, "url_found": [], "url": "https://www.bbc.com/somali/war-47580230"}
+{"i": 388, "headline_found": ["train"], "share_13gram": 0.2153, "share_13gram_by_file": {"eval": 0.0, "train": 0.2153}, "url_found": [], "url": "https://www.bbc.com/somali/war-42129266"}
+{"i": 389, "headline_found": ["train"], "share_13gram": 0.4955, "share_13gram_by_file": {"eval": 0.0, "train": 0.4955}, "url_found": [], "url": "https://www.bbc.com/somali/38476406"}
+{"i": 390, "headline_found": ["train"], "share_13gram": 0.2902, "share_13gram_by_file": {"eval": 0.0, "train": 0.2902}, "url_found": [], "url": "https://www.bbc.com/somali/war-51746740"}
+{"i": 391, "headline_found": ["train"], "share_13gram": 0.3284, "share_13gram_by_file": {"eval": 0.0, "train": 0.3284}, "url_found": [], "url": "https://www.bbc.com/somali/war-39500625"}
+{"i": 392, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-47608396"}
+{"i": 393, "headline_found": [], "share_13gram": 0.1287, "share_13gram_by_file": {"eval": 0.0, "train": 0.1287}, "url_found": [], "url": "https://www.bbc.com/somali/war-38228278"}
+{"i": 394, "headline_found": [], "share_13gram": 0.3828, "share_13gram_by_file": {"eval": 0.042, "train": 0.3408}, "url_found": [], "url": "https://www.bbc.com/somali/war-45031973"}
+{"i": 395, "headline_found": ["train"], "share_13gram": 0.4396, "share_13gram_by_file": {"eval": 0.0362, "train": 0.4034}, "url_found": [], "url": "https://www.bbc.com/somali/51016671"}
+{"i": 396, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-47830456"}
+{"i": 397, "headline_found": [], "share_13gram": 0.2798, "share_13gram_by_file": {"eval": 0.0, "train": 0.2798}, "url_found": [], "url": "https://www.bbc.com/somali/war-45079727"}
+{"i": 398, "headline_found": ["train"], "share_13gram": 0.3325, "share_13gram_by_file": {"eval": 0.0141, "train": 0.3325}, "url_found": [], "url": "https://www.bbc.com/somali/war-47327731"}
+{"i": 399, "headline_found": ["train"], "share_13gram": 0.607, "share_13gram_by_file": {"eval": 0.005, "train": 0.607}, "url_found": [], "url": "https://www.bbc.com/somali/war-44048681"}
+{"i": 400, "headline_found": [], "share_13gram": 0.1308, "share_13gram_by_file": {"eval": 0.0125, "train": 0.1184}, "url_found": [], "url": "https://www.bbc.com/somali/war-46002432"}
+{"i": 401, "headline_found": [], "share_13gram": 0.1381, "share_13gram_by_file": {"eval": 0.0, "train": 0.1381}, "url_found": [], "url": "https://www.bbc.com/somali/war-44105143"}
+{"i": 402, "headline_found": ["eval", "train"], "share_13gram": 0.2437, "share_13gram_by_file": {"eval": 0.0914, "train": 0.1523}, "url_found": [], "url": "https://www.bbc.com/somali/war-39125231"}
+{"i": 403, "headline_found": ["train"], "share_13gram": 0.5314, "share_13gram_by_file": {"eval": 0.0514, "train": 0.48}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-41172056"}
+{"i": 404, "headline_found": ["train"], "share_13gram": 0.0403, "share_13gram_by_file": {"eval": 0.0, "train": 0.0403}, "url_found": [], "url": "https://www.bbc.com/somali/war-44105140"}
+{"i": 405, "headline_found": ["train"], "share_13gram": 0.2535, "share_13gram_by_file": {"eval": 0.0619, "train": 0.1916}, "url_found": [], "url": "https://www.bbc.com/somali/war-49449156"}
+{"i": 406, "headline_found": [], "share_13gram": 0.2058, "share_13gram_by_file": {"eval": 0.0123, "train": 0.1934}, "url_found": [], "url": "https://www.bbc.com/somali/war-46245856"}
+{"i": 407, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56369692"}
+{"i": 408, "headline_found": ["train"], "share_13gram": 0.4104, "share_13gram_by_file": {"eval": 0.0231, "train": 0.3873}, "url_found": [], "url": "https://www.bbc.com/somali/war-46171651"}
+{"i": 409, "headline_found": ["eval", "train"], "share_13gram": 0.2639, "share_13gram_by_file": {"eval": 0.2431, "train": 0.0208}, "url_found": [], "url": "https://www.bbc.com/somali/war-40067919"}
+{"i": 410, "headline_found": ["train"], "share_13gram": 0.334, "share_13gram_by_file": {"eval": 0.0845, "train": 0.2495}, "url_found": [], "url": "https://www.bbc.com/somali/46399068"}
+{"i": 411, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-51909824"}
+{"i": 412, "headline_found": [], "share_13gram": 0.2284, "share_13gram_by_file": {"eval": 0.0669, "train": 0.1616}, "url_found": [], "url": "https://www.bbc.com/somali/war-47268629"}
+{"i": 413, "headline_found": ["eval", "train"], "share_13gram": 0.3472, "share_13gram_by_file": {"eval": 0.0357, "train": 0.3294}, "url_found": [], "url": "https://www.bbc.com/somali/war-38092069"}
+{"i": 414, "headline_found": ["train"], "share_13gram": 0.3981, "share_13gram_by_file": {"eval": 0.0, "train": 0.3981}, "url_found": [], "url": "https://www.bbc.com/somali/war-37678040"}
+{"i": 415, "headline_found": ["train"], "share_13gram": 0.2229, "share_13gram_by_file": {"eval": 0.0337, "train": 0.1892}, "url_found": [], "url": "https://www.bbc.com/somali/war-47593924"}
+{"i": 416, "headline_found": ["eval", "train"], "share_13gram": 0.45, "share_13gram_by_file": {"eval": 0.08, "train": 0.37}, "url_found": [], "url": "https://www.bbc.com/somali/war-39711223"}
+{"i": 417, "headline_found": ["train"], "share_13gram": 0.2363, "share_13gram_by_file": {"eval": 0.0, "train": 0.2363}, "url_found": [], "url": "https://www.bbc.com/somali/47182253"}
+{"i": 418, "headline_found": ["train"], "share_13gram": 0.2798, "share_13gram_by_file": {"eval": 0.0, "train": 0.2798}, "url_found": [], "url": "https://www.bbc.com/somali/war-39177525"}
+{"i": 419, "headline_found": ["train"], "share_13gram": 0.3156, "share_13gram_by_file": {"eval": 0.0497, "train": 0.2659}, "url_found": [], "url": "https://www.bbc.com/somali/war-42284368"}
+{"i": 420, "headline_found": [], "share_13gram": 0.2056, "share_13gram_by_file": {"eval": 0.0, "train": 0.2056}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-37570085"}
+{"i": 421, "headline_found": ["train"], "share_13gram": 0.2706, "share_13gram_by_file": {"eval": 0.0, "train": 0.2706}, "url_found": [], "url": "https://www.bbc.com/somali/war-52529920"}
+{"i": 422, "headline_found": ["train"], "share_13gram": 0.4621, "share_13gram_by_file": {"eval": 0.0, "train": 0.4621}, "url_found": [], "url": "https://www.bbc.com/somali/war-53145278"}
+{"i": 423, "headline_found": ["train"], "share_13gram": 0.2245, "share_13gram_by_file": {"eval": 0.0809, "train": 0.1619}, "url_found": [], "url": "https://www.bbc.com/somali/war-53796550"}
+{"i": 424, "headline_found": ["train"], "share_13gram": 0.2122, "share_13gram_by_file": {"eval": 0.0, "train": 0.2122}, "url_found": [], "url": "https://www.bbc.com/somali/war-42856318"}
+{"i": 425, "headline_found": ["train"], "share_13gram": 0.2218, "share_13gram_by_file": {"eval": 0.0, "train": 0.2218}, "url_found": [], "url": "https://www.bbc.com/somali/war-37999782"}
+{"i": 426, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-44629757"}
+{"i": 427, "headline_found": ["train"], "share_13gram": 0.3111, "share_13gram_by_file": {"eval": 0.0444, "train": 0.2667}, "url_found": [], "url": "https://www.bbc.com/somali/war-41071020"}
+{"i": 428, "headline_found": ["train"], "share_13gram": 0.0562, "share_13gram_by_file": {"eval": 0.0, "train": 0.0562}, "url_found": [], "url": "https://www.bbc.com/somali/war-41106339"}
+{"i": 429, "headline_found": ["train"], "share_13gram": 0.1786, "share_13gram_by_file": {"eval": 0.0159, "train": 0.1627}, "url_found": [], "url": "https://www.bbc.com/somali/war-40189071"}
+{"i": 430, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-57128193"}
+{"i": 431, "headline_found": ["train"], "share_13gram": 0.3898, "share_13gram_by_file": {"eval": 0.0, "train": 0.3898}, "url_found": [], "url": "https://www.bbc.com/somali/war-44019991"}
+{"i": 432, "headline_found": [], "share_13gram": 0.2757, "share_13gram_by_file": {"eval": 0.0137, "train": 0.262}, "url_found": [], "url": "https://www.bbc.com/somali/war-44629753"}
+{"i": 433, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-54983080"}
+{"i": 434, "headline_found": ["train"], "share_13gram": 0.3313, "share_13gram_by_file": {"eval": 0.0, "train": 0.3313}, "url_found": [], "url": "https://www.bbc.com/somali/war-49137173"}
+{"i": 435, "headline_found": ["train"], "share_13gram": 0.1381, "share_13gram_by_file": {"eval": 0.0, "train": 0.1381}, "url_found": [], "url": "https://www.bbc.com/somali/war-54098888"}
+{"i": 436, "headline_found": ["train"], "share_13gram": 0.2033, "share_13gram_by_file": {"eval": 0.0467, "train": 0.1567}, "url_found": [], "url": "https://www.bbc.com/somali/war-42106051"}
+{"i": 437, "headline_found": ["train"], "share_13gram": 0.284, "share_13gram_by_file": {"eval": 0.0, "train": 0.284}, "url_found": [], "url": "https://www.bbc.com/somali/war-38313057"}
+{"i": 438, "headline_found": ["eval", "train"], "share_13gram": 0.2399, "share_13gram_by_file": {"eval": 0.0762, "train": 0.1637}, "url_found": [], "url": "https://www.bbc.com/somali/war-49048942"}
+{"i": 439, "headline_found": ["train"], "share_13gram": 0.4669, "share_13gram_by_file": {"eval": 0.0701, "train": 0.3967}, "url_found": [], "url": "https://www.bbc.com/somali/war-46063864"}
+{"i": 440, "headline_found": ["eval", "train"], "share_13gram": 0.3441, "share_13gram_by_file": {"eval": 0.0, "train": 0.3441}, "url_found": [], "url": "https://www.bbc.com/somali/war-41140162"}
+{"i": 441, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-46587515"}
+{"i": 442, "headline_found": [], "share_13gram": 0.5385, "share_13gram_by_file": {"eval": 0.0, "train": 0.5385}, "url_found": [], "url": "https://www.bbc.com/somali/war-39754821"}
+{"i": 443, "headline_found": ["train"], "share_13gram": 0.4699, "share_13gram_by_file": {"eval": 0.0, "train": 0.4699}, "url_found": [], "url": "https://www.bbc.com/somali/war-41605835"}
+{"i": 444, "headline_found": ["train"], "share_13gram": 0.3681, "share_13gram_by_file": {"eval": 0.0095, "train": 0.3586}, "url_found": [], "url": "https://www.bbc.com/somali/war-53668051"}
+{"i": 445, "headline_found": [], "share_13gram": 0.078, "share_13gram_by_file": {"eval": 0.0, "train": 0.078}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-37762858"}
+{"i": 446, "headline_found": ["train"], "share_13gram": 0.2053, "share_13gram_by_file": {"eval": 0.0, "train": 0.2053}, "url_found": [], "url": "https://www.bbc.com/somali/war-38200621"}
+{"i": 447, "headline_found": ["train"], "share_13gram": 0.286, "share_13gram_by_file": {"eval": 0.0568, "train": 0.2293}, "url_found": [], "url": "https://www.bbc.com/somali/war-51996793"}
+{"i": 448, "headline_found": [], "share_13gram": 0.1201, "share_13gram_by_file": {"eval": 0.0, "train": 0.1201}, "url_found": [], "url": "https://www.bbc.com/somali/war-45425106"}
+{"i": 449, "headline_found": ["train"], "share_13gram": 0.4034, "share_13gram_by_file": {"eval": 0.0472, "train": 0.4034}, "url_found": [], "url": "https://www.bbc.com/somali/war-45794193"}
+{"i": 450, "headline_found": ["eval", "train"], "share_13gram": 0.4615, "share_13gram_by_file": {"eval": 0.0146, "train": 0.4469}, "url_found": [], "url": "https://www.bbc.com/somali/war-49936443"}
+{"i": 451, "headline_found": ["train"], "share_13gram": 0.3901, "share_13gram_by_file": {"eval": 0.0, "train": 0.3901}, "url_found": [], "url": "https://www.bbc.com/somali/war-41567632"}
+{"i": 452, "headline_found": ["eval", "train"], "share_13gram": 0.0601, "share_13gram_by_file": {"eval": 0.0, "train": 0.0601}, "url_found": [], "url": "https://www.bbc.com/somali/war-44409587"}
+{"i": 453, "headline_found": ["eval", "train"], "share_13gram": 0.4295, "share_13gram_by_file": {"eval": 0.179, "train": 0.3915}, "url_found": [], "url": "https://www.bbc.com/somali/war-45534259"}
+{"i": 454, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56563279"}
+{"i": 455, "headline_found": ["train"], "share_13gram": 0.3491, "share_13gram_by_file": {"eval": 0.0, "train": 0.3491}, "url_found": [], "url": "https://www.bbc.com/somali/47075594"}
+{"i": 456, "headline_found": ["train"], "share_13gram": 0.2857, "share_13gram_by_file": {"eval": 0.1295, "train": 0.1562}, "url_found": [], "url": "https://www.bbc.com/somali/war-49386179"}
+{"i": 457, "headline_found": ["train"], "share_13gram": 0.1467, "share_13gram_by_file": {"eval": 0.0, "train": 0.1467}, "url_found": [], "url": "https://www.bbc.com/somali/war-41680588"}
+{"i": 458, "headline_found": ["train"], "share_13gram": 0.3654, "share_13gram_by_file": {"eval": 0.0174, "train": 0.3481}, "url_found": [], "url": "https://www.bbc.com/somali/war-50476094"}
+{"i": 459, "headline_found": ["train"], "share_13gram": 0.5329, "share_13gram_by_file": {"eval": 0.0, "train": 0.5329}, "url_found": [], "url": "https://www.bbc.com/somali/war-45690824"}
+{"i": 460, "headline_found": ["train"], "share_13gram": 0.1846, "share_13gram_by_file": {"eval": 0.0, "train": 0.1846}, "url_found": [], "url": "https://www.bbc.com/somali/war-38155048"}
+{"i": 461, "headline_found": ["train"], "share_13gram": 0.3748, "share_13gram_by_file": {"eval": 0.0876, "train": 0.3487}, "url_found": [], "url": "https://www.bbc.com/somali/war-40197551"}
+{"i": 462, "headline_found": [], "share_13gram": 0.2946, "share_13gram_by_file": {"eval": 0.0581, "train": 0.2366}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-45644837"}
+{"i": 463, "headline_found": ["train"], "share_13gram": 0.3258, "share_13gram_by_file": {"eval": 0.0, "train": 0.3258}, "url_found": [], "url": "https://www.bbc.com/somali/war-39684686"}
+{"i": 464, "headline_found": ["train"], "share_13gram": 0.0796, "share_13gram_by_file": {"eval": 0.0, "train": 0.0796}, "url_found": [], "url": "https://www.bbc.com/somali/war-42757695"}
+{"i": 465, "headline_found": ["train"], "share_13gram": 0.2737, "share_13gram_by_file": {"eval": 0.0182, "train": 0.2556}, "url_found": [], "url": "https://www.bbc.com/somali/war-54813950"}
+{"i": 466, "headline_found": ["train"], "share_13gram": 0.1556, "share_13gram_by_file": {"eval": 0.0, "train": 0.1556}, "url_found": [], "url": "https://www.bbc.com/somali/war-41695028"}
+{"i": 467, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-54610883"}
+{"i": 468, "headline_found": ["train"], "share_13gram": 0.3644, "share_13gram_by_file": {"eval": 0.0, "train": 0.3644}, "url_found": [], "url": "https://www.bbc.com/somali/war-38289876"}
+{"i": 469, "headline_found": ["train"], "share_13gram": 0.0734, "share_13gram_by_file": {"eval": 0.0, "train": 0.0734}, "url_found": [], "url": "https://www.bbc.com/somali/41576351"}
+{"i": 470, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55195960"}
+{"i": 471, "headline_found": ["train"], "share_13gram": 0.2071, "share_13gram_by_file": {"eval": 0.0272, "train": 0.1799}, "url_found": [], "url": "https://www.bbc.com/somali/war-47234707"}
+{"i": 472, "headline_found": ["train"], "share_13gram": 0.4386, "share_13gram_by_file": {"eval": 0.0, "train": 0.4386}, "url_found": [], "url": "https://www.bbc.com/somali/war-48266693"}
+{"i": 473, "headline_found": ["train"], "share_13gram": 0.2668, "share_13gram_by_file": {"eval": 0.1042, "train": 0.1703}, "url_found": [], "url": "https://www.bbc.com/somali/war-39935586"}
+{"i": 474, "headline_found": ["train"], "share_13gram": 0.307, "share_13gram_by_file": {"eval": 0.0789, "train": 0.2281}, "url_found": [], "url": "https://www.bbc.com/somali/war-42249589"}
+{"i": 475, "headline_found": ["train"], "share_13gram": 0.4337, "share_13gram_by_file": {"eval": 0.1145, "train": 0.3494}, "url_found": [], "url": "https://www.bbc.com/somali/war-41342622"}
+{"i": 476, "headline_found": ["train"], "share_13gram": 0.5768, "share_13gram_by_file": {"eval": 0.0, "train": 0.5768}, "url_found": [], "url": "https://www.bbc.com/somali/war-52802711"}
+{"i": 477, "headline_found": ["train"], "share_13gram": 0.3231, "share_13gram_by_file": {"eval": 0.0, "train": 0.3231}, "url_found": [], "url": "https://www.bbc.com/somali/51882805"}
+{"i": 478, "headline_found": [], "share_13gram": 0.0579, "share_13gram_by_file": {"eval": 0.0, "train": 0.0579}, "url_found": [], "url": "https://www.bbc.com/somali/war-57160171"}
+{"i": 479, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56736809"}
+{"i": 480, "headline_found": ["train"], "share_13gram": 0.2658, "share_13gram_by_file": {"eval": 0.0116, "train": 0.2542}, "url_found": [], "url": "https://www.bbc.com/somali/war-45862334"}
+{"i": 481, "headline_found": [], "share_13gram": 0.002, "share_13gram_by_file": {"eval": 0.0, "train": 0.002}, "url_found": [], "url": "https://www.bbc.com/somali/war-55851583"}
+{"i": 482, "headline_found": ["train"], "share_13gram": 0.5169, "share_13gram_by_file": {"eval": 0.1273, "train": 0.4364}, "url_found": [], "url": "https://www.bbc.com/somali/war-44107162"}
+{"i": 483, "headline_found": ["train"], "share_13gram": 0.0696, "share_13gram_by_file": {"eval": 0.0, "train": 0.0696}, "url_found": [], "url": "https://www.bbc.com/somali/war-38311013"}
+{"i": 484, "headline_found": ["train"], "share_13gram": 0.2124, "share_13gram_by_file": {"eval": 0.0, "train": 0.2124}, "url_found": [], "url": "https://www.bbc.com/somali/39597383"}
+{"i": 485, "headline_found": [], "share_13gram": 0.3831, "share_13gram_by_file": {"eval": 0.096, "train": 0.2871}, "url_found": [], "url": "https://www.bbc.com/somali/45989083"}
+{"i": 486, "headline_found": ["train"], "share_13gram": 0.25, "share_13gram_by_file": {"eval": 0.0, "train": 0.25}, "url_found": [], "url": "https://www.bbc.com/somali/40378575"}
+{"i": 487, "headline_found": ["train"], "share_13gram": 0.3081, "share_13gram_by_file": {"eval": 0.0, "train": 0.3081}, "url_found": [], "url": "https://www.bbc.com/somali/40651256"}
+{"i": 488, "headline_found": ["train"], "share_13gram": 0.2537, "share_13gram_by_file": {"eval": 0.0588, "train": 0.2169}, "url_found": [], "url": "https://www.bbc.com/somali/war-42647321"}
+{"i": 489, "headline_found": ["train"], "share_13gram": 0.1221, "share_13gram_by_file": {"eval": 0.0127, "train": 0.1093}, "url_found": [], "url": "https://www.bbc.com/somali/war-54367317"}
+{"i": 490, "headline_found": ["train"], "share_13gram": 0.3948, "share_13gram_by_file": {"eval": 0.0, "train": 0.3948}, "url_found": [], "url": "https://www.bbc.com/somali/war-42134376"}
+{"i": 491, "headline_found": ["train"], "share_13gram": 0.3558, "share_13gram_by_file": {"eval": 0.0313, "train": 0.3245}, "url_found": [], "url": "https://www.bbc.com/somali/war-50954004"}
+{"i": 492, "headline_found": ["eval", "train"], "share_13gram": 0.4688, "share_13gram_by_file": {"eval": 0.0, "train": 0.4688}, "url_found": [], "url": "https://www.bbc.com/somali/war-38363541"}
+{"i": 493, "headline_found": ["eval", "train"], "share_13gram": 0.4021, "share_13gram_by_file": {"eval": 0.0515, "train": 0.3505}, "url_found": [], "url": "https://www.bbc.com/somali/war-39675122"}
+{"i": 494, "headline_found": ["train"], "share_13gram": 0.5491, "share_13gram_by_file": {"eval": 0.0552, "train": 0.4939}, "url_found": [], "url": "https://www.bbc.com/somali/war-41262581"}
+{"i": 495, "headline_found": ["train"], "share_13gram": 0.3375, "share_13gram_by_file": {"eval": 0.0477, "train": 0.2898}, "url_found": [], "url": "https://www.bbc.com/somali/war-54283735"}
+{"i": 496, "headline_found": ["train"], "share_13gram": 0.293, "share_13gram_by_file": {"eval": 0.0, "train": 0.293}, "url_found": [], "url": "https://www.bbc.com/somali/war-42333339"}
+{"i": 497, "headline_found": ["train"], "share_13gram": 0.5932, "share_13gram_by_file": {"eval": 0.0, "train": 0.5932}, "url_found": [], "url": "https://www.bbc.com/somali/war-39000807"}
+{"i": 498, "headline_found": ["train"], "share_13gram": 0.5234, "share_13gram_by_file": {"eval": 0.0286, "train": 0.4948}, "url_found": [], "url": "https://www.bbc.com/somali/war-44224554"}
+{"i": 499, "headline_found": [], "share_13gram": 0.3299, "share_13gram_by_file": {"eval": 0.0051, "train": 0.3249}, "url_found": [], "url": "https://www.bbc.com/somali/war-52261400"}
+{"i": 500, "headline_found": ["train"], "share_13gram": 0.4498, "share_13gram_by_file": {"eval": 0.089, "train": 0.3995}, "url_found": [], "url": "https://www.bbc.com/somali/war-45893426"}
+{"i": 501, "headline_found": ["train"], "share_13gram": 0.2469, "share_13gram_by_file": {"eval": 0.0, "train": 0.2469}, "url_found": [], "url": "https://www.bbc.com/somali/war-53128019"}
+{"i": 502, "headline_found": ["train"], "share_13gram": 0.4308, "share_13gram_by_file": {"eval": 0.0, "train": 0.4308}, "url_found": [], "url": "https://www.bbc.com/somali/war-42454777"}
+{"i": 503, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-45974400"}
+{"i": 504, "headline_found": ["train"], "share_13gram": 0.1728, "share_13gram_by_file": {"eval": 0.0314, "train": 0.1414}, "url_found": [], "url": "https://www.bbc.com/somali/war-38303535"}
+{"i": 505, "headline_found": ["eval", "train"], "share_13gram": 0.1991, "share_13gram_by_file": {"eval": 0.0, "train": 0.1991}, "url_found": [], "url": "https://www.bbc.com/somali/war-39125691"}
+{"i": 506, "headline_found": ["train"], "share_13gram": 0.439, "share_13gram_by_file": {"eval": 0.0, "train": 0.439}, "url_found": [], "url": "https://www.bbc.com/somali/war-44209595"}
+{"i": 507, "headline_found": [], "share_13gram": 0.1991, "share_13gram_by_file": {"eval": 0.0, "train": 0.1991}, "url_found": [], "url": "https://www.bbc.com/somali/war-40466541"}
+{"i": 508, "headline_found": ["train"], "share_13gram": 0.1784, "share_13gram_by_file": {"eval": 0.0, "train": 0.1784}, "url_found": [], "url": "https://www.bbc.com/somali/37436886"}
+{"i": 509, "headline_found": ["train"], "share_13gram": 0.6067, "share_13gram_by_file": {"eval": 0.0, "train": 0.6067}, "url_found": [], "url": "https://www.bbc.com/somali/war-40931459"}
+{"i": 510, "headline_found": ["eval", "train"], "share_13gram": 0.2515, "share_13gram_by_file": {"eval": 0.0936, "train": 0.1579}, "url_found": [], "url": "https://www.bbc.com/somali/war-45672535"}
+{"i": 511, "headline_found": [], "share_13gram": 0.0104, "share_13gram_by_file": {"eval": 0.0104, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55837524"}
+{"i": 512, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-45348294"}
+{"i": 513, "headline_found": ["train"], "share_13gram": 0.4839, "share_13gram_by_file": {"eval": 0.1989, "train": 0.2849}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-40259512"}
+{"i": 514, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-48760200"}
+{"i": 515, "headline_found": ["train"], "share_13gram": 0.3443, "share_13gram_by_file": {"eval": 0.0, "train": 0.3443}, "url_found": [], "url": "https://www.bbc.com/somali/war-43949043"}
+{"i": 516, "headline_found": ["eval", "train"], "share_13gram": 0.5556, "share_13gram_by_file": {"eval": 0.1304, "train": 0.4952}, "url_found": [], "url": "https://www.bbc.com/somali/war-45323473"}
+{"i": 517, "headline_found": ["eval", "train"], "share_13gram": 0.0189, "share_13gram_by_file": {"eval": 0.0, "train": 0.0189}, "url_found": [], "url": "https://www.bbc.com/somali/war-43891852"}
+{"i": 518, "headline_found": ["train"], "share_13gram": 0.3333, "share_13gram_by_file": {"eval": 0.0, "train": 0.3333}, "url_found": [], "url": "https://www.bbc.com/somali/41693516"}
+{"i": 519, "headline_found": ["eval", "train"], "share_13gram": 0.0566, "share_13gram_by_file": {"eval": 0.0, "train": 0.0566}, "url_found": [], "url": "https://www.bbc.com/somali/war-45429143"}
+{"i": 520, "headline_found": ["train"], "share_13gram": 0.2865, "share_13gram_by_file": {"eval": 0.0, "train": 0.2865}, "url_found": [], "url": "https://www.bbc.com/somali/war-49565017"}
+{"i": 521, "headline_found": ["train"], "share_13gram": 0.2687, "share_13gram_by_file": {"eval": 0.0032, "train": 0.2655}, "url_found": [], "url": "https://www.bbc.com/somali/war-48100937"}
+{"i": 522, "headline_found": ["train"], "share_13gram": 0.557, "share_13gram_by_file": {"eval": 0.0443, "train": 0.5127}, "url_found": [], "url": "https://www.bbc.com/somali/war-38744337"}
+{"i": 523, "headline_found": ["eval", "train"], "share_13gram": 0.3312, "share_13gram_by_file": {"eval": 0.0, "train": 0.3312}, "url_found": [], "url": "https://www.bbc.com/somali/war-52064680"}
+{"i": 524, "headline_found": ["train"], "share_13gram": 0.2653, "share_13gram_by_file": {"eval": 0.0, "train": 0.2653}, "url_found": [], "url": "https://www.bbc.com/somali/39879316"}
+{"i": 525, "headline_found": ["train"], "share_13gram": 0.1067, "share_13gram_by_file": {"eval": 0.0, "train": 0.1067}, "url_found": [], "url": "https://www.bbc.com/somali/war-44914080"}
+{"i": 526, "headline_found": ["train"], "share_13gram": 0.2278, "share_13gram_by_file": {"eval": 0.0, "train": 0.2278}, "url_found": [], "url": "https://www.bbc.com/somali/aqoon-guud-37838758"}
+{"i": 527, "headline_found": ["train"], "share_13gram": 0.2776, "share_13gram_by_file": {"eval": 0.0121, "train": 0.2655}, "url_found": [], "url": "https://www.bbc.com/somali/war-54921571"}
+{"i": 528, "headline_found": ["train"], "share_13gram": 0.3308, "share_13gram_by_file": {"eval": 0.0561, "train": 0.2748}, "url_found": [], "url": "https://www.bbc.com/somali/war-46174059"}
+{"i": 529, "headline_found": ["train"], "share_13gram": 0.5234, "share_13gram_by_file": {"eval": 0.0, "train": 0.5234}, "url_found": [], "url": "https://www.bbc.com/somali/war-44227309"}
+{"i": 530, "headline_found": ["eval", "train"], "share_13gram": 0.5059, "share_13gram_by_file": {"eval": 0.0323, "train": 0.4736}, "url_found": [], "url": "https://www.bbc.com/somali/war-47749257"}
+{"i": 531, "headline_found": ["train"], "share_13gram": 0.1378, "share_13gram_by_file": {"eval": 0.0, "train": 0.1378}, "url_found": [], "url": "https://www.bbc.com/somali/war-43511233"}
+{"i": 532, "headline_found": ["train"], "share_13gram": 0.6026, "share_13gram_by_file": {"eval": 0.0, "train": 0.6026}, "url_found": [], "url": "https://www.bbc.com/somali/war-44014320"}
+{"i": 533, "headline_found": ["train"], "share_13gram": 0.2178, "share_13gram_by_file": {"eval": 0.0, "train": 0.2178}, "url_found": [], "url": "https://www.bbc.com/somali/war-46679354"}
+{"i": 534, "headline_found": [], "share_13gram": 0.2054, "share_13gram_by_file": {"eval": 0.2054, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-42562235"}
+{"i": 535, "headline_found": ["eval", "train"], "share_13gram": 0.4186, "share_13gram_by_file": {"eval": 0.0039, "train": 0.4147}, "url_found": [], "url": "https://www.bbc.com/somali/war-41703209"}
+{"i": 536, "headline_found": ["eval", "train"], "share_13gram": 0.2679, "share_13gram_by_file": {"eval": 0.1053, "train": 0.1627}, "url_found": [], "url": "https://www.bbc.com/somali/war-46694056"}
+{"i": 537, "headline_found": ["train"], "share_13gram": 0.2651, "share_13gram_by_file": {"eval": 0.0, "train": 0.2651}, "url_found": [], "url": "https://www.bbc.com/somali/war-44287324"}
+{"i": 538, "headline_found": ["train"], "share_13gram": 0.3006, "share_13gram_by_file": {"eval": 0.104, "train": 0.1965}, "url_found": [], "url": "https://www.bbc.com/somali/38991284"}
+{"i": 539, "headline_found": ["train"], "share_13gram": 0.485, "share_13gram_by_file": {"eval": 0.0, "train": 0.485}, "url_found": [], "url": "https://www.bbc.com/somali/war-40853773"}
+{"i": 540, "headline_found": ["train"], "share_13gram": 0.3314, "share_13gram_by_file": {"eval": 0.0263, "train": 0.3051}, "url_found": [], "url": "https://www.bbc.com/somali/war-48589908"}
+{"i": 541, "headline_found": ["train"], "share_13gram": 0.5568, "share_13gram_by_file": {"eval": 0.2125, "train": 0.5568}, "url_found": [], "url": "https://www.bbc.com/somali/war-46343583"}
+{"i": 542, "headline_found": ["train"], "share_13gram": 0.2449, "share_13gram_by_file": {"eval": 0.0187, "train": 0.2262}, "url_found": [], "url": "https://www.bbc.com/somali/war-40752530"}
+{"i": 543, "headline_found": ["train"], "share_13gram": 0.2888, "share_13gram_by_file": {"eval": 0.0535, "train": 0.2888}, "url_found": [], "url": "https://www.bbc.com/somali/war-40842057"}
+{"i": 544, "headline_found": ["train"], "share_13gram": 0.4027, "share_13gram_by_file": {"eval": 0.0872, "train": 0.3624}, "url_found": [], "url": "https://www.bbc.com/somali/war-43771914"}
+{"i": 545, "headline_found": [], "share_13gram": 0.4092, "share_13gram_by_file": {"eval": 0.0, "train": 0.4092}, "url_found": [], "url": "https://www.bbc.com/somali/war-54716760"}
+{"i": 546, "headline_found": ["eval", "train"], "share_13gram": 0.2113, "share_13gram_by_file": {"eval": 0.0, "train": 0.2113}, "url_found": [], "url": "https://www.bbc.com/somali/war-41899972"}
+{"i": 547, "headline_found": ["train"], "share_13gram": 0.4733, "share_13gram_by_file": {"eval": 0.0329, "train": 0.4403}, "url_found": [], "url": "https://www.bbc.com/somali/38432723"}
+{"i": 548, "headline_found": ["train"], "share_13gram": 0.266, "share_13gram_by_file": {"eval": 0.0, "train": 0.266}, "url_found": [], "url": "https://www.bbc.com/somali/war-46056267"}
+{"i": 549, "headline_found": ["train"], "share_13gram": 0.352, "share_13gram_by_file": {"eval": 0.0387, "train": 0.3133}, "url_found": [], "url": "https://www.bbc.com/somali/war-54727698"}
+{"i": 550, "headline_found": ["train"], "share_13gram": 0.2374, "share_13gram_by_file": {"eval": 0.0218, "train": 0.2156}, "url_found": [], "url": "https://www.bbc.com/somali/war-49717896"}
+{"i": 551, "headline_found": ["train"], "share_13gram": 0.2237, "share_13gram_by_file": {"eval": 0.0, "train": 0.2237}, "url_found": [], "url": "https://www.bbc.com/somali/war-42657387"}
+{"i": 552, "headline_found": ["train"], "share_13gram": 0.375, "share_13gram_by_file": {"eval": 0.0813, "train": 0.2938}, "url_found": [], "url": "https://www.bbc.com/somali/war-41508911"}
+{"i": 553, "headline_found": ["train"], "share_13gram": 0.3391, "share_13gram_by_file": {"eval": 0.0, "train": 0.3391}, "url_found": [], "url": "https://www.bbc.com/somali/45384190"}
+{"i": 554, "headline_found": ["train"], "share_13gram": 0.4518, "share_13gram_by_file": {"eval": 0.0833, "train": 0.4518}, "url_found": [], "url": "https://www.bbc.com/somali/war-43454199"}
+{"i": 555, "headline_found": ["train"], "share_13gram": 0.2113, "share_13gram_by_file": {"eval": 0.0, "train": 0.2113}, "url_found": [], "url": "https://www.bbc.com/somali/war-38568106"}
+{"i": 556, "headline_found": ["eval", "train"], "share_13gram": 0.3052, "share_13gram_by_file": {"eval": 0.0763, "train": 0.2289}, "url_found": [], "url": "https://www.bbc.com/somali/war-48245223"}
+{"i": 557, "headline_found": ["train"], "share_13gram": 0.1457, "share_13gram_by_file": {"eval": 0.0, "train": 0.1457}, "url_found": [], "url": "https://www.bbc.com/somali/war-37960915"}
+{"i": 558, "headline_found": [], "share_13gram": 0.5179, "share_13gram_by_file": {"eval": 0.0, "train": 0.5179}, "url_found": [], "url": "https://www.bbc.com/somali/war-45169560"}
+{"i": 559, "headline_found": ["eval", "train"], "share_13gram": 0.1644, "share_13gram_by_file": {"eval": 0.0436, "train": 0.1208}, "url_found": [], "url": "https://www.bbc.com/somali/war-39216005"}
+{"i": 560, "headline_found": ["eval", "train"], "share_13gram": 0.2917, "share_13gram_by_file": {"eval": 0.0833, "train": 0.2083}, "url_found": [], "url": "https://www.bbc.com/somali/war-47194546"}
+{"i": 561, "headline_found": ["train"], "share_13gram": 0.4559, "share_13gram_by_file": {"eval": 0.1738, "train": 0.2821}, "url_found": [], "url": "https://www.bbc.com/somali/47732803"}
+{"i": 562, "headline_found": ["train"], "share_13gram": 0.0863, "share_13gram_by_file": {"eval": 0.0076, "train": 0.0787}, "url_found": [], "url": "https://www.bbc.com/somali/war-39037847"}
+{"i": 563, "headline_found": ["train"], "share_13gram": 0.2281, "share_13gram_by_file": {"eval": 0.016, "train": 0.2121}, "url_found": [], "url": "https://www.bbc.com/somali/war-52107148"}
+{"i": 564, "headline_found": ["eval"], "share_13gram": 0.3815, "share_13gram_by_file": {"eval": 0.0455, "train": 0.336}, "url_found": [], "url": "https://www.bbc.com/somali/war-44848027"}
+{"i": 565, "headline_found": ["train"], "share_13gram": 0.3563, "share_13gram_by_file": {"eval": 0.0, "train": 0.3563}, "url_found": [], "url": "https://www.bbc.com/somali/war-39392012"}
+{"i": 566, "headline_found": ["train"], "share_13gram": 0.2446, "share_13gram_by_file": {"eval": 0.0108, "train": 0.2338}, "url_found": [], "url": "https://www.bbc.com/somali/war-49196316"}
+{"i": 567, "headline_found": ["train"], "share_13gram": 0.199, "share_13gram_by_file": {"eval": 0.0, "train": 0.199}, "url_found": [], "url": "https://www.bbc.com/somali/39544021"}
+{"i": 568, "headline_found": ["train"], "share_13gram": 0.4952, "share_13gram_by_file": {"eval": 0.0, "train": 0.4952}, "url_found": [], "url": "https://www.bbc.com/somali/war-39165327"}
+{"i": 569, "headline_found": ["train"], "share_13gram": 0.2534, "share_13gram_by_file": {"eval": 0.0, "train": 0.2534}, "url_found": [], "url": "https://www.bbc.com/somali/37075649"}
+{"i": 570, "headline_found": ["train"], "share_13gram": 0.3202, "share_13gram_by_file": {"eval": 0.0152, "train": 0.305}, "url_found": [], "url": "https://www.bbc.com/somali/war-50975270"}
+{"i": 571, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56756764"}
+{"i": 572, "headline_found": ["train"], "share_13gram": 0.3787, "share_13gram_by_file": {"eval": 0.0063, "train": 0.3776}, "url_found": [], "url": "https://www.bbc.com/somali/war-52990164"}
+{"i": 573, "headline_found": [], "share_13gram": 0.2003, "share_13gram_by_file": {"eval": 0.0332, "train": 0.1671}, "url_found": [], "url": "https://www.bbc.com/somali/war-56924675"}
+{"i": 574, "headline_found": ["eval"], "share_13gram": 0.0033, "share_13gram_by_file": {"eval": 0.0, "train": 0.0033}, "url_found": [], "url": "https://www.bbc.com/somali/war-54838066"}
+{"i": 575, "headline_found": ["eval", "train"], "share_13gram": 0.464, "share_13gram_by_file": {"eval": 0.0346, "train": 0.4294}, "url_found": [], "url": "https://www.bbc.com/somali/war-47322483"}
+{"i": 576, "headline_found": ["train"], "share_13gram": 0.1638, "share_13gram_by_file": {"eval": 0.0, "train": 0.1638}, "url_found": [], "url": "https://www.bbc.com/somali/50979893"}
+{"i": 577, "headline_found": ["eval", "train"], "share_13gram": 0.4274, "share_13gram_by_file": {"eval": 0.2742, "train": 0.1532}, "url_found": [], "url": "https://www.bbc.com/somali/37227258"}
+{"i": 578, "headline_found": ["train"], "share_13gram": 0.3159, "share_13gram_by_file": {"eval": 0.0723, "train": 0.2436}, "url_found": [], "url": "https://www.bbc.com/somali/war-54598349"}
+{"i": 579, "headline_found": ["eval", "train"], "share_13gram": 0.2311, "share_13gram_by_file": {"eval": 0.0489, "train": 0.1822}, "url_found": [], "url": "https://www.bbc.com/somali/war-39734648"}
+{"i": 580, "headline_found": ["train"], "share_13gram": 0.2302, "share_13gram_by_file": {"eval": 0.0495, "train": 0.1807}, "url_found": [], "url": "https://www.bbc.com/somali/war-49227554"}
+{"i": 581, "headline_found": ["eval", "train"], "share_13gram": 0.4316, "share_13gram_by_file": {"eval": 0.0365, "train": 0.3951}, "url_found": [], "url": "https://www.bbc.com/somali/war-53045675"}
+{"i": 582, "headline_found": ["train"], "share_13gram": 0.2267, "share_13gram_by_file": {"eval": 0.0194, "train": 0.2074}, "url_found": [], "url": "https://www.bbc.com/somali/war-48471940"}
+{"i": 583, "headline_found": ["eval", "train"], "share_13gram": 0.2477, "share_13gram_by_file": {"eval": 0.0748, "train": 0.243}, "url_found": [], "url": "https://www.bbc.com/somali/war-41331132"}
+{"i": 584, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-48236823"}
+{"i": 585, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56417495"}
+{"i": 586, "headline_found": ["train"], "share_13gram": 0.3552, "share_13gram_by_file": {"eval": 0.0376, "train": 0.3177}, "url_found": [], "url": "https://www.bbc.com/somali/war-43557419"}
+{"i": 587, "headline_found": [], "share_13gram": 0.298, "share_13gram_by_file": {"eval": 0.0, "train": 0.298}, "url_found": [], "url": "https://www.bbc.com/somali/war-45961966"}
+{"i": 588, "headline_found": ["train"], "share_13gram": 0.1417, "share_13gram_by_file": {"eval": 0.0, "train": 0.1417}, "url_found": [], "url": "https://www.bbc.com/somali/44584746"}
+{"i": 589, "headline_found": [], "share_13gram": 0.0081, "share_13gram_by_file": {"eval": 0.0, "train": 0.0081}, "url_found": [], "url": "https://www.bbc.com/somali/war-56085610"}
+{"i": 590, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-48490755"}
+{"i": 591, "headline_found": ["train"], "share_13gram": 0.1184, "share_13gram_by_file": {"eval": 0.0, "train": 0.1184}, "url_found": [], "url": "https://www.bbc.com/somali/war-49253105"}
+{"i": 592, "headline_found": ["train"], "share_13gram": 0.2216, "share_13gram_by_file": {"eval": 0.0, "train": 0.2216}, "url_found": [], "url": "https://www.bbc.com/somali/war-41593934"}
+{"i": 593, "headline_found": ["eval", "train"], "share_13gram": 0.2424, "share_13gram_by_file": {"eval": 0.0, "train": 0.2424}, "url_found": [], "url": "https://www.bbc.com/somali/war-53766032"}
+{"i": 594, "headline_found": ["train"], "share_13gram": 0.2407, "share_13gram_by_file": {"eval": 0.0, "train": 0.2407}, "url_found": [], "url": "https://www.bbc.com/somali/war-42031199"}
+{"i": 595, "headline_found": ["train"], "share_13gram": 0.0819, "share_13gram_by_file": {"eval": 0.0273, "train": 0.0546}, "url_found": [], "url": "https://www.bbc.com/somali/war-54743934"}
+{"i": 596, "headline_found": ["train"], "share_13gram": 0.2788, "share_13gram_by_file": {"eval": 0.0144, "train": 0.2644}, "url_found": [], "url": "https://www.bbc.com/somali/war-45397174"}
+{"i": 597, "headline_found": ["train"], "share_13gram": 0.4934, "share_13gram_by_file": {"eval": 0.1572, "train": 0.345}, "url_found": [], "url": "https://www.bbc.com/somali/war-38141572"}
+{"i": 598, "headline_found": ["train"], "share_13gram": 0.221, "share_13gram_by_file": {"eval": 0.0111, "train": 0.2099}, "url_found": [], "url": "https://www.bbc.com/somali/war-46964309"}
+{"i": 599, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-48058233"}
+{"i": 600, "headline_found": ["train"], "share_13gram": 0.0199, "share_13gram_by_file": {"eval": 0.0, "train": 0.0199}, "url_found": [], "url": "https://www.bbc.com/somali/war-41552970"}
+{"i": 601, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/56989789"}
+{"i": 602, "headline_found": [], "share_13gram": 0.3296, "share_13gram_by_file": {"eval": 0.0662, "train": 0.2698}, "url_found": [], "url": "https://www.bbc.com/somali/war-42423329"}
+{"i": 603, "headline_found": ["train"], "share_13gram": 0.2095, "share_13gram_by_file": {"eval": 0.0, "train": 0.2095}, "url_found": [], "url": "https://www.bbc.com/somali/war-38786902"}
+{"i": 604, "headline_found": ["train"], "share_13gram": 0.3701, "share_13gram_by_file": {"eval": 0.0063, "train": 0.3638}, "url_found": [], "url": "https://www.bbc.com/somali/war-42263968"}
+{"i": 605, "headline_found": [], "share_13gram": 0.4906, "share_13gram_by_file": {"eval": 0.1579, "train": 0.3778}, "url_found": [], "url": "https://www.bbc.com/somali/war-45801223"}
+{"i": 606, "headline_found": ["train"], "share_13gram": 0.2737, "share_13gram_by_file": {"eval": 0.0947, "train": 0.1789}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-39214683"}
+{"i": 607, "headline_found": [], "share_13gram": 0.3191, "share_13gram_by_file": {"eval": 0.0112, "train": 0.3079}, "url_found": [], "url": "https://www.bbc.com/somali/war-37619814"}
+{"i": 608, "headline_found": ["train"], "share_13gram": 0.4062, "share_13gram_by_file": {"eval": 0.1211, "train": 0.2852}, "url_found": [], "url": "https://www.bbc.com/somali/40554065"}
+{"i": 609, "headline_found": ["eval", "train"], "share_13gram": 0.1411, "share_13gram_by_file": {"eval": 0.0, "train": 0.1411}, "url_found": [], "url": "https://www.bbc.com/somali/war-42714285"}
+{"i": 610, "headline_found": ["train"], "share_13gram": 0.1917, "share_13gram_by_file": {"eval": 0.0, "train": 0.1917}, "url_found": [], "url": "https://www.bbc.com/somali/war-37672282"}
+{"i": 611, "headline_found": ["train"], "share_13gram": 0.4371, "share_13gram_by_file": {"eval": 0.022, "train": 0.4152}, "url_found": [], "url": "https://www.bbc.com/somali/war-52020191"}
+{"i": 612, "headline_found": ["train"], "share_13gram": 0.4811, "share_13gram_by_file": {"eval": 0.0849, "train": 0.4623}, "url_found": [], "url": "https://www.bbc.com/somali/46823239"}
+{"i": 613, "headline_found": ["train"], "share_13gram": 0.4237, "share_13gram_by_file": {"eval": 0.1412, "train": 0.2825}, "url_found": [], "url": "https://www.bbc.com/somali/war-41092564"}
+{"i": 614, "headline_found": ["train"], "share_13gram": 0.5763, "share_13gram_by_file": {"eval": 0.1243, "train": 0.5339}, "url_found": [], "url": "https://www.bbc.com/somali/war-45608253"}
+{"i": 615, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55116376"}
+{"i": 616, "headline_found": ["train"], "share_13gram": 0.4096, "share_13gram_by_file": {"eval": 0.0, "train": 0.4096}, "url_found": [], "url": "https://www.bbc.com/somali/war-38890158"}
+{"i": 617, "headline_found": ["train"], "share_13gram": 0.2929, "share_13gram_by_file": {"eval": 0.0, "train": 0.2929}, "url_found": [], "url": "https://www.bbc.com/somali/war-46419371"}
+{"i": 618, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-48033804"}
+{"i": 619, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-41197878"}
+{"i": 620, "headline_found": ["train"], "share_13gram": 0.126, "share_13gram_by_file": {"eval": 0.0, "train": 0.126}, "url_found": [], "url": "https://www.bbc.com/somali/war-42762962"}
+{"i": 621, "headline_found": ["train"], "share_13gram": 0.4421, "share_13gram_by_file": {"eval": 0.0, "train": 0.4421}, "url_found": [], "url": "https://www.bbc.com/somali/41839376"}
+{"i": 622, "headline_found": ["eval", "train"], "share_13gram": 0.104, "share_13gram_by_file": {"eval": 0.0, "train": 0.104}, "url_found": [], "url": "https://www.bbc.com/somali/war-44301837"}
+{"i": 623, "headline_found": ["eval", "train"], "share_13gram": 0.5169, "share_13gram_by_file": {"eval": 0.0, "train": 0.5169}, "url_found": [], "url": "https://www.bbc.com/somali/40310403"}
+{"i": 624, "headline_found": ["train"], "share_13gram": 0.1531, "share_13gram_by_file": {"eval": 0.0, "train": 0.1531}, "url_found": [], "url": "https://www.bbc.com/somali/war-54932935"}
+{"i": 625, "headline_found": ["train"], "share_13gram": 0.2833, "share_13gram_by_file": {"eval": 0.0084, "train": 0.2749}, "url_found": [], "url": "https://www.bbc.com/somali/war-50632460"}
+{"i": 626, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56466547"}
+{"i": 627, "headline_found": ["train"], "share_13gram": 0.2559, "share_13gram_by_file": {"eval": 0.0442, "train": 0.2117}, "url_found": [], "url": "https://www.bbc.com/somali/war-55487932"}
+{"i": 628, "headline_found": ["eval", "train"], "share_13gram": 0.4798, "share_13gram_by_file": {"eval": 0.0, "train": 0.4798}, "url_found": [], "url": "https://www.bbc.com/somali/war-41619905"}
+{"i": 629, "headline_found": ["train"], "share_13gram": 0.3316, "share_13gram_by_file": {"eval": 0.041, "train": 0.2945}, "url_found": [], "url": "https://www.bbc.com/somali/war-52852422"}
+{"i": 630, "headline_found": ["eval", "train"], "share_13gram": 0.5809, "share_13gram_by_file": {"eval": 0.083, "train": 0.5809}, "url_found": [], "url": "https://www.bbc.com/somali/war-44808239"}
+{"i": 631, "headline_found": ["train"], "share_13gram": 0.3876, "share_13gram_by_file": {"eval": 0.012, "train": 0.378}, "url_found": [], "url": "https://www.bbc.com/somali/war-41930217"}
+{"i": 632, "headline_found": ["eval", "train"], "share_13gram": 0.1726, "share_13gram_by_file": {"eval": 0.0066, "train": 0.166}, "url_found": [], "url": "https://www.bbc.com/somali/war-47161960"}
+{"i": 633, "headline_found": ["eval", "train"], "share_13gram": 0.3202, "share_13gram_by_file": {"eval": 0.0, "train": 0.3202}, "url_found": [], "url": "https://www.bbc.com/somali/war-41212961"}
+{"i": 634, "headline_found": ["train"], "share_13gram": 0.1406, "share_13gram_by_file": {"eval": 0.0104, "train": 0.1302}, "url_found": [], "url": "https://www.bbc.com/somali/war-53294271"}
+{"i": 635, "headline_found": [], "share_13gram": 0.184, "share_13gram_by_file": {"eval": 0.0, "train": 0.184}, "url_found": [], "url": "https://www.bbc.com/somali/war-54904604"}
+{"i": 636, "headline_found": ["train"], "share_13gram": 0.528, "share_13gram_by_file": {"eval": 0.0287, "train": 0.4993}, "url_found": [], "url": "https://www.bbc.com/somali/war-47626167"}
+{"i": 637, "headline_found": [], "share_13gram": 0.2531, "share_13gram_by_file": {"eval": 0.0, "train": 0.2531}, "url_found": [], "url": "https://www.bbc.com/somali/war-52858080"}
+{"i": 638, "headline_found": [], "share_13gram": 0.5952, "share_13gram_by_file": {"eval": 0.035, "train": 0.5952}, "url_found": [], "url": "https://www.bbc.com/somali/war-45219768"}
+{"i": 639, "headline_found": ["train"], "share_13gram": 0.2339, "share_13gram_by_file": {"eval": 0.0149, "train": 0.219}, "url_found": [], "url": "https://www.bbc.com/somali/war-54861809"}
+{"i": 640, "headline_found": ["train"], "share_13gram": 0.331, "share_13gram_by_file": {"eval": 0.0, "train": 0.331}, "url_found": [], "url": "https://www.bbc.com/somali/war-49148291"}
+{"i": 641, "headline_found": ["train"], "share_13gram": 0.34, "share_13gram_by_file": {"eval": 0.0075, "train": 0.3325}, "url_found": [], "url": "https://www.bbc.com/somali/war-52401872"}
+{"i": 642, "headline_found": ["train"], "share_13gram": 0.2139, "share_13gram_by_file": {"eval": 0.0382, "train": 0.1756}, "url_found": [], "url": "https://www.bbc.com/somali/war-52356997"}
+{"i": 643, "headline_found": ["eval", "train"], "share_13gram": 0.3046, "share_13gram_by_file": {"eval": 0.0508, "train": 0.2538}, "url_found": [], "url": "https://www.bbc.com/somali/war-50140894"}
+{"i": 644, "headline_found": ["eval", "train"], "share_13gram": 0.4349, "share_13gram_by_file": {"eval": 0.0397, "train": 0.3951}, "url_found": [], "url": "https://www.bbc.com/somali/war-54067932"}
+{"i": 645, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-54996404"}
+{"i": 646, "headline_found": ["train"], "share_13gram": 0.3956, "share_13gram_by_file": {"eval": 0.033, "train": 0.3626}, "url_found": [], "url": "https://www.bbc.com/somali/46436953"}
+{"i": 647, "headline_found": ["train"], "share_13gram": 0.5495, "share_13gram_by_file": {"eval": 0.0262, "train": 0.5495}, "url_found": [], "url": "https://www.bbc.com/somali/war-41611672"}
+{"i": 648, "headline_found": ["eval", "train"], "share_13gram": 0.1429, "share_13gram_by_file": {"eval": 0.0, "train": 0.1429}, "url_found": [], "url": "https://www.bbc.com/somali/war-39014704"}
+{"i": 649, "headline_found": ["train"], "share_13gram": 0.232, "share_13gram_by_file": {"eval": 0.0, "train": 0.232}, "url_found": [], "url": "https://www.bbc.com/somali/39397522"}
+{"i": 650, "headline_found": ["train"], "share_13gram": 0.3369, "share_13gram_by_file": {"eval": 0.123, "train": 0.2139}, "url_found": [], "url": "https://www.bbc.com/somali/39852803"}
+{"i": 651, "headline_found": ["eval", "train"], "share_13gram": 0.4146, "share_13gram_by_file": {"eval": 0.0, "train": 0.4146}, "url_found": [], "url": "https://www.bbc.com/somali/war-40528482"}
+{"i": 652, "headline_found": ["eval"], "share_13gram": 0.4876, "share_13gram_by_file": {"eval": 0.0, "train": 0.4876}, "url_found": [], "url": "https://www.bbc.com/somali/war-40836844"}
+{"i": 653, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-55330515"}
+{"i": 654, "headline_found": ["train"], "share_13gram": 0.2656, "share_13gram_by_file": {"eval": 0.0, "train": 0.2656}, "url_found": [], "url": "https://www.bbc.com/somali/war-46113696"}
+{"i": 655, "headline_found": ["train"], "share_13gram": 0.387, "share_13gram_by_file": {"eval": 0.0918, "train": 0.3263}, "url_found": [], "url": "https://www.bbc.com/somali/war-40851952"}
+{"i": 656, "headline_found": ["train"], "share_13gram": 0.314, "share_13gram_by_file": {"eval": 0.0, "train": 0.314}, "url_found": [], "url": "https://www.bbc.com/somali/war-53118027"}
+{"i": 657, "headline_found": ["train"], "share_13gram": 0.351, "share_13gram_by_file": {"eval": 0.0593, "train": 0.2917}, "url_found": [], "url": "https://www.bbc.com/somali/war-52291938"}
+{"i": 658, "headline_found": ["train"], "share_13gram": 0.2292, "share_13gram_by_file": {"eval": 0.0312, "train": 0.1979}, "url_found": [], "url": "https://www.bbc.com/somali/40183530"}
+{"i": 659, "headline_found": ["train"], "share_13gram": 0.3029, "share_13gram_by_file": {"eval": 0.0111, "train": 0.2918}, "url_found": [], "url": "https://www.bbc.com/somali/war-47170039"}
+{"i": 660, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-41535823"}
+{"i": 661, "headline_found": ["train"], "share_13gram": 0.2303, "share_13gram_by_file": {"eval": 0.0351, "train": 0.1952}, "url_found": [], "url": "https://www.bbc.com/somali/war-54246494"}
+{"i": 662, "headline_found": ["train"], "share_13gram": 0.2842, "share_13gram_by_file": {"eval": 0.0281, "train": 0.2561}, "url_found": [], "url": "https://www.bbc.com/somali/war-53690143"}
+{"i": 663, "headline_found": ["train"], "share_13gram": 0.271, "share_13gram_by_file": {"eval": 0.0249, "train": 0.2461}, "url_found": [], "url": "https://www.bbc.com/somali/war-50644048"}
+{"i": 664, "headline_found": ["train"], "share_13gram": 0.2138, "share_13gram_by_file": {"eval": 0.0, "train": 0.2138}, "url_found": [], "url": "https://www.bbc.com/somali/war-46750683"}
+{"i": 665, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56792870"}
+{"i": 666, "headline_found": ["train"], "share_13gram": 0.3194, "share_13gram_by_file": {"eval": 0.1126, "train": 0.2068}, "url_found": [], "url": "https://www.bbc.com/somali/war-52925275"}
+{"i": 667, "headline_found": ["train"], "share_13gram": 0.4308, "share_13gram_by_file": {"eval": 0.0527, "train": 0.4005}, "url_found": [], "url": "https://www.bbc.com/somali/47225087"}
+{"i": 668, "headline_found": ["train"], "share_13gram": 0.2793, "share_13gram_by_file": {"eval": 0.1952, "train": 0.0841}, "url_found": [], "url": "https://www.bbc.com/somali/war-41316695"}
+{"i": 669, "headline_found": ["eval"], "share_13gram": 0.2672, "share_13gram_by_file": {"eval": 0.0, "train": 0.2672}, "url_found": [], "url": "https://www.bbc.com/somali/war-54510919"}
+{"i": 670, "headline_found": ["train"], "share_13gram": 0.2353, "share_13gram_by_file": {"eval": 0.0699, "train": 0.1654}, "url_found": [], "url": "https://www.bbc.com/somali/war-53018873"}
+{"i": 671, "headline_found": ["train"], "share_13gram": 0.3684, "share_13gram_by_file": {"eval": 0.0456, "train": 0.3684}, "url_found": [], "url": "https://www.bbc.com/somali/war-54806345"}
+{"i": 672, "headline_found": ["train"], "share_13gram": 0.5706, "share_13gram_by_file": {"eval": 0.0499, "train": 0.5208}, "url_found": [], "url": "https://www.bbc.com/somali/39961497"}
+{"i": 673, "headline_found": ["train"], "share_13gram": 0.5016, "share_13gram_by_file": {"eval": 0.1165, "train": 0.5016}, "url_found": [], "url": "https://www.bbc.com/somali/40623037"}
+{"i": 674, "headline_found": ["eval", "train"], "share_13gram": 0.1543, "share_13gram_by_file": {"eval": 0.016, "train": 0.1383}, "url_found": [], "url": "https://www.bbc.com/somali/war-44221995"}
+{"i": 675, "headline_found": ["train"], "share_13gram": 0.3253, "share_13gram_by_file": {"eval": 0.0544, "train": 0.2709}, "url_found": [], "url": "https://www.bbc.com/somali/war-47452594"}
+{"i": 676, "headline_found": ["train"], "share_13gram": 0.4099, "share_13gram_by_file": {"eval": 0.1029, "train": 0.3401}, "url_found": [], "url": "https://www.bbc.com/somali/war-52844359"}
+{"i": 677, "headline_found": ["train"], "share_13gram": 0.4038, "share_13gram_by_file": {"eval": 0.0, "train": 0.4038}, "url_found": [], "url": "https://www.bbc.com/somali/39214486"}
+{"i": 678, "headline_found": ["train"], "share_13gram": 0.0619, "share_13gram_by_file": {"eval": 0.0, "train": 0.0619}, "url_found": [], "url": "https://www.bbc.com/somali/war-38765147"}
+{"i": 679, "headline_found": [], "share_13gram": 0.3223, "share_13gram_by_file": {"eval": 0.0, "train": 0.3223}, "url_found": [], "url": "https://www.bbc.com/somali/war-44936802"}
+{"i": 680, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-45856389"}
+{"i": 681, "headline_found": ["train"], "share_13gram": 0.3554, "share_13gram_by_file": {"eval": 0.0, "train": 0.3554}, "url_found": [], "url": "https://www.bbc.com/somali/40549938"}
+{"i": 682, "headline_found": ["train"], "share_13gram": 0.2751, "share_13gram_by_file": {"eval": 0.0, "train": 0.2751}, "url_found": [], "url": "https://www.bbc.com/somali/war-44040147"}
+{"i": 683, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-45895796"}
+{"i": 684, "headline_found": ["eval", "train"], "share_13gram": 0.1869, "share_13gram_by_file": {"eval": 0.0, "train": 0.1869}, "url_found": [], "url": "https://www.bbc.com/somali/war-42681691"}
+{"i": 685, "headline_found": ["train"], "share_13gram": 0.4644, "share_13gram_by_file": {"eval": 0.106, "train": 0.3585}, "url_found": [], "url": "https://www.bbc.com/somali/48094220"}
+{"i": 686, "headline_found": ["eval", "train"], "share_13gram": 0.3783, "share_13gram_by_file": {"eval": 0.0, "train": 0.3783}, "url_found": [], "url": "https://www.bbc.com/somali/war-54263376"}
+{"i": 687, "headline_found": ["train"], "share_13gram": 0.2906, "share_13gram_by_file": {"eval": 0.0709, "train": 0.2197}, "url_found": [], "url": "https://www.bbc.com/somali/war-55275174"}
+{"i": 688, "headline_found": ["train"], "share_13gram": 0.4098, "share_13gram_by_file": {"eval": 0.1241, "train": 0.2857}, "url_found": [], "url": "https://www.bbc.com/somali/war-44328668"}
+{"i": 689, "headline_found": ["train"], "share_13gram": 0.5658, "share_13gram_by_file": {"eval": 0.106, "train": 0.4906}, "url_found": [], "url": "https://www.bbc.com/somali/war-46761033"}
+{"i": 690, "headline_found": ["train"], "share_13gram": 0.2215, "share_13gram_by_file": {"eval": 0.0173, "train": 0.2042}, "url_found": [], "url": "https://www.bbc.com/somali/war-50211138"}
+{"i": 691, "headline_found": ["train"], "share_13gram": 0.0668, "share_13gram_by_file": {"eval": 0.0, "train": 0.0668}, "url_found": [], "url": "https://www.bbc.com/somali/war-39221173"}
+{"i": 692, "headline_found": ["train"], "share_13gram": 0.3051, "share_13gram_by_file": {"eval": 0.0343, "train": 0.2707}, "url_found": [], "url": "https://www.bbc.com/somali/war-52872022"}
+{"i": 693, "headline_found": ["eval", "train"], "share_13gram": 0.2661, "share_13gram_by_file": {"eval": 0.1284, "train": 0.1927}, "url_found": [], "url": "https://www.bbc.com/somali/war-38411999"}
+{"i": 694, "headline_found": ["eval"], "share_13gram": 0.25, "share_13gram_by_file": {"eval": 0.0387, "train": 0.2113}, "url_found": [], "url": "https://www.bbc.com/somali/war-48622321"}
+{"i": 695, "headline_found": ["train"], "share_13gram": 0.339, "share_13gram_by_file": {"eval": 0.0, "train": 0.339}, "url_found": [], "url": "https://www.bbc.com/somali/war-53121098"}
+{"i": 696, "headline_found": ["train"], "share_13gram": 0.1764, "share_13gram_by_file": {"eval": 0.0157, "train": 0.1606}, "url_found": [], "url": "https://www.bbc.com/somali/war-45216317"}
+{"i": 697, "headline_found": ["train"], "share_13gram": 0.2062, "share_13gram_by_file": {"eval": 0.0333, "train": 0.1729}, "url_found": [], "url": "https://www.bbc.com/somali/war-48652021"}
+{"i": 698, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-41197876"}
+{"i": 699, "headline_found": ["train"], "share_13gram": 0.1488, "share_13gram_by_file": {"eval": 0.0, "train": 0.1488}, "url_found": [], "url": "https://www.bbc.com/somali/war-38989095"}
+{"i": 700, "headline_found": [], "share_13gram": 0.0444, "share_13gram_by_file": {"eval": 0.0, "train": 0.0444}, "url_found": [], "url": "https://www.bbc.com/somali/war-41450376"}
+{"i": 701, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-47314465"}
+{"i": 702, "headline_found": ["eval", "train"], "share_13gram": 0.2829, "share_13gram_by_file": {"eval": 0.1202, "train": 0.1628}, "url_found": [], "url": "https://www.bbc.com/somali/war-48580657"}
+{"i": 703, "headline_found": ["train"], "share_13gram": 0.2059, "share_13gram_by_file": {"eval": 0.0, "train": 0.2059}, "url_found": [], "url": "https://www.bbc.com/somali/war-50792500"}
+{"i": 704, "headline_found": ["train"], "share_13gram": 0.1852, "share_13gram_by_file": {"eval": 0.0062, "train": 0.179}, "url_found": [], "url": "https://www.bbc.com/somali/war-39613818"}
+{"i": 705, "headline_found": ["eval", "train"], "share_13gram": 0.5388, "share_13gram_by_file": {"eval": 0.0, "train": 0.5388}, "url_found": [], "url": "https://www.bbc.com/somali/war-38457525"}
+{"i": 706, "headline_found": [], "share_13gram": 0.426, "share_13gram_by_file": {"eval": 0.0, "train": 0.426}, "url_found": [], "url": "https://www.bbc.com/somali/war-45017157"}
+{"i": 707, "headline_found": ["train"], "share_13gram": 0.193, "share_13gram_by_file": {"eval": 0.0, "train": 0.193}, "url_found": [], "url": "https://www.bbc.com/somali/war-41773316"}
+{"i": 708, "headline_found": ["eval", "train"], "share_13gram": 0.3525, "share_13gram_by_file": {"eval": 0.0, "train": 0.3525}, "url_found": [], "url": "https://www.bbc.com/somali/war-51345145"}
+{"i": 709, "headline_found": ["eval", "train"], "share_13gram": 0.2939, "share_13gram_by_file": {"eval": 0.0542, "train": 0.2397}, "url_found": [], "url": "https://www.bbc.com/somali/47279532"}
+{"i": 710, "headline_found": ["train"], "share_13gram": 0.125, "share_13gram_by_file": {"eval": 0.0, "train": 0.125}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-40391343"}
+{"i": 711, "headline_found": [], "share_13gram": 0.082, "share_13gram_by_file": {"eval": 0.0, "train": 0.082}, "url_found": [], "url": "https://www.bbc.com/somali/war-39191549"}
+{"i": 712, "headline_found": ["train"], "share_13gram": 0.4099, "share_13gram_by_file": {"eval": 0.0, "train": 0.4099}, "url_found": [], "url": "https://www.bbc.com/somali/war-49012901"}
+{"i": 713, "headline_found": ["train"], "share_13gram": 0.3846, "share_13gram_by_file": {"eval": 0.047, "train": 0.3376}, "url_found": [], "url": "https://www.bbc.com/somali/aqoon-guud-37475515"}
+{"i": 714, "headline_found": ["train"], "share_13gram": 0.2324, "share_13gram_by_file": {"eval": 0.0724, "train": 0.16}, "url_found": [], "url": "https://www.bbc.com/somali/war-43981956"}
+{"i": 715, "headline_found": ["eval", "train"], "share_13gram": 0.2596, "share_13gram_by_file": {"eval": 0.0, "train": 0.2596}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-38042154"}
+{"i": 716, "headline_found": ["train"], "share_13gram": 0.3356, "share_13gram_by_file": {"eval": 0.1202, "train": 0.2154}, "url_found": [], "url": "https://www.bbc.com/somali/war-48528450"}
+{"i": 717, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/cayaaraha-55696968"}
+{"i": 718, "headline_found": ["train"], "share_13gram": 0.3621, "share_13gram_by_file": {"eval": 0.0267, "train": 0.3354}, "url_found": [], "url": "https://www.bbc.com/somali/war-50783068"}
+{"i": 719, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-57328788"}
+{"i": 720, "headline_found": ["train"], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-44764051"}
+{"i": 721, "headline_found": ["train"], "share_13gram": 0.297, "share_13gram_by_file": {"eval": 0.0248, "train": 0.2723}, "url_found": [], "url": "https://www.bbc.com/somali/war-52425896"}
+{"i": 722, "headline_found": ["train"], "share_13gram": 0.3192, "share_13gram_by_file": {"eval": 0.0, "train": 0.3192}, "url_found": [], "url": "https://www.bbc.com/somali/war-39932007"}
+{"i": 723, "headline_found": ["train"], "share_13gram": 0.3144, "share_13gram_by_file": {"eval": 0.0045, "train": 0.311}, "url_found": [], "url": "https://www.bbc.com/somali/44140390"}
+{"i": 724, "headline_found": ["train"], "share_13gram": 0.3022, "share_13gram_by_file": {"eval": 0.0165, "train": 0.2857}, "url_found": [], "url": "https://www.bbc.com/somali/war-38596477"}
+{"i": 725, "headline_found": ["train"], "share_13gram": 0.4024, "share_13gram_by_file": {"eval": 0.1247, "train": 0.2777}, "url_found": [], "url": "https://www.bbc.com/somali/war-49042144"}
+{"i": 726, "headline_found": [], "share_13gram": 0.3743, "share_13gram_by_file": {"eval": 0.0549, "train": 0.3194}, "url_found": [], "url": "https://www.bbc.com/somali/war-51430997"}
+{"i": 727, "headline_found": ["train"], "share_13gram": 0.2323, "share_13gram_by_file": {"eval": 0.0, "train": 0.2323}, "url_found": [], "url": "https://www.bbc.com/somali/46768403"}
+{"i": 728, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/war-56884122"}
+{"i": 729, "headline_found": ["eval", "train"], "share_13gram": 0.3911, "share_13gram_by_file": {"eval": 0.0141, "train": 0.3911}, "url_found": [], "url": "https://www.bbc.com/somali/war-52083691"}
+{"i": 730, "headline_found": ["train"], "share_13gram": 0.1701, "share_13gram_by_file": {"eval": 0.0, "train": 0.1701}, "url_found": [], "url": "https://www.bbc.com/somali/war-48773949"}
+{"i": 731, "headline_found": ["eval", "train"], "share_13gram": 0.5636, "share_13gram_by_file": {"eval": 0.0273, "train": 0.5527}, "url_found": [], "url": "https://www.bbc.com/somali/war-44629758"}
+{"i": 732, "headline_found": [], "share_13gram": 0.25, "share_13gram_by_file": {"eval": 0.0, "train": 0.25}, "url_found": [], "url": "https://www.bbc.com/somali/war-41809435"}
+{"i": 733, "headline_found": ["eval", "train"], "share_13gram": 0.2423, "share_13gram_by_file": {"eval": 0.0332, "train": 0.2092}, "url_found": [], "url": "https://www.bbc.com/somali/war-52749645"}
+{"i": 734, "headline_found": [], "share_13gram": 0.0, "share_13gram_by_file": {"eval": 0.0, "train": 0.0}, "url_found": [], "url": "https://www.bbc.com/somali/57153452"}
+{"i": 735, "headline_found": ["train"], "share_13gram": 0.5183, "share_13gram_by_file": {"eval": 0.0826, "train": 0.4358}, "url_found": [], "url": "https://www.bbc.com/somali/war-47107130"}
+{"i": 736, "headline_found": ["train"], "share_13gram": 0.2376, "share_13gram_by_file": {"eval": 0.0147, "train": 0.2229}, "url_found": [], "url": "https://www.bbc.com/somali/war-52263535"}
+{"i": 737, "headline_found": ["eval", "train"], "share_13gram": 0.5106, "share_13gram_by_file": {"eval": 0.0, "train": 0.5106}, "url_found": [], "url": "https://www.bbc.com/somali/war-42971977"}
+{"i": 738, "headline_found": ["train"], "share_13gram": 0.435, "share_13gram_by_file": {"eval": 0.0, "train": 0.435}, "url_found": [], "url": "https://www.bbc.com/somali/war-38928738"}
+{"i": 739, "headline_found": ["eval", "train"], "share_13gram": 0.3099, "share_13gram_by_file": {"eval": 0.0, "train": 0.3099}, "url_found": [], "url": "https://www.bbc.com/somali/war-52910734"}
+{"i": 740, "headline_found": ["eval", "train"], "share_13gram": 0.2706, "share_13gram_by_file": {"eval": 0.0065, "train": 0.2641}, "url_found": [], "url": "https://www.bbc.com/somali/war-41612662"}
+{"i": 741, "headline_found": ["train"], "share_13gram": 0.4476, "share_13gram_by_file": {"eval": 0.0857, "train": 0.3619}, "url_found": [], "url": "https://www.bbc.com/somali/war-53299499"}
+{"i": 742, "headline_found": ["train"], "share_13gram": 0.2564, "share_13gram_by_file": {"eval": 0.0279, "train": 0.2285}, "url_found": [], "url": "https://www.bbc.com/somali/war-39349867"}
+{"i": 743, "headline_found": ["train"], "share_13gram": 0.2097, "share_13gram_by_file": {"eval": 0.0, "train": 0.2097}, "url_found": [], "url": "https://www.bbc.com/somali/war-55082516"}
+{"i": 744, "headline_found": ["train"], "share_13gram": 0.378, "share_13gram_by_file": {"eval": 0.0, "train": 0.378}, "url_found": [], "url": "https://www.bbc.com/somali/war-39574181"}

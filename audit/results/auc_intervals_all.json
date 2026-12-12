@@ -1,0 +1,128 @@
+{
+  "AfriTeVa V2 base": {
+    "auc": 0.502,
+    "ci95": [
+      0.463,
+      0.542
+    ],
+    "calibrated": false,
+    "kind": "wura"
+  },
+  "AfriTeVa V2 large": {
+    "auc": 0.509,
+    "ci95": [
+      0.469,
+      0.55
+    ],
+    "calibrated": false,
+    "kind": "wura"
+  },
+  "AfriqueQwen3.5 0.8B": {
+    "auc": 0.529,
+    "ci95": [
+      0.49,
+      0.563
+    ],
+    "calibrated": true,
+    "kind": "afrique"
+  },
+  "AfriqueQwen3.5 4B": {
+    "auc": 0.637,
+    "ci95": [
+      0.598,
+      0.672
+    ],
+    "calibrated": true,
+    "kind": "afrique"
+  },
+  "AfriqueQwen3.5 9B": {
+    "auc": 0.677,
+    "ci95": [
+      0.641,
+      0.711
+    ],
+    "calibrated": true,
+    "kind": "afrique"
+  },
+  "AfriqueQwen3 4B": {
+    "auc": 0.58,
+    "ci95": [
+      0.543,
+      0.615
+    ],
+    "calibrated": true,
+    "kind": "afrique"
+  },
+  "AfriqueQwen3 8B": {
+    "auc": 0.595,
+    "ci95": [
+      0.556,
+      0.633
+    ],
+    "calibrated": true,
+    "kind": "afrique"
+  },
+  "AfriqueGemma3 4B": {
+    "auc": 0.61,
+    "ci95": [
+      0.573,
+      0.651
+    ],
+    "calibrated": false,
+    "kind": "afrique"
+  },
+  "AfriqueLlama3.1 8B": {
+    "auc": 0.674,
+    "ci95": [
+      0.639,
+      0.709
+    ],
+    "calibrated": false,
+    "kind": "afrique"
+  },
+  "Qwen3.5 0.8B base": {
+    "auc": 0.513,
+    "ci95": [
+      0.475,
+      0.552
+    ],
+    "calibrated": false,
+    "kind": "control"
+  },
+  "Qwen3.5 4B base": {
+    "auc": 0.509,
+    "ci95": [
+      0.468,
+      0.547
+    ],
+    "calibrated": false,
+    "kind": "control"
+  },
+  "Qwen3.5 9B base": {
+    "auc": 0.517,
+    "ci95": [
+      0.481,
+      0.556
+    ],
+    "calibrated": false,
+    "kind": "control"
+  },
+  "Qwen3 4B base": {
+    "auc": 0.491,
+    "ci95": [
+      0.456,
+      0.527
+    ],
+    "calibrated": false,
+    "kind": "control"
+  },
+  "Qwen3 8B base": {
+    "auc": 0.506,
+    "ci95": [
+      0.469,
+      0.544
+    ],
+    "calibrated": false,
+    "kind": "control"
+  }
+}

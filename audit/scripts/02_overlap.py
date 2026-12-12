@@ -12,7 +12,7 @@ The evaluation side is small, so it is indexed in memory and the corpus is strea
 
 Outputs: audit/results/overlap_<corpus>.json (per language) and
          audit/results/flags_<corpus>_<lang>_<split>.jsonl (per article, for clean splits)
-Usage: python audit/scripts/02_overlap.py [--corpus afriberta|wura|fineweb2] [--jobs 4] [--langs orm amh ...] [--splits test dev]
+Usage: python audit/scripts/02_overlap.py [--corpus afriberta|wura|fineweb2] [--benchmark masakhanews|xlsum] [--jobs 4] [--langs orm amh ...] [--splits test dev]
 """
 
 import argparse
@@ -55,10 +55,27 @@ def ngrams(ws):
     return {hash(tuple(ws[i:i + N])) for i in range(len(ws) - N + 1)}
 
 
-def read_split(lang, split):
+BENCHMARKS = ("masakhanews", "xlsum", "xlsum_summary")
+
+
+def read_split(lang, split, bench="masakhanews"):
+    """Evaluation rows as dicts with headline, text and url. XL-Sum's summary is part of the text."""
+    if bench in ("xlsum", "xlsum_summary"):
+        path = RAW / "xlsum" / lang / f"{split}.jsonl"
+        if not path.exists():
+            return []
+        rows = [json.loads(l) for l in path.read_text(encoding="utf-8").split("\n") if l.strip()]
+        if bench == "xlsum_summary":  # the task's reference output: is the summary itself in the corpus?
+            return [{"headline": r["summary"], "text": r["summary"], "url": r["url"]} for r in rows]
+        return [{"headline": r["title"], "text": r["summary"] + "\n" + r["text"], "url": r["url"]} for r in rows]
     path = RAW / "masakhanews" / "data" / lang / f"{split}.tsv"
     with open(path, encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f, delimiter="\t"))
+
+
+def tag(corpus, bench="masakhanews"):
+    """File-name tag: MasakhaNEWS keeps the original names (flags_<corpus>_...), XL-Sum is prefixed."""
+    return corpus if bench == "masakhanews" else f"{bench}-{corpus}"
 
 
 def corpus_files(corpus, lang):
@@ -116,10 +133,10 @@ def corpus_lines(path, urls=None):
                 yield from (doc or "").split("\n")
 
 
-def audit(corpus, lang, splits):
+def audit(corpus, lang, splits, bench="masakhanews"):
     items = []  # (split, index, headline words, article 13-grams)
     for split in splits:
-        for i, row in enumerate(read_split(lang, split)):
+        for i, row in enumerate(read_split(lang, split, bench)):
             items.append({"split": split, "i": i, "head": words(row["headline"]),
                           "grams": ngrams(words(row["text"])), "url": row.get("url", "")})
 
@@ -182,7 +199,7 @@ def audit(corpus, lang, splits):
             "articles_url_found_in": {s: sum(s in url_found[k] for k in idx) for s in stems} if has_urls else None,
         }
         RESULTS.mkdir(parents=True, exist_ok=True)
-        with open(RESULTS / f"flags_{corpus}_{lang}_{split}.jsonl", "w", encoding="utf-8") as f:
+        with open(RESULTS / f"flags_{tag(corpus, bench)}_{lang}_{split}.jsonl", "w", encoding="utf-8") as f:
             for n, (k, s) in enumerate(zip(idx, share)):
                 f.write(json.dumps({"i": items[k]["i"], "headline_found": sorted(head_found[k]),
                                     "share_13gram": round(s, 4),
@@ -199,15 +216,17 @@ def main():
     ap.add_argument("--langs", nargs="+")
     ap.add_argument("--splits", nargs="+", default=["test", "dev"])
     ap.add_argument("--jobs", type=int, default=4, help="languages processed in parallel")
+    ap.add_argument("--benchmark", default="masakhanews", choices=BENCHMARKS)
     args = ap.parse_args()
-    langs = args.langs or [l for l in CORPORA[args.corpus] if corpus_files(args.corpus, l)]
+    langs = args.langs or [l for l in CORPORA[args.corpus] if corpus_files(args.corpus, l)
+                           and read_split(l, "test", args.benchmark)]
 
     from concurrent.futures import ProcessPoolExecutor, as_completed
-    path = RESULTS / f"overlap_{args.corpus}.json"
+    path = RESULTS / f"overlap_{tag(args.corpus, args.benchmark)}.json"
     results = json.loads(path.read_text()) if path.exists() else {}
     t0 = time.time()
     with ProcessPoolExecutor(max_workers=args.jobs) as pool:
-        futures = {pool.submit(audit, args.corpus, lang, args.splits): lang for lang in langs}
+        futures = {pool.submit(audit, args.corpus, lang, args.splits, args.benchmark): lang for lang in langs}
         done = [(futures[f], f.result()) for f in as_completed(futures)]
     for lang, r in sorted(done):
         results[lang] = r

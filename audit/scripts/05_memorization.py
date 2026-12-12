@@ -35,7 +35,23 @@ MODELS = {
     "qwen-base": ("lm", "Qwen/Qwen3.5-0.8B-Base"),
     "afrique-4b": ("lm", "McGill-NLP/AfriqueQwen3.5-4B-50Langs"),
     "qwen-4b-base": ("lm", "Qwen/Qwen3.5-4B-Base"),
+    # more families and sizes (AfriqueLLM suite: same CPT data, different base models)
+    "afrique-9b": ("lm", "McGill-NLP/AfriqueQwen3.5-9B-50Langs"),
+    "qwen-9b-base": ("lm", "Qwen/Qwen3.5-9B-Base"),
+    "afriqueqwen3-4b": ("lm", "McGill-NLP/AfriqueQwen-4B"),
+    "qwen3-4b-base": ("lm", "Qwen/Qwen3-4B-Base"),
+    "afriqueqwen3-8b": ("lm", "McGill-NLP/AfriqueQwen-8B"),
+    "qwen3-8b-base": ("lm", "Qwen/Qwen3-8B-Base"),
+    # their base models (google/gemma-3-4b-pt, meta-llama/Llama-3.1-8B) are gated: uncalibrated only
+    "afriquegemma-4b": ("lm", "McGill-NLP/AfriqueGemma-4B"),
+    "afriquellama-8b": ("lm", "McGill-NLP/AfriqueLlama-8B"),
 }
+# models of 8B+ parameters are run in bfloat16 to fit in memory; the rest in float32
+BF16 = {"afrique-9b", "qwen-9b-base", "afriqueqwen3-8b", "qwen3-8b-base", "afriquellama-8b"}
+
+
+def dtype_for(key):
+    return torch.bfloat16 if key in BF16 else torch.float32
 
 
 def study_items():
@@ -113,10 +129,10 @@ def score_t5(name, items, device):
     return out
 
 
-def score_lm(name, items, device):
+def score_lm(name, items, device, dtype=torch.float32):
     from transformers import AutoModelForCausalLM, AutoTokenizer
     tok = AutoTokenizer.from_pretrained(name)
-    model = AutoModelForCausalLM.from_pretrained(name, dtype=torch.float32).to(device).eval()
+    model = AutoModelForCausalLM.from_pretrained(name, dtype=dtype).to(device).eval()
     out = []
     for n, it in enumerate(items):
         ids = tok(it["headline"] + "\n" + it["text"])["input_ids"][:MAX_TOKENS]
@@ -138,7 +154,7 @@ def main():
     device = "mps" if torch.backends.mps.is_available() else "cpu"
     items = study_items()
     t0 = time.time()
-    rows = (score_t5 if kind == "t5" else score_lm)(name, items, device)
+    rows = score_t5(name, items, device) if kind == "t5" else score_lm(name, items, device, dtype_for(args.model))
     path = RESULTS / f"memorization_{args.model}.jsonl"
     path.write_text("".join(json.dumps(r) + "\n" for r in rows))
     print(f"{args.model}: {len(rows)} articles in {(time.time() - t0) / 60:.1f} min -> {path.name}")

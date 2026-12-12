@@ -1,0 +1,238 @@
+{
+  "amh": {
+    "afriberta": {
+      "articles": 719,
+      "headline": 113,
+      "grams50": 100,
+      "url": 0,
+      "any": 115
+    },
+    "wura": {
+      "articles": 719,
+      "headline": 264,
+      "grams50": 235,
+      "url": 246,
+      "any": 270
+    },
+    "fineweb2": {
+      "articles": 719,
+      "headline": 289,
+      "grams50": 269,
+      "url": 202,
+      "any": 303
+    },
+    "any_corpus": 517,
+    "articles": 719
+  },
+  "hau": {
+    "afriberta": {
+      "articles": 802,
+      "headline": 370,
+      "grams50": 391,
+      "url": 0,
+      "any": 391
+    },
+    "wura": {
+      "articles": 802,
+      "headline": 302,
+      "grams50": 317,
+      "url": 196,
+      "any": 320
+    },
+    "fineweb2": {
+      "articles": 802,
+      "headline": 384,
+      "grams50": 418,
+      "url": 225,
+      "any": 419
+    },
+    "any_corpus": 629,
+    "articles": 802
+  },
+  "ibo": {
+    "afriberta": {
+      "articles": 522,
+      "headline": 331,
+      "grams50": 309,
+      "url": 0,
+      "any": 332
+    },
+    "wura": {
+      "articles": 522,
+      "headline": 220,
+      "grams50": 200,
+      "url": 224,
+      "any": 232
+    },
+    "fineweb2": {
+      "articles": 522,
+      "headline": 256,
+      "grams50": 240,
+      "url": 264,
+      "any": 273
+    },
+    "any_corpus": 469,
+    "articles": 522
+  },
+  "orm": {
+    "afriberta": {
+      "articles": 757,
+      "headline": 275,
+      "grams50": 264,
+      "url": 0,
+      "any": 280
+    },
+    "wura": {
+      "articles": 757,
+      "headline": 235,
+      "grams50": 219,
+      "url": 235,
+      "any": 238
+    },
+    "fineweb2": {
+      "articles": 757,
+      "headline": 297,
+      "grams50": 284,
+      "url": 251,
+      "any": 300
+    },
+    "any_corpus": 569,
+    "articles": 757
+  },
+  "pcm": {
+    "afriberta": {
+      "articles": 1151,
+      "headline": 784,
+      "grams50": 786,
+      "url": 0,
+      "any": 797
+    },
+    "fineweb2": {
+      "articles": 1151,
+      "headline": 15,
+      "grams50": 16,
+      "url": 12,
+      "any": 16
+    },
+    "any_corpus": 801,
+    "articles": 1151
+  },
+  "run": {
+    "afriberta": {
+      "articles": 718,
+      "headline": 487,
+      "grams50": 495,
+      "url": 0,
+      "any": 496
+    },
+    "fineweb2": {
+      "articles": 718,
+      "headline": 291,
+      "grams50": 301,
+      "url": 195,
+      "any": 303
+    },
+    "any_corpus": 574,
+    "articles": 718
+  },
+  "som": {
+    "afriberta": {
+      "articles": 745,
+      "headline": 336,
+      "grams50": 356,
+      "url": 0,
+      "any": 356
+    },
+    "wura": {
+      "articles": 745,
+      "headline": 511,
+      "grams50": 542,
+      "url": 205,
+      "any": 542
+    },
+    "fineweb2": {
+      "articles": 745,
+      "headline": 605,
+      "grams50": 627,
+      "url": 261,
+      "any": 627
+    },
+    "any_corpus": 703,
+    "articles": 745
+  },
+  "swa": {
+    "afriberta": {
+      "articles": 987,
+      "headline": 183,
+      "grams50": 200,
+      "url": 0,
+      "any": 201
+    },
+    "wura": {
+      "articles": 987,
+      "headline": 549,
+      "grams50": 570,
+      "url": 343,
+      "any": 579
+    },
+    "fineweb2": {
+      "articles": 987,
+      "headline": 743,
+      "grams50": 755,
+      "url": 512,
+      "any": 765
+    },
+    "any_corpus": 854,
+    "articles": 987
+  },
+  "tir": {
+    "afriberta": {
+      "articles": 681,
+      "headline": 250,
+      "grams50": 233,
+      "url": 0,
+      "any": 251
+    },
+    "wura": {
+      "articles": 681,
+      "headline": 88,
+      "grams50": 83,
+      "url": 87,
+      "any": 89
+    },
+    "fineweb2": {
+      "articles": 681,
+      "headline": 248,
+      "grams50": 233,
+      "url": 235,
+      "any": 252
+    },
+    "any_corpus": 452,
+    "articles": 681
+  },
+  "yor": {
+    "afriberta": {
+      "articles": 793,
+      "headline": 385,
+      "grams50": 383,
+      "url": 0,
+      "any": 393
+    },
+    "wura": {
+      "articles": 793,
+      "headline": 271,
+      "grams50": 272,
+      "url": 270,
+      "any": 275
+    },
+    "fineweb2": {
+      "articles": 793,
+      "headline": 329,
+      "grams50": 325,
+      "url": 325,
+      "any": 336
+    },
+    "any_corpus": 646,
+    "articles": 793
+  }
+}

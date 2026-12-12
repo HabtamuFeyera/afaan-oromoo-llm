@@ -4,7 +4,7 @@ An evaluation article counts as contaminated in a corpus when the corpus's train
 its headline (as a phrase), at least half of its 13-grams, or a page with the same URL.
 
 Writes audit/results/summary.json and prints a Markdown table.
-Usage: python audit/scripts/03_summary.py [--split test]
+Usage: python audit/scripts/03_summary.py [--split test] [--benchmark masakhanews|xlsum|xlsum_summary]
 """
 
 import argparse
@@ -20,8 +20,9 @@ NAMES = {"amh": "Amharic", "hau": "Hausa", "ibo": "Igbo", "lin": "Lingala", "lug
          "tir": "Tigrinya", "xho": "Xhosa", "yor": "Yoruba"}
 
 
-def flags(corpus, lang, split):
-    path = RESULTS / f"flags_{corpus}_{lang}_{split}.jsonl"
+def flags(corpus, lang, split, bench="masakhanews"):
+    tag = corpus if bench == "masakhanews" else f"{bench}-{corpus}"
+    path = RESULTS / f"flags_{tag}_{lang}_{split}.jsonl"
     return [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines()] if path.exists() else None
 
 
@@ -35,14 +36,16 @@ def in_train(f):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--split", default="test")
-    split = ap.parse_args().split
+    ap.add_argument("--benchmark", default="masakhanews", choices=["masakhanews", "xlsum", "xlsum_summary"])
+    args = ap.parse_args()
+    split, bench = args.split, args.benchmark
 
     summary = {}
     for lang in LANGS:
         row = {}
         union = None
         for corpus in CORPORA:
-            fl = flags(corpus, lang, split)
+            fl = flags(corpus, lang, split, bench)
             if fl is None:
                 continue
             marks = [in_train(f) for f in fl]
@@ -56,7 +59,7 @@ def main():
             row["articles"] = len(union)
             summary[lang] = row
 
-    (RESULTS / f"summary_{split}.json").write_text(json.dumps(summary, indent=2))
+    (RESULTS / (f"summary_{split}.json" if bench == "masakhanews" else f"summary_{bench}_{split}.json")).write_text(json.dumps(summary, indent=2))
 
     def cell(r, c):
         if c not in r:
